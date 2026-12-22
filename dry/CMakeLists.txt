@@ -69,6 +69,22 @@ abd_add_synth_plugin(
     AU_SUBTYPE_CODE "MS2K"
 )
 
+set(MS2K_ROM_BANK_SIDECAR "${MS2K_ROOT}/Roland_D50.abdbank")
+if(NOT EXISTS "${MS2K_ROM_BANK_SIDECAR}")
+    set(MS2K_ROM_BANK_SIDECAR "${MS2K_ROOT}/Tests/fixtures/Roland_D50.abdbank")
+endif()
+if(EXISTS "${MS2K_ROM_BANK_SIDECAR}")
+    foreach(_tgt IN ITEMS ABDMS2000_Standalone ABDMS2000_VST3 ABDMS2000_CLAP)
+        if(TARGET ${_tgt})
+            add_custom_command(TARGET ${_tgt} POST_BUILD
+                COMMAND ${CMAKE_COMMAND} -E make_directory "$<TARGET_FILE_DIR:${_tgt}>/FactoryBanks/ABDMS2000"
+                COMMAND ${CMAKE_COMMAND} -E copy_if_different "${MS2K_ROM_BANK_SIDECAR}" "$<TARGET_FILE_DIR:${_tgt}>/FactoryBanks/ABDMS2000/Roland_D50.abdbank"
+                COMMENT "Staging Roland_D50.abdbank sidecar seed next to ${_tgt}"
+            )
+        endif()
+    endforeach()
+endif()
+
 if(WIN32 AND TARGET ABDMS2000_Standalone AND EXISTS "${MS2K_ROOT}/Assets/icons/abdms2000.rc")
     target_sources(ABDMS2000_Standalone PRIVATE "${MS2K_ROOT}/Assets/icons/abdms2000.rc")
 endif()
