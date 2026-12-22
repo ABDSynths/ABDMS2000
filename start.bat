@@ -1,29 +1,86 @@
 @echo off
+setlocal EnableDelayedExpansion
 REM ============================================================
-REM start.bat - Servidor de desarrollo local para ABDMS2000 WebUI
-REM (Vite dev server reemplaza a sirv-cli, mismo puerto 8384)
+REM start.bat -- Servidor de desarrollo local para ABDMS2000 WebUI
+REM (ABDMS2000 -- Standalone)
+REM
+REM Uso: start.bat           (abre navegador por defecto en http://localhost:8384)
+REM      start.bat nobrowser (solo levanta Vite en http://localhost:8384)
 REM ============================================================
 
-echo ============================================================
-echo  Sincronizando modulos compartidos (Bank Manager, Scope y Assets)...
-echo ============================================================
-REM NOTA: keyboard.js y utils.js se importan desde @abdsynths/midi-keyb (ABDSharedCode)
-REM via Vite workspace. El CSS se importa via JS en app.js. No mantener forks locales.
-REM BankManagerModal SI se auto-sincroniza desde ABDBankManager\packages\ui
-REM (sync_bankmanager_ui.js): no editar WebUI/src/components/bank/ a mano.
-node Scripts/sync_bankmanager.js
-node Scripts/sync_bankmanager_ui.js
-node Scripts/sync_scope.js
-node Scripts/sync_assets.js
-echo  OK - Modulos sincronizados.
+cd /d "%~dp0"
+
+set "PORT=8384"
+set "URL=http://localhost:%PORT%"
+set "NO_BROWSER=0"
+for %%A in (%*) do (
+    if /I "%%~A"=="nobrowser" set "NO_BROWSER=1"
+)
+
+where node >nul 2>nul
+if %ERRORLEVEL% neq 0 (
+    if exist "%LOCALAPPDATA%\nvm\v24.21.0\node.exe" (
+        set "PATH=%LOCALAPPDATA%\nvm\v24.21.0;%PATH%"
+    ) else if exist "C:\Program Files\nodejs\node.exe" (
+        set "PATH=C:\Program Files\nodejs;%PATH%"
+    )
+)
 
 echo ============================================================
-echo  Iniciando Vite Dev Server en Puerto 8384
-echo  URL de Acceso: http://localhost:8384
+echo   ABDMS2000 -- Standalone
+echo   Puerto: %PORT%
 echo ============================================================
 
-npx -y vite --config vite.config.js
+REM 1. Cerrar procesos previos que ocupen el puerto local %PORT%
+echo [1/3] Verificando y liberando puerto %PORT%...
+set "KILLED_ANY=0"
+for /f "tokens=2,5" %%a in ('netstat -aon 2^>nul ^| findstr ":%PORT% "') do (
+    echo %%a | findstr /R ":%PORT%$" >nul 2>&1
+    if !ERRORLEVEL! EQU 0 (
+        if not "%%b"=="0" (
+            echo [INFO] Terminando proceso previo en puerto %PORT% [PID %%b]...
+            taskkill /F /T /PID %%b >nul 2>&1
+            set "KILLED_ANY=1"
+        )
+    )
+)
+
+powershell -NoProfile -Command "Get-NetTCPConnection -LocalPort %PORT% -ErrorAction SilentlyContinue | Select-Object -ExpandProperty OwningProcess -Unique | Where-Object { $_ -gt 4 } | ForEach-Object { taskkill /F /T /PID $_ }" >nul 2>&1
+
+if "%KILLED_ANY%"=="1" timeout /t 1 /nobreak >nul
+
+REM 2. Abrir navegador (omitir con 'start.bat nobrowser')
+if "%NO_BROWSER%"=="1" (
+    echo [2/3] Modo nobrowser: omitiendo apertura de navegador.
+) else (
+    echo [2/3] Abriendo navegador en %URL%...
+    start "" "%URL%"
+)
+
+REM 3. Iniciar Vite Dev Server
+echo [3/3] Iniciando Vite Dev Server...
+echo ============================================================
+echo   URL: %URL%
+echo   Directorio WebUI: WebUI\index.html
+echo   Pulsa Ctrl+C para detener el servidor
+echo ============================================================
+
+set "VITE_BIN="
+if exist "node_modules\.bin\vite.cmd" set "VITE_BIN=node_modules\.bin\vite.cmd"
+if not defined VITE_BIN if exist "..\node_modules\.bin\vite.cmd" set "VITE_BIN=..\node_modules\.bin\vite.cmd"
+if not defined VITE_BIN (
+    echo [ERROR] Dependencias workspace no enlazadas todavia en ABDMS2000.
+    echo         Ejecuta una sola vez desde la raiz del monorepo:
+    echo           cd D:\desarrollos\ABDSynths ^&^& pnpm install
+    pause
+    exit /b 1
+)
+
+call "%VITE_BIN%" --port %PORT% --strictPort
 if %ERRORLEVEL% NEQ 0 (
     echo.
-    echo El servidor se ha detenido o no se pudo iniciar.
+    echo [ERROR] El servidor Vite se ha detenido o no se pudo iniciar.
+    pause
+    exit /b 1
 )
+exit /b 0
