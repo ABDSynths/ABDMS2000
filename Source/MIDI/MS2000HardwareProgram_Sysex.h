@@ -98,7 +98,7 @@ inline size_t MS2000HardwareProgram::packedPayloadSize()
  * el flujo son 32 512 B → 37 157 B de payload (y 37 163 B de trama), mientras que
  * 128 trozos independientes darían 37 248 B.
  *
- * ⚠️ Hipótesis **pendiente de verificar contra hardware real**: el receptor de este
+ * [NOTA] Hipótesis **pendiente de verificar contra hardware real**: el receptor de este
  * repo (`SysExManager`, comando `0x4C`) deshace el volcado como flujo único, que es
  * lo coherente con esto, pero nadie ha grabado todavía un All Data Dump del MS2000
  * para confirmarlo (ver el roadmap).
