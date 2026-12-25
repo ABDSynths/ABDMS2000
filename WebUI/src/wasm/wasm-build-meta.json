@@ -1,0 +1,8 @@
+{
+  "schema": "abd.wasmBuildMeta.v1",
+  "productId": "abdms2000",
+  "wasmFile": "WebUI/src/wasm/ms2000_dsp.wasm",
+  "wasmSha256": "c517e5ef3017ae97786d444d0f7c8305ffd05319ede5ca4ba7a183483d674bfa",
+  "dspSourcesSha256": "d6aff45f6e576a93f616aa043f682245bd102b51e62ad3c69b9f12a4320357d4",
+  "sharedCommit": "49ac04b1"
+}

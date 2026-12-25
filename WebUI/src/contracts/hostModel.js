@@ -17,7 +17,7 @@
  * `Scripts/sync_bankmanager.js` → `WebUI/abdbank/`. No repetir el literal
  * `abd-sm002` en este proyecto.
  */
-import { korgAbdSm002Contract } from '../../abdbank/src/contracts/gen/modelContracts.gen.js';
+import { korgAbdSm002Contract } from '../../../../ABDBankManager/WebUI/src/contracts/gen/modelContracts.gen.js';
 
 /**
  * modelId del ABDMS2000, leído del contrato del host.

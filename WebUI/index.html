@@ -1,8 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="./favicon.png" />
   <title>ABDMS2000 - Synthesizer</title>
   
   <!-- Estilos de la aplicacion (cache-busting: sube ?v= al cambiar estilos en el standalone, el WebView2 cachea por URL) -->
@@ -12,7 +13,7 @@
   <link rel="stylesheet" href="src/styles/dashboard.css?v=20260907">
   <link rel="stylesheet" href="src/styles/slideDrawer.css?v=20260907">
 
-  <!-- keyboard.css: imported via JS in app.js → Vite bundles into index.css -->
+  <!-- keyboard.css: imported via JS in app.js â†’ Vite bundles into index.css -->
   <link rel="stylesheet" href="abdscope/src/scope.css?v=20260907">
   <link rel="stylesheet" href="src/styles/menu.css?v=20260907">
 </head>
@@ -22,188 +23,7 @@
     <header class="navbar">
       <div class="nav-left">
         <span class="brand-title">ABDMS2000</span>
-        <nav class="nav-menu-bar" id="navbar-menu">
-          
-          <!-- File Menu -->
-          <div class="menu-item-container">
-            <button class="menu-btn" data-menu="file-menu">File</button>
-            <div class="dropdown-menu" id="file-menu">
-              <button class="dropdown-item" data-action="open-bank-manager">
-                <span>Bank Manager &amp; Librarian...</span>
-                <span class="dropdown-kbd">Ctrl+B</span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="new-patch">
-                <span>New Patch</span>
-                <span class="dropdown-kbd">Ctrl+N</span>
-              </button>
-              <button class="dropdown-item" data-action="open-sysex">
-                <span>Open SysEx / Bank...</span>
-                <span class="dropdown-kbd">Ctrl+O</span>
-              </button>
-              <button class="dropdown-item" data-action="save-patch">
-                <span>Save Patch</span>
-                <span class="dropdown-kbd">Ctrl+S</span>
-              </button>
-              <button class="dropdown-item" data-action="export-sysex">
-                <span>Export SysEx (.syx)...</span>
-                <span class="dropdown-kbd">Ctrl+E</span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="factory-reset">
-                <span>Factory Preset Reset</span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="open-firmware-updater">
-                <span>Hardware Firmware Updater 1.07...</span>
-                <span class="dropdown-kbd">IPL</span>
-              </button>
-
-            </div>
-          </div>
-
-          <!-- Edit Menu -->
-          <div class="menu-item-container">
-            <button class="menu-btn" data-menu="edit-menu">Edit</button>
-            <div class="dropdown-menu" id="edit-menu">
-              <button class="dropdown-item" data-action="undo">
-                <span>Undo</span>
-                <span class="dropdown-kbd">Ctrl+Z</span>
-              </button>
-              <button class="dropdown-item" data-action="redo">
-                <span>Redo</span>
-                <span class="dropdown-kbd">Ctrl+Y</span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="copy-timbre">
-                <span>Copy Timbre 1</span>
-                <span class="dropdown-kbd">Ctrl+C</span>
-              </button>
-              <button class="dropdown-item" data-action="paste-timbre">
-                <span>Paste to Timbre 2</span>
-                <span class="dropdown-kbd">Ctrl+V</span>
-              </button>
-              <button class="dropdown-item" data-action="copy-timbre-1-to-2">
-                <span>Copy Timbre 1 &rarr; Timbre 2</span>
-              </button>
-              <button class="dropdown-item" data-action="copy-timbre-2-to-1">
-                <span>Copy Timbre 2 &rarr; Timbre 1</span>
-              </button>
-              <button class="dropdown-item" data-action="swap-timbres">
-                <span>Swap Timbre 1 &harr; Timbre 2</span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="randomize-patch">
-                <span>Randomize Parameters</span>
-                <span class="dropdown-kbd">Ctrl+Shift+R</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Mode Menu -->
-          <div class="menu-item-container">
-            <button class="menu-btn" data-menu="mode-menu">Mode</button>
-            <div class="dropdown-menu" id="mode-menu" style="min-width: 270px;">
-              <button class="dropdown-item" data-action="voice-mode-single">
-                <span>Voice: Single / Mono</span>
-                <span class="dropdown-check" id="check-voice-0"></span>
-              </button>
-              <button class="dropdown-item" data-action="voice-mode-poly">
-                <span id="menu-voice-poly-label">Voice: Poly (4 Voices)</span>
-                <span class="dropdown-check" id="check-voice-1">&#10003;</span>
-              </button>
-              <button class="dropdown-item" data-action="voice-mode-unison">
-                <span id="menu-voice-unison-label">Voice: Unison Stack (4 Voices)</span>
-                <span class="dropdown-check" id="check-voice-2"></span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="skin-ms2000">
-                <span>Korg MS2000 (4V &bull; 16B Vocoder &bull; Mod Seq)</span>
-                <span class="dropdown-check" id="check-mode-ms2000">&#10003;</span>
-              </button>
-              <button class="dropdown-item" data-action="skin-microkorg">
-                <span>microKORG (4V &bull; 8Ch Vocoder &bull; 8-Step Arp)</span>
-                <span class="dropdown-check" id="check-mode-microkorg"></span>
-              </button>
-              <button class="dropdown-item" data-action="skin-cyberpunk">
-                <span>Advanced (16V &bull; 512 DWGS &bull; Full Engine)</span>
-                <span class="dropdown-check" id="check-mode-advanced"></span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <div class="dropdown-submenu-wrap" id="midi-channel-submenu-wrap">
-                <button class="dropdown-item has-submenu" data-action="toggle-midi-channel-submenu" type="button">
-                  <span id="menu-midi-channel-label">Global MIDI Channel: 1</span>
-                  <span class="dropdown-kbd" id="menu-midi-channel-badge">Ch 1 &#9656;</span>
-                </button>
-                <div class="dropdown-submenu" id="midi-channel-submenu">
-                  <div class="dropdown-submenu-title">SELECT GLOBAL MIDI CHANNEL (1&ndash;16)</div>
-                  <div class="midi-ch-grid" id="menu-midi-ch-grid">
-                    <button type="button" class="midi-ch-option active" data-midi-ch="1">Ch 1</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="2">Ch 2</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="3">Ch 3</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="4">Ch 4</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="5">Ch 5</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="6">Ch 6</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="7">Ch 7</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="8">Ch 8</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="9">Ch 9</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="10">Ch 10</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="11">Ch 11</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="12">Ch 12</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="13">Ch 13</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="14">Ch 14</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="15">Ch 15</button>
-                    <button type="button" class="midi-ch-option" data-midi-ch="16">Ch 16</button>
-                  </div>
-                </div>
-              </div>
-              <button class="dropdown-item" data-action="midi-setup">
-                <span>MIDI Device Configuration...</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- View Menu -->
-          <div class="menu-item-container">
-            <button class="menu-btn" data-menu="view-menu">View</button>
-            <div class="dropdown-menu" id="view-menu">
-              <button class="dropdown-item" data-action="zoom-100"><span>Zoom: 100%</span></button>
-              <button class="dropdown-item" data-action="zoom-125"><span>Zoom: 125%</span></button>
-              <button class="dropdown-item" data-action="zoom-150"><span>Zoom: 150%</span></button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="toggle-oscilloscope"><span>Oscilloscope</span></button>
-              <button class="dropdown-item" data-action="toggle-virtual-keys"><span>Virtual Keyboard</span></button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="toggle-sysex-inspector">
-                <span>Live SysEx Inspector...</span>
-                <span class="dropdown-kbd">Ctrl+I</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Help Menu -->
-          <div class="menu-item-container">
-            <button class="menu-btn" data-menu="help-menu">Help</button>
-            <div class="dropdown-menu" id="help-menu">
-              <button class="dropdown-item" data-action="open-manual">
-                <span>Documentation &amp; User Manual</span>
-                <span class="dropdown-kbd">F1</span>
-              </button>
-              <button class="dropdown-item" data-action="midi-cc-chart">
-                <span>MIDI CC &amp; NRPN Reference</span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="check-updates">
-                <span>Check for Updates...</span>
-              </button>
-              <div class="dropdown-separator"></div>
-              <button class="dropdown-item" data-action="open-about">
-                <span>About ABDMS2000...</span>
-              </button>
-            </div>
-          </div>
-
-        </nav>
+        <nav class="nav-menu-bar" id="navbar-menu"></nav>
       </div>
 
       <div class="nav-right">
@@ -240,8 +60,8 @@
         <div class="lcd-nav-row">
           <button id="btn-lcd-page-prev" class="lcd-nav-btn" title="Page Down (PAGE -)">PAGE -</button>
           <button id="btn-lcd-page-next" class="lcd-nav-btn" title="Page Up (PAGE +)">PAGE +</button>
-          <button id="btn-lcd-cursor-prev" class="lcd-nav-btn" title="Cursor Left (CURSOR ◄)">CURSOR ◄</button>
-          <button id="btn-lcd-cursor-next" class="lcd-nav-btn" title="Cursor Right (CURSOR ►)">CURSOR ►</button>
+          <button id="btn-lcd-cursor-prev" class="lcd-nav-btn" title="Cursor Left (CURSOR â—„)">CURSOR â—„</button>
+          <button id="btn-lcd-cursor-next" class="lcd-nav-btn" title="Cursor Right (CURSOR â–º)">CURSOR â–º</button>
           <button id="btn-lcd-write" class="lcd-nav-btn lcd-nav-btn-write" title="Write / Store Program (Press WRITE or +/YES to confirm)">WRITE</button>
         </div>
         <div class="lcd-nav-row">
@@ -254,7 +74,7 @@
       </div>
 
       <!-- 2. Wider Main LCD Display (16x2 Characters + Hardware ORIGINAL VALUE LED, Click to Open 128-Preset Browser) -->
-      <div class="lcd-container lcd-main-container" id="lcd-display" title="Click to browse all 128 Presets (Banks A–H)">
+      <div class="lcd-container lcd-main-container" id="lcd-display" title="Click to browse all 128 Presets (Banks Aâ€“H)">
         <div class="lcd-top-meta-row">
           <span class="lcd-bezel-tag">KORG MS2000 MULTI-MODE DISPLAY</span>
           <span class="lcd-orig-val-indicator" id="orig-val-indicator" title="Lights up when the edited parameter matches the saved program's Original Value">
@@ -264,9 +84,9 @@
         </div>
         <div class="lcd-line-1-row">
           <div class="lcd-line-1" id="lcd-line-1">A.01 Stab Saw</div>
-          <span class="lcd-browse-hint" id="btn-preset-browse" title="Browse 128 Presets (Banks A-H)">BROWSE ▾</span>
+          <span class="lcd-browse-hint" id="btn-preset-browse" title="Browse 128 Presets (Banks A-H)">BROWSE â–¾</span>
         </div>
-        <div class="lcd-line-2" id="lcd-line-2">Synth · Single     ♩=120</div>
+        <div class="lcd-line-2" id="lcd-line-2">Synth Â· Single     â™©=120</div>
       </div>
 
       <!-- 3. Bank A..H Quick Selector & Timbre 1/2 Switcher Matrix -->
@@ -312,7 +132,7 @@
       <div class="preset-browser-popover" id="preset-browser-popover" hidden>
         <div class="preset-browser-header">
           <div class="preset-browser-title-row">
-            <span class="preset-browser-title">KORG MS2000 PRESET BROWSER (128 PROGRAMS · BANKS A–H)</span>
+            <span class="preset-browser-title">KORG MS2000 PRESET BROWSER (128 PROGRAMS Â· BANKS Aâ€“H)</span>
             <div class="preset-browser-search-wrap">
               <input type="search" id="preset-search-input" class="preset-search-input" placeholder="Search preset name or number (e.g. A.01, Vocoder, Bass)..." autocomplete="off">
             </div>
@@ -658,7 +478,7 @@
           <div class="ms2k-strip-module ms2k-bank-module">
             <div class="ms2k-module-header">
               <span class="ms2k-hdr-main" id="ms2k-bank-oct-title">BANK / OCT</span>
-              <span class="ms2k-bank-readout" id="ms2k-strip-mode-badge">PROGRAM / EDIT · A.01</span>
+              <span class="ms2k-bank-readout" id="ms2k-strip-mode-badge">PROGRAM / EDIT Â· A.01</span>
             </div>
             <div class="ms2k-bank-btns">
               <button type="button" class="ms2k-hw-btn ms2k-bank-btn" id="btn-ms2k-bank-down" title="Bank Down (A..H) / Octave Down in Pad Keyboard mode">
@@ -933,7 +753,7 @@
             </span>
             <h3>TEST MODE &amp; DSP DIAGNOSTICS</h3>
           </div>
-          <button id="diag-close-top-btn" class="diag-icon-btn" title="Close modal">✕</button>
+          <button id="diag-close-top-btn" class="diag-icon-btn" title="Close modal">âœ•</button>
         </div>
         <div class="modal-sub">Signal Injector and Direct Trigger for Audio Chain Silence Troubleshooting</div>
 
@@ -1145,9 +965,6 @@
 
     <!-- MIDI Device & Routing Configuration Modal -->
     <div id="midi-config-modal" class="modal-overlay hidden"></div>
-
-    <!-- About Modal Dialog (Reactive AboutDialog with AutoUpdater) -->
-    <div id="about-modal" class="modal-overlay abd-about-overlay" hidden></div>
   </div>
 
 

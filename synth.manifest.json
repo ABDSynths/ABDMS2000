@@ -1,0 +1,46 @@
+{
+  "$schema": "../ABDShared/Contracts/synth_manifest.schema.json",
+  "schemaVersion": "1.0.0",
+  "productId": "abdms2000",
+  "archetype": "dedicated_synth",
+  "brand": {
+    "title": "ABDMS2000",
+    "subtitle": "Korg MS2000 / MS2000R"
+  },
+  "theme": {
+    "defaultFamily": "ms2000",
+    "defaultPolarity": "dark",
+    "chassisMaterial": "anodized-dark",
+    "cheekStyle": "none"
+  },
+  "engine": {
+    "typeId": "ms2000_synth",
+    "contractId": "korg_ms2000",
+    "parameterSpecId": "korg_ms2000_parameter_spec",
+    "modulationMatrixId": null,
+    "surfaceMode": "unitkit_blocks"
+  },
+  "banks": {
+    "mode": "abdbank",
+    "abdModelFolder": "ABDMS2000",
+    "scopeModels": [
+      "abdms2000"
+    ],
+    "graduatesFromBaseRompler": true
+  },
+  "fxRack": [],
+  "tools": {
+    "arpeggiator": true,
+    "chordModal": false,
+    "mpcPads": true,
+    "pianoRoll": true,
+    "controlSequencer": false,
+    "midiLearn": true,
+    "performanceDeck": false,
+    "liveSysExInspector": false
+  },
+  "custom": {
+    "cppHooks": null,
+    "webEntry": null
+  }
+}

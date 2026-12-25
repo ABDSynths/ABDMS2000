@@ -1,0 +1,9 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — 16-BUTTON HARDWARE STRIP (Canonical @abdsynths/shared component)
+   ════════════════════════════════════════════════════════════════════ */
+
+.ms2k-pad-col.is-editing-section .ms2k-legend-synth,
+.ms2k-pad-col.is-editing-section .ms2k-legend-voc {
+  color: var(--color-accent);
+  text-shadow: 0 0 6px rgba(var(--color-accent-rgb), 0.55);
+}

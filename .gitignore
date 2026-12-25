@@ -100,3 +100,6 @@ tmp_ph/
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Build & local tool caches
+build*/

@@ -248,6 +248,8 @@ class Voice
     void renderDiagnosticSample(float &leftOut, float &rightOut, int diagPoint, float diagTone) noexcept;
 
   private:
+    float renderOscMixSample(int diagPoint, float diagTone, float audioInSample, float lfo1Val, const PatchModulationOutputs &mod, float basePitch, float &outOsc1Sig) noexcept;
+    void renderFilterAndVcaSample(float mixedAudio, float basePitch, float eg1Raw, float eg2Raw, const PatchModulationOutputs &mod, float osc1Sig, float &leftOut, float &rightOut) noexcept;
     double sampleRate_ {44100.0};
     int currentMidiNote_ {60};
     float velocity_ {0.8f};

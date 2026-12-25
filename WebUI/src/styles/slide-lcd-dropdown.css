@@ -1,0 +1,154 @@
+/* ════════════════════════════════════════════════════════════════════
+   SLIDE DRAWER — LCD ACRYLIC CAPSULE DROPDOWNS
+   ════════════════════════════════════════════════════════════════════ */
+
+.lcd-dropdown-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.lcd-dropdown-label {
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.lcd-dropdown-capsule {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-4);
+  background: color-mix(in srgb, var(--color-bg-base) 60%, transparent);
+  border: 1px solid var(--color-panel-border);
+  border-radius: var(--panel-radius);
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.15s ease;
+  box-shadow: inset 0 2px 4px rgba(var(--color-bg-base-rgb), 0.6);
+}
+
+.lcd-dropdown-capsule:hover,
+.lcd-dropdown-capsule.active {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 8px rgba(var(--color-accent-rgb), 0.25), inset 0 2px 4px rgba(var(--color-bg-base-rgb), 0.6);
+}
+
+.lcd-dropdown-text {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-accent);
+  text-shadow: 0 0 4px rgba(var(--color-accent-rgb), 0.4);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lcd-dropdown-arrow {
+  font-size: var(--text-2xs);
+  color: var(--color-text-muted);
+  margin-left: var(--space-2);
+  transition: transform 0.2s ease;
+}
+
+.lcd-dropdown-capsule.active .lcd-dropdown-arrow {
+  transform: rotate(180deg);
+  color: var(--color-accent);
+}
+
+.lcd-dropdown-popover {
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  left: 0;
+  width: 100%;
+  min-width: 180px;
+  max-height: 240px;
+  background: var(--color-panel-bg);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--chassis-radius);
+  box-shadow: 0 8px 24px rgba(var(--color-bg-base-rgb), 0.85), 0 0 12px rgba(var(--color-accent-rgb), 0.2);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.lcd-dropdown-popover.hidden {
+  display: none;
+}
+
+.lcd-dropdown-search-box {
+  padding: var(--space-2);
+  background: color-mix(in srgb, var(--color-bg-base) 50%, transparent);
+  border-bottom: 1px solid var(--color-panel-border);
+}
+
+.lcd-dropdown-search-input {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-panel-surface);
+  border: 1px solid var(--color-panel-border);
+  border-radius: var(--panel-radius);
+  color: var(--color-text-main);
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  outline: none;
+}
+
+.lcd-dropdown-search-input:focus {
+  border-color: var(--color-accent);
+}
+
+.lcd-dropdown-options-list {
+  overflow-y: auto;
+  padding: var(--space-1) 0;
+}
+
+.lcd-opt-category {
+  padding: var(--space-1) var(--space-4) var(--space-1) var(--space-4);
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-text-main) 5%, transparent);
+}
+
+.lcd-opt-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--color-text-main);
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.lcd-opt-item:hover {
+  background: color-mix(in srgb, var(--color-accent) 18%, transparent);
+  color: var(--color-text-main);
+}
+
+.lcd-opt-item.selected {
+  background: color-mix(in srgb, var(--color-accent) 28%, transparent);
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.lcd-opt-check {
+  font-size: var(--text-2xs);
+  color: var(--color-accent);
+}
+
+.lcd-opt-empty {
+  padding: var(--space-4);
+  font-size: var(--text-2xs);
+  color: var(--color-text-muted);
+  text-align: center;
+}

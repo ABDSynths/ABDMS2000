@@ -1,0 +1,114 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — WAVETABLE: CATEGORY COLORS, EMPTY, DROP ZONE, FOOTER, BUTTONS
+   ════════════════════════════════════════════════════════════════════ */
+
+/* Category badge colors */
+.cat-synthwave { color: var(--color-cat-9); }
+.cat-digibell { color: var(--color-cat-5); }
+.cat-organ { color: var(--color-cat-2); }
+.cat-piano { color: var(--color-cat-4); }
+.cat-guitar { color: var(--color-cat-3); }
+.cat-bass { color: var(--color-cat-6); }
+.cat-strings { color: var(--color-cat-1); }
+.cat-voice { color: color-mix(in srgb, var(--color-cat-9) 85%, var(--color-text-main)); }
+.cat-basic { color: var(--color-text-muted); }
+.cat-basslead { color: color-mix(in srgb, var(--color-danger) 70%, var(--color-text-main)); }
+.cat-pad { color: var(--color-cat-8); }
+.cat-organic { color: color-mix(in srgb, var(--color-success) 85%, var(--color-text-main)); }
+.cat-brass { color: color-mix(in srgb, var(--color-warning) 70%, var(--color-text-main)); }
+.cat-keys { color: color-mix(in srgb, var(--color-cat-4) 85%, var(--color-text-main)); }
+.cat-fx { color: color-mix(in srgb, var(--color-cat-6) 85%, var(--color-text-main)); }
+.cat-chip { color: color-mix(in srgb, var(--color-success) 75%, var(--color-text-main)); }
+.cat-user { color: var(--color-cat-5); }
+
+/* Empty state */
+.wt-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-15) var(--space-8);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+/* Drop Zone */
+.wt-drop-zone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  margin: 0 var(--space-4);
+  padding: var(--space-3);
+  border: 2px dashed var(--color-panel-border);
+  border-radius: var(--panel-radius);
+  transition: all 0.2s;
+}
+
+.wt-drop-zone.wt-drop-active {
+  border-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 8%, transparent);
+}
+
+.wt-drop-icon {
+  font-size: var(--text-lg);
+}
+
+.wt-drop-text {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Footer */
+.wt-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-2) var(--space-4);
+  border-top: 1px solid var(--color-panel-border);
+}
+
+.wt-footer-info {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.wt-footer-info strong {
+  color: var(--color-accent);
+  font-family: monospace;
+}
+
+.wt-select-btn {
+  padding: var(--space-2) var(--space-5);
+  background: var(--color-accent);
+  color: var(--color-bg-base);
+  border: none;
+  border-radius: var(--panel-radius);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+
+.wt-select-btn:hover {
+  filter: brightness(1.1);
+}
+
+/* Wavetable Browse Button (inside OSC panel knob) */
+.wt-browse-btn {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-1);
+  padding: var(--space-1) 0;
+  background: var(--color-accent);
+  color: var(--color-bg-base);
+  border: none;
+  border-radius: var(--panel-radius);
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.wt-browse-btn:hover {
+  filter: brightness(1.2);
+}

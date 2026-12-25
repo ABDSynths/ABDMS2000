@@ -1,0 +1,44 @@
+/* ════════════════════════════════════════════════════════════════════
+   SLIDE DRAWER — CONTENT & SECTION CARDS
+   ════════════════════════════════════════════════════════════════════ */
+
+.drawer-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-10);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.drawer-section-card {
+  background: color-mix(in srgb, var(--color-text-main) 3%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-text-main) 7%, transparent);
+  border-radius: var(--chassis-radius);
+  padding: var(--space-6);
+}
+
+.drawer-section-card h3 {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 var(--space-6) 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-text-main) 8%, transparent);
+  padding-bottom: var(--space-3);
+}
+
+.drawer-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-around;
+  gap: var(--space-6);
+}
+
+.drawer-controls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: var(--space-6);
+}

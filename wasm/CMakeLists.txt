@@ -58,6 +58,10 @@ include("${CMAKE_CURRENT_LIST_DIR}/../DspSources.cmake")
 
 set(DSP_SOURCES
     ../Source/Wasm/WasmBridge.cpp
+    ../Source/Wasm/WasmBridge_Exports.cpp
+    ../Source/Wasm/WasmEngine_SetParam.cpp
+    ../Source/Wasm/WasmEngine_ModParam.cpp
+    ../Source/Wasm/WasmEngine_ModSeq.cpp
     ${MS2000_DSP_SOURCES_WASM}
     # SysExCodec compiled directly (HardwareDrivers has JUCE dep)
     ${ABDSHARED_CODE_DIR}/HardwareDrivers/SysExCodec.cpp
@@ -87,8 +91,6 @@ target_include_directories(ms2000_dsp PRIVATE
 )
 
 target_compile_definitions(ms2000_dsp PRIVATE
-    JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1
-    JUCE_STANDALONE_APPLICATION=0
     __EMSCRIPTEN__=1
 )
 

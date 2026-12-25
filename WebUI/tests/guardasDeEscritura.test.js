@@ -337,8 +337,6 @@ describe('Scripts/ — el que escribe, pregunta antes', () => {
     // sustituye el destino entero.
     expect(rutas).toContain("Scripts/sync_assets.js");
     // sustituye el destino entero.
-    expect(rutas).toContain("Scripts/sync_bankmanager.js");
-    // sustituye el destino entero.
     expect(rutas).toContain("Scripts/sync_scope.js");
     // un generador de header.
     expect(rutas).toContain("Scripts/generate_korg_channel.js");
@@ -347,7 +345,6 @@ describe('Scripts/ — el que escribe, pregunta antes', () => {
 
     // Y que el filtro de extension no se los haya tragado.
     expect(esScript("sync_assets.js")).toBe(true);
-    expect(esScript("sync_bankmanager.js")).toBe(true);
     expect(esScript("sync_scope.js")).toBe(true);
     expect(esScript('registry_generator.test.js')).toBe(false);
     expect(esScript('bundle_code.ps1')).toBe(false);
@@ -357,11 +354,11 @@ describe('Scripts/ — el que escribe, pregunta antes', () => {
     // Los sincronizadores delegan la escritura en syncSeguro.mjs. Un detector que solo mirase el fichero pasaria por alto justo a los que se dejaron el `rmSync` en un helper.
     const porRuta = new Map(inventario().map((s) => [s.ruta, s]));
 
-    for (const ruta of ["Scripts/sync_assets.js","Scripts/sync_bankmanager.js","Scripts/sync_scope.js","Scripts/sync_bankmanager_ui.js","Scripts/generate_korg_channel.js","Scripts/generate_host_model_id.js"]) {
+    for (const ruta of ["Scripts/sync_assets.js","Scripts/sync_scope.js","Scripts/generate_korg_channel.js","Scripts/generate_host_model_id.js"]) {
       expect({ ruta, escribe: porRuta.get(ruta).escribe }).toEqual({ ruta, escribe: true });
     }
 
-    for (const ruta of ["Scripts/sync_bankmanager.js","Scripts/sync_scope.js","Scripts/sync_bankmanager_ui.js","Scripts/generate_korg_channel.js","Scripts/generate_host_model_id.js"]) {
+    for (const ruta of ["Scripts/sync_scope.js","Scripts/generate_korg_channel.js","Scripts/generate_host_model_id.js"]) {
       expect({ ruta, via: porRuta.get(ruta).via }).toEqual({ ruta, via: "Scripts/syncSeguro.mjs" });
     }
 

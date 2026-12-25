@@ -1,0 +1,56 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — VOCODER BANDS & FILMSTRIP FADERS
+   ════════════════════════════════════════════════════════════════════ */
+
+.voc-bands-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 110px;
+  background: color-mix(in srgb, var(--color-bg-base) 30%, transparent);
+  padding: var(--space-2);
+  border-radius: var(--panel-radius);
+  border: 1px solid var(--color-panel-border);
+  gap: var(--space-1);
+}
+
+.voc-band-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  flex: 1;
+  gap: var(--space-1);
+}
+
+.voc-band-num {
+  font-size: var(--text-2xs);
+  color: var(--color-text-muted);
+}
+
+.voc-band-col .abd-filmstrip-fader {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.voc-band-col .abd-filmstrip-fader__viewport {
+  width: var(--abd-fader-vw, 32px);
+  height: var(--abd-fader-vh, 76px);
+}
+
+.voc-band-col .abd-filmstrip-fader__label {
+  font-size: var(--text-2xs);
+  margin-bottom: var(--space-0_5);
+}
+
+.voc-band-col .abd-filmstrip-fader__value {
+  font-size: var(--text-2xs);
+  margin-top: var(--space-0_5);
+}
+
+.voc-band-freq {
+  font-size: var(--text-2xs);
+  color: var(--color-text-muted);
+}

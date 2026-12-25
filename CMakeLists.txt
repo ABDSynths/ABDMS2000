@@ -18,3 +18,10 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 # La definición del target vive en dry/CMakeLists.txt.
 # ============================================================
 include("${CMAKE_CURRENT_LIST_DIR}/dry/CMakeLists.txt")
+
+add_executable(ABDMS2000_DrySmoke
+    "${CMAKE_CURRENT_LIST_DIR}/Tests/ABDMS2000_DrySmoke.cpp"
+)
+target_link_libraries(ABDMS2000_DrySmoke PRIVATE abdms2000_engine)
+enable_testing()
+add_test(NAME ABDMS2000_DrySmoke COMMAND ABDMS2000_DrySmoke)

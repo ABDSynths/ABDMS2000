@@ -14,8 +14,8 @@
  */
 
 import { describe, it, expect } from 'vitest';
-import { importFile } from '../../abdbank/src/core/importEngine.js';
-import { getModelContract } from '../../abdbank/src/contracts/modelContracts.js';
+import { importFile } from '../../../../ABDBankManager/WebUI/src/core/importEngine.js';
+import { getModelContract } from '../../../../ABDBankManager/WebUI/src/contracts/modelContracts.js';
 
 const NAME = 'ABD NATIVE';
 const PROGRAM_SIZE = 384;

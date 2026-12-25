@@ -4,6 +4,6 @@
 // Dos builds con el mismo wasm producen este fichero identico.
 
 export const WASM_FINGERPRINT = Object.freeze({
-  sha256: "2388b97c848c7ed978a1d4669ad14c8d1fa30f893f95c936b1fd3c9968cde9db",
-  bytes: 369329
+  sha256: "c517e5ef3017ae97786d444d0f7c8305ffd05319ede5ca4ba7a183483d674bfa",
+  bytes: 355980
 });

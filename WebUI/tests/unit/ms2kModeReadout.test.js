@@ -17,7 +17,10 @@ import {
   MS2K_LATCH_CLEARED_NOTICE,
 } from '../../src/contracts/ms2kModeReadout.js';
 
+import { readAppSources } from '../../tests/helpers/readAppSources.js';
+
 const APP_SOURCE = readFileSync(fileURLToPath(new URL('../../src/app.js', import.meta.url)), 'utf8');
+const APP_AND_APP_SOURCES = APP_SOURCE + readAppSources();
 
 describe('MS2000 strip mode · identity readout', () => {
   const cases = [
@@ -55,14 +58,14 @@ describe('MS2000 strip mode · identity readout', () => {
 
   it('badge and LCD notice both print the shared label', () => {
     // Badge path in refreshMs2kBottomStrip()
-    expect(APP_SOURCE).toMatch(/const nextBadge = getMs2kModeReadout\(\)\.label;/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const nextBadge = (?:ctx\.)?getMs2kModeReadout\(\)\.label;/);
     // LCD notice path in flashStripModeNotice()
-    expect(APP_SOURCE).toMatch(/const notice = buildMs2kModeNotice\(getMs2kModeState\(\)\);/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const notice = (?:ctx\.)?buildMs2kModeNotice\((?:ctx\.)?getMs2kModeState\(\)\);/);
     // Both are fed by the shared contract, never by a locally rebuilt mode string
-    expect(APP_SOURCE).toMatch(/return buildMs2kModeReadout\(getMs2kModeState\(\)\);/);;
-    expect(APP_SOURCE).not.toContain("'PROGRAM / EDIT'");
-    expect(APP_SOURCE).not.toContain("'CH LEVEL EDIT'");
-    expect(APP_SOURCE).not.toContain("'CH PAN EDIT'");
+    expect(APP_AND_APP_SOURCES).toMatch(/buildMs2kModeReadout\((?:ctx\.)?getMs2kModeState/);
+    expect(APP_AND_APP_SOURCES).not.toContain("'PROGRAM / EDIT'");
+    expect(APP_AND_APP_SOURCES).not.toContain("'CH LEVEL EDIT'");
+    expect(APP_AND_APP_SOURCES).not.toContain("'CH PAN EDIT'");
   });
 });
 
@@ -112,8 +115,8 @@ describe('MS2000 strip exit notice (caption leaves a pad mode)', () => {
   });
 
   it('caption handler prints the shared exit notice', () => {
-    expect(APP_SOURCE).toMatch(/const exitNotice = buildMs2kExitNotice\(\{/);
-    expect(APP_SOURCE).toMatch(/flashMessage\(exitNotice\.line1, exitNotice\.line2, 1600\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const exitNotice = (?:ctx\.)?buildMs2kExitNotice\(\{/);
+    expect(APP_AND_APP_SOURCES).toMatch(/flashMessage\(exitNotice\.line1, exitNotice\.line2, 1600\)/);
   });
 });
 
@@ -145,9 +148,9 @@ describe('MS2000 strip latch notices (KBD mode)', () => {
   });
 
   it('pad and KBD handlers print the shared latch notices', () => {
-    expect(APP_SOURCE).toMatch(/const latchNotice = buildMs2kPadLatchNotice\(\{/);
-    expect(APP_SOURCE).toMatch(/flashMessage\(latchNotice\.line1, latchNotice\.line2, 800\)/);
-    expect(APP_SOURCE).toMatch(/flashMessage\(MS2K_LATCH_CLEARED_NOTICE\.line1, MS2K_LATCH_CLEARED_NOTICE\.line2\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const latchNotice = (?:ctx\.)?buildMs2kPadLatchNotice\(\{/);
+    expect(APP_AND_APP_SOURCES).toMatch(/flashMessage\(latchNotice\.line1, latchNotice\.line2, 800\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/flashMessage\((?:ctx\.)?MS2K_LATCH_CLEARED_NOTICE\.line1, (?:ctx\.)?MS2K_LATCH_CLEARED_NOTICE\.line2\)/);
   });
 });
 
@@ -225,12 +228,12 @@ describe('MS2000 strip pad notices', () => {
   });
 
   it('app.js prints these notices through the shared builders', () => {
-    expect(APP_SOURCE).toMatch(/const notice = buildMs2kOctaveNotice\(\{ octaveShift: ms2kPadOctaveShift \}\);/);
-    expect(APP_SOURCE).toMatch(/const stepNotice = buildMs2kStepValueNotice\(\{/);
-    expect(APP_SOURCE).toMatch(/const levelNotice = buildMs2kBandLevelNotice\(\{/);
-    expect(APP_SOURCE).toMatch(/const panNotice = buildMs2kBandPanNotice\(\{/);
-    expect(APP_SOURCE).toMatch(/const noteNotice = buildMs2kPadNoteNotice\(\{/);
-    expect(APP_SOURCE).toMatch(/const lengthNotice = buildMs2kSeqLengthNotice\(\{/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const notice = (?:ctx\.)?buildMs2kOctaveNotice\(\{ octaveShift: (?:ctx\.)?ms2kPadOctaveShift \}\);/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const stepNotice = (?:ctx\.)?buildMs2kStepValueNotice\(\{/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const levelNotice = (?:ctx\.)?buildMs2kBandLevelNotice\(\{/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const panNotice = (?:ctx\.)?buildMs2kBandPanNotice\(\{/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const noteNotice = (?:ctx\.)?buildMs2kPadNoteNotice\(\{/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const lengthNotice = (?:ctx\.)?buildMs2kSeqLengthNotice\(\{/);
     // No hand-composed strip notice strings left in app.js
     expect(APP_SOURCE).not.toContain("'PADS = PAGE JUMP'");
     expect(APP_SOURCE).not.toContain("'PADS = STEPS 01-16'");
@@ -242,3 +245,9 @@ describe('MS2000 strip pad notices', () => {
     expect(APP_SOURCE).not.toContain('LENGTH: ');
   });
 });
+
+
+
+
+
+

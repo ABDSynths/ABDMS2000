@@ -1,0 +1,40 @@
+/* ═════════════════════════════════════════════════════════════════════
+   MAIN — UX: HERO PANEL OVERRIDE & LCD BROWSE HINT
+   ════════════════════════════════════════════════════════════════════ */
+
+.hero-panel {
+  position: relative;
+}
+
+.lcd-main-container {
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.lcd-main-container:hover {
+  border-color: var(--color-accent);
+  box-shadow: inset 0 0 14px rgba(var(--color-bg-base-rgb), 0.85), 0 0 8px rgba(var(--color-accent-rgb), 0.35);
+}
+
+.lcd-line-1-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.lcd-browse-hint {
+  font-size: var(--text-2xs);
+  font-weight: 800;
+  padding: var(--space-0_5) var(--space-2);
+  border-radius: var(--panel-radius);
+  background: color-mix(in srgb, var(--color-bg-base) 28%, transparent);
+  border: 1px solid currentColor;
+  opacity: 0.78;
+  letter-spacing: 0.4px;
+  flex-shrink: 0;
+}
+
+.lcd-main-container:hover .lcd-browse-hint {
+  opacity: 1;
+}

@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { describe, it, expect, vi, afterEach } from 'vitest';
+import { readBridgeCoreSources } from '../helpers/readBridgeCoreSources.js';
 // Guard de dirección del canal nativo → JS: lógica compartida por toda la suite.
 const here = path.dirname(fileURLToPath(import.meta.url));
 const workspaceRoot = path.resolve(here, '../../../..');
@@ -40,7 +41,7 @@ import {
 import {
   allModelContracts,
   korgAbdSm002Contract,
-} from '../../abdbank/src/contracts/gen/modelContracts.gen.js';
+} from '../../../../ABDBankManager/WebUI/src/contracts/gen/modelContracts.gen.js';
 
 /** Escucha los `hostModel` que el bridge emite en modo dev server / WASM. */
 function collectHostModel(bridge) {
@@ -273,7 +274,7 @@ describe('canal nativo → JS del WebView2 — guard de dirección (JUCE 8)', ()
   });
 
   it('el WebUI sí usa backend.emitEvent: es SU dirección', () => {
-    const bridgeCore = fs.readFileSync(path.resolve(here, '../../src/bridge/bridgeCore.js'), 'utf8');
+    const bridgeCore = readBridgeCoreSources();
 
     // El guard no es una prohibición indiscriminada: el JS emite a nativo con
     // `backend.emitEvent` y escucha al nativo con `backend.addEventListener`.

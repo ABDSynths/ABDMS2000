@@ -482,21 +482,23 @@ jobs:
         cd build/ABDMS2000_artefacts/Release || cd build/KorgMS2000Hybrid_artefacts/Release || true
 
         if [ -d "VST3" ] && [ -n "$CERT_ID" ]; then
-          codesign --force --timestamp --options runtime --sign "$CERT_ID" VST3/*.vst3 || true
-          codesign --force --timestamp --options runtime --sign "$CERT_ID" AU/*.component || true
+          codesign --force --timestamp --options runtime --sign "$CERT_ID" VST3/*.vst3
+          codesign --force --timestamp --options runtime --sign "$CERT_ID" AU/*.component
 
-          pkgbuild --component VST3/*.vst3 --install-location /Library/Audio/Plug-Ins/VST3 ABDMS2000_VST3.pkg || true
-          pkgbuild --component AU/*.component --install-location /Library/Audio/Plug-Ins/Components ABDMS2000_AU.pkg || true
+          pkgbuild --component VST3/*.vst3 --install-location /Library/Audio/Plug-Ins/VST3 ABDMS2000_VST3.pkg
+          pkgbuild --component AU/*.component --install-location /Library/Audio/Plug-Ins/Components ABDMS2000_AU.pkg
 
-          productbuild --synthesize --package ABDMS2000_VST3.pkg --package ABDMS2000_AU.pkg distribution.xml || true
-          productbuild --distribution distribution.xml --sign "$CERT_ID" ABDMS2000_Setup_Mac.pkg || true
+          productbuild --synthesize --package ABDMS2000_VST3.pkg --package ABDMS2000_AU.pkg distribution.xml
+          productbuild --distribution distribution.xml --sign "$CERT_ID" ABDMS2000_Setup_Mac.pkg
 
           if [ -n "$APPLE_ID" ] && [ -n "$APPLE_PASSWORD" ]; then
-            xcrun notarytool submit ABDMS2000_Setup_Mac.pkg --apple-id "$APPLE_ID" --password "$APPLE_PASSWORD" --team-id "$TEAM_ID" --wait || true
-            xcrun stapler staple ABDMS2000_Setup_Mac.pkg || true
+            xcrun notarytool submit ABDMS2000_Setup_Mac.pkg --apple-id "$APPLE_ID" --password "$APPLE_PASSWORD" --team-id "$TEAM_ID" --wait
+            xcrun stapler staple ABDMS2000_Setup_Mac.pkg
           fi
 
-          mv ABDMS2000_Setup_Mac.pkg ../../../ || true
+          mv ABDMS2000_Setup_Mac.pkg ../../../
+        elif [ -d "VST3" ]; then
+          codesign --force --deep --sign - VST3/*.vst3
         fi
 
     # Instalador Windows — sin cambios (cpack tolerante, artefactos `warn`).

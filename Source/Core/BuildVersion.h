@@ -3,8 +3,8 @@
 
 namespace ABDMS2000 {
     inline constexpr const char* kVersionString = "1.0.0";
-    inline constexpr const char* kBuildNumber = "2026.11.30.1023";
-    inline constexpr const char* kBuildStamp = "2026.11.30.1023/Brepro";
+    inline constexpr const char* kBuildNumber = "2026.12.25.2017";
+    inline constexpr const char* kBuildStamp = "2026.12.25.2017/Brepro";
     inline constexpr const char* kProductName = "ABDMS2000";
     inline constexpr const char* kManufacturer = "ajabadia";
 }

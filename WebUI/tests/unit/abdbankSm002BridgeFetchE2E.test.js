@@ -23,9 +23,9 @@
  */
 
 import { describe, it, expect, beforeAll } from 'vitest';
-import { planBankFetch, summarizeBankFetch, midiBridgeBlocksFetch } from '../../abdbank/src/core/fetchFlow.js';
-import { connectionRequiredMessage, connectionRequiredLabel } from '../../abdbank/src/core/transportCapabilities.js';
-import { getModelContract } from '../../abdbank/src/contracts/modelContracts.js';
+import { planBankFetch, summarizeBankFetch, midiBridgeBlocksFetch } from '../../../../ABDBankManager/WebUI/src/core/fetchFlow.js';
+import { connectionRequiredMessage, connectionRequiredLabel } from '../../../../ABDBankManager/WebUI/src/core/transportCapabilities.js';
+import { getModelContract } from '../../../../ABDBankManager/WebUI/src/contracts/modelContracts.js';
 
 const PROGRAM_SIZE = 384;  // bloque nativo v2 (opaco para el Banco)
 const BANK_SIZE = 128;     // las 8 bancas × 16 programas del MS2000
@@ -37,7 +37,7 @@ let createSoftwareTransport;
 beforeAll(async () => {
   globalThis.window = {};
   globalThis.document = { contains: () => false };
-  ({ createSoftwareTransport } = await import('../../abdbank/src/bridge/softwareTransport.js'));
+  ({ createSoftwareTransport } = await import('../../../../ABDBankManager/WebUI/src/bridge/softwareTransport.js'));
 });
 
 /** Bloque nativo v2 con el nombre en 0x00, distinto en cada plaza. */

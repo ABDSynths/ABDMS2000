@@ -1,0 +1,46 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — MOD SEQUENCER STEPS ARRAY
+   ════════════════════════════════════════════════════════════════════ */
+
+.seq-steps-array {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.seq-step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.seq-step-led {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-bg-base) 80%, var(--color-danger) 20%);
+}
+
+.seq-step-led.active {
+  background: var(--color-danger);
+  box-shadow: 0 0 8px var(--color-danger);
+}
+
+.seq-step-btn {
+  width: 100%;
+  height: 24px;
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  background: var(--color-knob-well);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-panel-border);
+  border-radius: var(--panel-radius);
+  cursor: pointer;
+}
+
+.seq-step-btn.active {
+  background: var(--color-accent);
+  color: var(--color-bg-base);
+}

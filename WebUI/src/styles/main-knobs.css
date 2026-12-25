@@ -1,0 +1,62 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — ROTARY KNOB COMPONENT
+   ════════════════════════════════════════════════════════════════════ */
+
+.rotary-control {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.knob-label {
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.knob-body {
+  cursor: pointer;
+  user-select: none;
+}
+
+.knob-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.knob-rim {
+  fill: var(--color-panel-bg);
+  stroke: rgba(var(--color-bg-base-rgb), 0.8);
+  stroke-width: 1.5;
+}
+
+.knob-cap {
+  fill: var(--color-panel-surface);
+  stroke: var(--color-panel-border);
+  stroke-width: 0.8;
+}
+
+.knob-pointer {
+  stroke: var(--color-accent);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 2px var(--color-accent));
+}
+
+.knob-center-dot {
+  fill: var(--color-bg-base);
+}
+
+.knob-value-display {
+  font-size: var(--text-2xs);
+  font-family: var(--font-lcd);
+  color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-bg-base) 40%, transparent);
+  padding: var(--space-0_5) var(--space-2);
+  border-radius: var(--panel-radius);
+  min-width: 28px;
+  text-align: center;
+}

@@ -2,7 +2,7 @@
 #include <cstdint>
 #include <string>
 #include <vector>
-#include "../../ABDSharedCode/HardwareDrivers/SysExCodec.h"
+#include "HardwareDrivers/SysExCodec.h"
 #include "MS2000ProgramData.h"
 using abd::hw::SysExCodec;
 

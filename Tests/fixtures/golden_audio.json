@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "engineId": "abdms2000",
+  "rmsL": 0.06509034,
+  "rmsR": 0.07094356,
+  "peakL": 0.34157157,
+  "peakR": 0.36359748,
+  "dcL": 0.00004327,
+  "dcR": 0.00004160,
+  "lowBandRms": 0.03554436,
+  "midBandRms": 0.04630701,
+  "highBandRms": 0.01716394,
+  "zeroCrossRate": 0.04604167,
+  "nanInfCount": 0
+}

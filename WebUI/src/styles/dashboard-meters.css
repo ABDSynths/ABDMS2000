@@ -1,0 +1,38 @@
+/* ═════════════════════════════════════════════════════════════════════
+   DASHBOARD MINI METERS
+   ════════════════════════════════════════════════════════════════════ */
+
+.mini-meter-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.mini-meter-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: var(--text-xs);
+}
+
+.mini-meter-label {
+  width: 45px;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.mini-meter-track {
+  flex: 1;
+  height: 6px;
+  background: color-mix(in srgb, var(--color-bg-base) 60%, transparent);
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--color-text-main) 8%, transparent);
+}
+
+.mini-meter-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-accent-hover), var(--color-accent));
+  border-radius: 3px;
+  transition: width 0.15s ease-out;
+}

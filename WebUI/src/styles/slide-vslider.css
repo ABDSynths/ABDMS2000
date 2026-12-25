@@ -1,0 +1,86 @@
+/* ════════════════════════════════════════════════════════════════════
+   SLIDE DRAWER — VERTICAL TACTILE SLIDER (Vector)
+   ════════════════════════════════════════════════════════════════════ */
+
+.abd-vslider {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  outline: none;
+  width: 100%;
+}
+
+.abd-vslider:focus-visible .abd-vslider__track {
+  box-shadow: 0 0 0 1px var(--color-accent), inset 0 1px 3px rgba(var(--color-bg-base-rgb), 0.6);
+}
+
+.abd-vslider__label {
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-1);
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.abd-vslider__track-container {
+  position: relative;
+  width: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.abd-vslider__track {
+  position: absolute;
+  top: var(--space-3);
+  bottom: var(--space-3);
+  width: 6px;
+  background: color-mix(in srgb, var(--color-text-main) 12%, transparent);
+  border-radius: var(--panel-radius);
+  box-shadow: inset 0 1px 3px rgba(var(--color-bg-base-rgb), 0.6);
+  pointer-events: none;
+}
+
+.abd-vslider__fill {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(180deg, var(--color-accent) 0%, color-mix(in srgb, var(--color-accent) 25%, transparent) 100%);
+  border-radius: var(--panel-radius);
+  box-shadow: 0 0 6px var(--color-accent);
+  pointer-events: none;
+}
+
+.abd-vslider__thumb {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 10px var(--color-accent), 0 2px 5px rgba(var(--color-bg-base-rgb), 0.6);
+  transform: translate(-50%, 50%);
+  pointer-events: none;
+  transition: transform 0.08s ease, box-shadow 0.1s ease;
+}
+
+.abd-vslider:hover .abd-vslider__thumb,
+.abd-vslider--active .abd-vslider__thumb {
+  transform: translate(-50%, 50%) scale(1.15);
+  box-shadow: 0 0 14px var(--color-accent), 0 0 2px var(--color-text-main), 0 3px 6px rgba(var(--color-bg-base-rgb), 0.7);
+}
+
+.abd-vslider__value {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  color: var(--color-accent);
+  margin-top: var(--space-1);
+  text-align: center;
+  min-width: 28px;
+}

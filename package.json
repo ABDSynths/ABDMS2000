@@ -27,7 +27,7 @@
     "author": "ajabadia",
     "license": "UNLICENSED",
     "dependencies": {
-        "@abdsynths/bank-manager-ui": "workspace:*",
+        "@abdsynths/bank-manager-workspace": "workspace:*",
         "@abdsynths/midi-keyb": "workspace:*",
         "@abdsynths/shared": "workspace:*"
     },

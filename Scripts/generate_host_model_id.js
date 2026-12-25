@@ -67,7 +67,7 @@ if (flags.desconocido) {
 
 /** Artefacto sincronizado que exporta los contratos canónicos. */
 const CONTRACTS_BUNDLE = path.join(
-  rootDir, 'WebUI', 'abdbank', 'src', 'contracts', 'gen', 'modelContracts.gen.js'
+  rootDir, '..', 'ABDBankManager', 'WebUI', 'src', 'contracts', 'gen', 'modelContracts.gen.js'
 );
 /** Export del contrato que identifica a este anfitrión (ABD MS2000 / SM002). */
 const HOST_CONTRACT_EXPORT = 'korgAbdSm002Contract';

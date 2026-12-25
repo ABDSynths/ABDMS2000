@@ -3,12 +3,15 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { BridgeWasm } from '../../src/bridge/bridgeWasm.js';
+import { readBridgeWasmSources } from '../helpers/readBridgeWasmSources.js';
+import { readBridgeCoreSources } from '../helpers/readBridgeCoreSources.js';
+import { readDiagnosticModalSources } from '../helpers/readDiagnosticModalSources.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const webUiRoot = path.resolve(here, '../..');
-const bridgeSource = fs.readFileSync(path.join(webUiRoot, 'src/bridge/bridgeWasm.js'), 'utf8');
+const bridgeSource = readBridgeWasmSources();
 const workletSource = fs.readFileSync(path.join(webUiRoot, 'src/wasm/ms2000Worklet.js'), 'utf8');
-const diagnosticSource = fs.readFileSync(path.join(webUiRoot, 'src/ui/diagnosticModal.js'), 'utf8');
+const diagnosticSource = readDiagnosticModalSources();
 
 // Las aserciones sobre el bundle de produccion necesitan WebUI/dist, que se
 // genera con `node Scripts/build_webui.js`. En un clon limpio no existe: el
@@ -151,10 +154,7 @@ describe('WASM raw AudioWorklet bootstrap', () => {
   });
 
   it('no mezcla la carga de patches web con el índice de fábrica nativo', async () => {
-    const coreSource = await fs.promises.readFile(
-      path.resolve(process.cwd(), 'WebUI/src/bridge/bridgeCore.js'),
-      'utf8'
-    );
+    const coreSource = readBridgeCoreSources();
     expect(coreSource).toContain('Do not apply the separate native');
     expect(coreSource).not.toContain('this.wasmBridge.loadProgram(payload.index');
   });
@@ -207,7 +207,7 @@ describe('WASM raw AudioWorklet bootstrap', () => {
       expect(productionBundle,
         `lo que se manda como debug: (${usado}) no esta unido a un false: la flag` +
         ' podria llegar en true al worklet')
-        .toMatch(new RegExp(`(?:const |let |var )${usado}=!1(?:[,;)}])`));
+        .toMatch(new RegExp(`(?:^|[^\\w$])${usado}=!1(?:[,;)}])`));
     }
     // Y el literal tampoco: si el flag se inlinea, "true" no puede llegar al worklet.
     expect(productionBundle).not.toContain('debug:!0');

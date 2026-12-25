@@ -1,14 +1,20 @@
 #pragma once
-#include <juce_audio_processors/juce_audio_processors.h>
+#if defined(ABD_EMBEDDED_STATIC) && !defined(ABDMS2000_DISABLE_SCOPE)
+#define ABDMS2000_DISABLE_SCOPE 1
+#endif
+#if !defined(ABDMS2000_DISABLE_SCOPE)
 #include <ScopeDataCollector.h>
+#endif
+#include <SynthCore/EngineTypes.h>
+#include <SynthCore/LinearSmoother.h>
 #include <array>
 #include <atomic>
 #include <memory>
 #include <string_view>
 #include <unordered_map>
 #include <vector>
-#include "AppLogger.h"
 #include "AudioThreadSnapshot.h"
+#include "FlatParamStore.h"
 #include "DSP/Effects/DelayFX.h"
 #include "DSP/Effects/Equalizer.h"
 #include "DSP/Effects/ModFX.h"
@@ -25,9 +31,6 @@ namespace ABDMS2000
 
 /**
  * @brief Puntos de inyección de tono diagnóstico en el pipeline DSP.
- *
- * Cada punto permite inyectar una onda sinusoidal de prueba para depurar
- * etapas específicas del motor de audio, simulando el hardware de test del MS2000.
  */
 enum class DiagnosticTonePoint
 {
@@ -40,48 +43,37 @@ enum class DiagnosticTonePoint
 };
 
 /**
- * @brief Motor de sintetizador principal (abstracción de hardware MS2000/microKORG).
- *
- * La arquitectura de dos timbres (Single/Split/Layer) replica exactamente el
- * comportamiento del equipo físico: cada timbre tiene sus propios parámetros y su
- * propio juego de voces, con modo y reparto de voces globales del programa.
- *
- * @note Este motor es completamente thread-safe para el thread de audio y
- *       proporciona snapshoting a 60 FPS para ABDScope.
+ * @brief Motor de sintetizador principal (MS2000/microKORG, arquitectura de dos timbres).
  */
 class SynthEngine
 {
   public:
-    explicit SynthEngine(juce::AudioProcessorValueTreeState &apvts);
+    SynthEngine();
     ~SynthEngine() = default;
 
     // Inicialización del motor con buffer size de la DAW
     void prepare(double sampleRate, int samplesPerBlock);
     void reset();
 
+    void bindParameterSource(std::atomic<float> *(*resolvePtr)(void *userData, const char *id) noexcept, void *userData);
+    void bindFlatParamStore(FlatParamStore &store);
+    void updateParameters() noexcept;
+    void updateParameters(const abd::synth::ParamReadContext &ctx) noexcept;
+
   public:
     // Helpers publicos usados por la suite de C++.
-    [[nodiscard]] ModSequencer &testGetModSequencer() const noexcept
-    {
-        return const_cast<SynthEngine &>(*this).modSeq_;
-    }
-    [[nodiscard]] const VoiceParameters &testGetVoiceParamsA() const noexcept
-    {
-        return voiceParamsA_;
-    }
-    [[nodiscard]] const VoiceParameters &testGetVoiceParamsB() const noexcept
-    {
-        return voiceParamsB_;
-    }
-    void testApplySeqModulation(bool second, VoiceParameters &out) const noexcept
-    {
-        const_cast<SynthEngine &>(*this).applySeqModulation(second, out);
-    }
+    [[nodiscard]] ModSequencer &testGetModSequencer() const noexcept { return const_cast<SynthEngine &>(*this).modSeq_; }
+    [[nodiscard]] const VoiceParameters &testGetVoiceParamsA() const noexcept { return voiceParamsA_; }
+    [[nodiscard]] const VoiceParameters &testGetVoiceParamsB() const noexcept { return voiceParamsB_; }
+    void testApplySeqModulation(bool second, VoiceParameters &out) const noexcept { const_cast<SynthEngine &>(*this).applySeqModulation(second, out); }
 
     // Procesa un bloque de audio completo (thread de audio)
-    void processBlock(juce::AudioBuffer<float> &buffer,
-                      juce::MidiBuffer &midiMessages,
-                      juce::AudioPlayHead *playHead = nullptr);
+    void processBlock(abd::synth::AudioBlockView buffer,
+                      const abd::synth::MidiEvent *midiEvents,
+                      int numMidiEvents,
+                      float hostBpm = 0.0f,
+                      bool hostPlaying = false,
+                      double hostPpq = 0.0);
 
     // Snapshot de telemetría para ABDScope (lock-free, POE)
     const AudioThreadSnapshot &getSnapshot() const noexcept
@@ -100,18 +92,9 @@ class SynthEngine
     void enqueueAllNotesOff() noexcept;
 
     // Ruedas de control (no bloqueantes)
-    void setPitchBend(float bendMinus1to1) noexcept
-    {
-        pitchBendValue_.store(bendMinus1to1, std::memory_order_relaxed);
-    }
-    void setModWheel(float mod0to1) noexcept
-    {
-        modWheelValue_.store(mod0to1, std::memory_order_relaxed);
-    }
-    void setAftertouch(float at0to1) noexcept
-    {
-        aftertouchValue_.store(at0to1, std::memory_order_relaxed);
-    }
+    void setPitchBend(float bendMinus1to1) noexcept { pitchBendValue_.store(bendMinus1to1, std::memory_order_relaxed); }
+    void setModWheel(float mod0to1) noexcept { modWheelValue_.store(mod0to1, std::memory_order_relaxed); }
+    void setAftertouch(float at0to1) noexcept { aftertouchValue_.store(at0to1, std::memory_order_relaxed); }
     void setTempoBPM(float bpm) noexcept
     {
         if (bpm >= 20.0f && bpm <= 300.0f)
@@ -121,48 +104,29 @@ class SynthEngine
     // Diagnóstico (solo en desarrollo)
     void setTestToneEnabled(bool enabled) noexcept;
     void setDiagnosticTone(int point, float freqHz = 440.0f, float level = 0.25f) noexcept;
-    void setDiagnosticBypass(const juce::String &stage, bool enabled) noexcept;
+    void setDiagnosticBypass(std::string_view stage, bool enabled) noexcept;
+    void setDiagnosticBypass(const char *stage, bool enabled) noexcept
+    {
+        setDiagnosticBypass(stage != nullptr ? std::string_view(stage) : std::string_view{}, enabled);
+    }
     void resetAllDiagnosticBypasses() noexcept;
     [[nodiscard]] int getDiagnosticTonePoint() const noexcept;
+#if !defined(ABDMS2000_DISABLE_SCOPE)
     [[nodiscard]] const abd::scope::ScopeDataCollector &getScopeCollector() const noexcept;
+#endif
     [[nodiscard]] double getSampleRate() const noexcept;
 
-    [[nodiscard]] ModSequencer &getModSequencer() noexcept
-    {
-        return modSeq_;
-    }
+    [[nodiscard]] ModSequencer &getModSequencer() noexcept { return modSeq_; }
+    [[nodiscard]] Arpeggiator &getArpeggiator() noexcept { return arpeggiator_; }
+    [[nodiscard]] ModFX &getModFX() noexcept { return modFX_; }
+    [[nodiscard]] DelayFX &getDelayFX() noexcept { return delayFX_; }
+    [[nodiscard]] Equalizer &getMasterEQ() noexcept { return masterEQ_; }
+    [[nodiscard]] Vocoder16Band &getVocoder() noexcept { return vocoder_; }
 
-    [[nodiscard]] Arpeggiator &getArpeggiator() noexcept
-    {
-        return arpeggiator_;
-    }
-    [[nodiscard]] ModFX &getModFX() noexcept
-    {
-        return modFX_;
-    }
-    [[nodiscard]] DelayFX &getDelayFX() noexcept
-    {
-        return delayFX_;
-    }
-    [[nodiscard]] Equalizer &getMasterEQ() noexcept
-    {
-        return masterEQ_;
-    }
-    [[nodiscard]] Vocoder16Band &getVocoder() noexcept
-    {
-        return vocoder_;
-    }
-
-    // Sincronización completa de parámetros desde APVTS
-    void updateParametersFromAPVTS() noexcept;
     void triggerArpNote(int note, float velocity, bool isNoteOn) noexcept;
-
-    // Referencias públicas (evitar copia en el thread de audio)
-    juce::AudioProcessorValueTreeState &apvts_;
 
     // Helpers pinchados por DSPCoreTests (timbre params + mod-seq apply).
     float paramValueById(const char *id, float defaultVal = 0.0f) const noexcept;
-    float paramValueById(const juce::String &id, float defaultVal) const noexcept;
     float paramValue(bool second, const char *id, float defaultVal = 0.0f) const noexcept;
 
     /** Vuelca en `out` todos los parámetros del timbre (1 si `second` es false, 2 si no). */
@@ -252,12 +216,15 @@ class SynthEngine
     std::atomic<bool> diagBypassModFX_ {false};
     std::atomic<bool> diagBypassDelayFX_ {false};
     std::atomic<bool> diagBypassMasterEQ_ {false};
-    double testTonePhase_ {0.0};
-    juce::LinearSmoothedValue<float> smoothedMasterGain_ {0.8f};
+    abd::synth::PhaseReal testTonePhase_ {0};
+    float vocLfoPhase_ {0.0f};
+    abd::synth::LinearSmoother<float> smoothedMasterGain_ {0.8f};
+    const abd::synth::ParamReadContext *activeParamCtx_ {nullptr};
     bool wasHostPlaying_ {false};
     double hostPpqPosition_ {0.0};
     int idleTailSamplesRemaining_ {0};
 
+#if !defined(ABDMS2000_DISABLE_SCOPE)
     // ── ABDScope taps (native C++ capture, block-flushed) ──
     abd::scope::ScopeDataCollector scopeCollector_;
     abd::scope::ScopeTap *tapMaster_ {nullptr};
@@ -278,9 +245,13 @@ class SynthEngine
 
     void registerScopeTaps();
     void flushScopeTaps(int numSamples) noexcept;
-    void dispatchMidiMessage(const juce::MidiMessage &msg);
+#endif
+    void dispatchMidiEvent(const abd::synth::MidiEvent &ev);
 
-    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(SynthEngine)
+    SynthEngine(const SynthEngine &) = delete;
+    SynthEngine &operator=(const SynthEngine &) = delete;
 };
+
+using SynthEngineCore = SynthEngine;
 
 }  // namespace ABDMS2000

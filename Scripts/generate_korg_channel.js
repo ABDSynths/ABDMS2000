@@ -68,7 +68,7 @@ if (flags.desconocido) {
 
 /** Artefacto sincronizado que exporta los contratos canónicos. */
 const CONTRACTS_BUNDLE = path.join(
-  rootDir, 'WebUI', 'abdbank', 'src', 'contracts', 'gen', 'modelContracts.gen.js'
+  rootDir, '..', 'ABDBankManager', 'WebUI', 'src', 'contracts', 'gen', 'modelContracts.gen.js'
 );
 /** Contrato del que sale la cabecera de Korg (MS2000 y microKORG comparten formato). */
 const CONTRACT_MODEL_ID = 'korg-ms2000';

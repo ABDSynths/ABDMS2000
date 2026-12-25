@@ -1,0 +1,88 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — NAVBAR & BRAND & AUDIO INIT
+   ════════════════════════════════════════════════════════════════════ */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  background: color-mix(in srgb, var(--color-bg-base) 88%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-panel-border);
+  box-shadow: 0 4px 18px rgba(var(--color-bg-base-rgb), 0.6);
+  padding: 0 var(--space-5);
+  flex-shrink: 0;
+  z-index: 30;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.brand-title {
+  font-weight: 700;
+  font-size: var(--text-base);
+  letter-spacing: 0.5px;
+  color: var(--color-accent);
+}
+
+/* WASM / Web Audio Button */
+.audio-init-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-panel-surface);
+  border: 1px solid var(--color-panel-border);
+  color: var(--color-text-muted);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--border-radius-sm);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+}
+
+.audio-init-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.audio-init-btn.active {
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.audio-led {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-text-dim);
+  transition: all 0.2s ease;
+}
+
+.audio-init-btn.active .audio-led {
+  background: var(--color-accent);
+  box-shadow: 0 0 8px var(--color-accent);
+}
+
+.mode-selector {
+  display: flex;
+  background: var(--color-bg-base);
+  padding: var(--space-1);
+  border-radius: var(--chassis-radius);
+  border: 1px solid var(--color-panel-border);
+}
+
+/* .mode-tab fue retirado: el selector universal del paquete pinta el <select>. */

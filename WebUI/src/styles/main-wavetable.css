@@ -1,0 +1,5 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — WAVETABLE — barril (mantiene rutas existentes de importación)
+   ════════════════════════════════════════════════════════════════════ */
+@import './main-wt-overlay.css';
+@import './main-wt-cards.css';

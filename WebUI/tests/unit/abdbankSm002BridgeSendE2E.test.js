@@ -25,8 +25,8 @@
  */
 
 import { describe, it, expect, beforeAll } from 'vitest';
-import { awaitsWriteConfirmation } from '../../abdbank/src/core/transportCapabilities.js';
-import { getModelContract } from '../../abdbank/src/contracts/modelContracts.js';
+import { awaitsWriteConfirmation } from '../../../../ABDBankManager/WebUI/src/core/transportCapabilities.js';
+import { getModelContract } from '../../../../ABDBankManager/WebUI/src/contracts/modelContracts.js';
 
 const PROGRAM_SIZE = 384;  // bloque nativo v2 (v1 = 128 B se sigue aceptando al leer)
 const BANK_SIZE = 128;
@@ -37,7 +37,7 @@ let createSoftwareTransport;
 beforeAll(async () => {
   globalThis.window = {};
   globalThis.document = { contains: () => false };
-  ({ createSoftwareTransport } = await import('../../abdbank/src/bridge/softwareTransport.js'));
+  ({ createSoftwareTransport } = await import('../../../../ABDBankManager/WebUI/src/bridge/softwareTransport.js'));
 });
 
 /** Bloque nativo v2 con el nombre en 0x00, distinto en cada plaza. */

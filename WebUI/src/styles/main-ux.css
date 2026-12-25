@@ -1,0 +1,7 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — UX — barril (mantiene rutas existentes de importación)
+   ════════════════════════════════════════════════════════════════════ */
+@import './main-ux-hero.css';
+@import './main-ux-bank.css';
+@import './main-ux-preset.css';
+@import './main-ux-preset-slot.css';

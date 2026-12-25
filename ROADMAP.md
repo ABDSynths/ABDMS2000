@@ -56,6 +56,7 @@
 | **MS2K.5** | **Perfil y procedencia por slot en el banco** | ✅ Completado | Añadido `profile`, `modelId`, `sourceFunction` (`0x40`/`0x4C`) y `sourceHash` al slot; el contrato compartido del BankManager expone y conserva el perfil por slot. El export elige el códec por slot, no por el `synthMode` global. El mapa microKORG ya omite Mod Seq y expone las 8 bandas del vocoder (no las 16 del MS2000), alineándose con la especificación de 0x23 en rango 0..5. |
 | **MS2K.6** | **Diagnóstico y dry-run de import/export** | ✅ Completado | `ImportReport` y `ExportReport` con frames válidos/inválidos y motivo; perfil detectado y perfil activo; **parámetros `clampedCount`/`ignoredCount` (reutiliza N13)**: cuenta de bytes clamped/clamped ignorados durante migración de perfil; perfil detectado y perfil activo; parámetros que cambiarían y hash del resultado. Un modo «dry-run» calcula el `.syx` de salida sin escribir ni enviar. |
 | **MS2K.7** | **DRY LCD: LcdTextFormatter de ABDShared** | 🟡 En progreso | `LCDMenuFormatter.h` delegado a `abd::synth::LcdTextFormatter` (`pad16`, `formatPlayMode`, etc.). ✅ Completado desacoplar el switch monolítico de parámetros para inyectar `DWGSTables` y enums mediante tabla de metadatos externa sin acoplamiento duro. |
+| **MS2K.8** | **Portabilidad Multi-Plataforma (`T8.2`..`T8.5`)** | 🟡 `T8.2` hecho | Ver detalle abajo y en [`../ABDShared/ROADMAP.md`](../ABDShared/ROADMAP.md) (Bloque 8). `abdms2000_core_pure` (0 JUCE), `FlatParamStore`, `PhaseReal`, perfil embebido 4v `float32`/estático (`32 152 B`). Pendientes: FM-1 (`T8.3`), Raspberry Pi ARM64 (`T8.4`) y WASM puro (`T8.5`). |
 | **N11** | **Decisión y validación de KBD Octave por perfil (byte 0x25)** | 🟡 En definicion | **Alto impacto, bajo esfuerzo**: Validar el clamping del byte `0x25` (KBD Octave) por synthMode: microKORG fuerza rango -3..+3 mientras que MS2000 usa el rango completo del hardware. Documentar y agregar validación en `parseFrame()`. Reutiliza `effectiveModSeqOn` pattern y fusiona el aspecto de decisión/design con el de validación/clamping. **Inspirado en N11 de BRAINSTORM.md, fusionado con aspectos de N16.** |
 | **N12** | **Validación de perfil en export de CC#89 (Mod Seq)** | 🟡 En definicion | **Alto impacto, bajo esfuerzo**: El byte CC#89 (Mod Seq) está soportado en MS2000 (`synthMode=0`) pero explícitamente inhibido en microKORG (`synthMode=1`) mediante `effectiveModSeqOn()` que retorna 0. Agregar `getModSeqExportIssue(synthMode)` al contrato público que devuelve un objeto descriptivo similar a `getArpResolutionExportIssue`. **Inspirado en N12 de BRAINSTORM.md.** |
 | **N13** | **Reportes de import/export con métricas de clamping por perfil** | 🟡 En definicion | **Impacto medio, esfuerzo bajo**: Agregar `clampedCount` y `ignoredCount` a los reportes `ImportReport`/`ExportReport` proporciona datos concretos sobre qué datos se perdieron durante migración de perfil. Reutiliza `detectedProfile` y `sourceFunction` ya añadidos en MS2K.5. **Inspirado en N13 de BRAINSTORM.md.** |
@@ -80,4 +81,20 @@
 **Conclusión:** Dos reglas explícitas sustituyen la contradicción anterior:
 1. El cache `decisionKey` determina si se pregunta por interpretación de perfil ambiguo.
 2. El byte `0x71` inequívocamente microKORG siempre exige consentimiento global para cambiar el perfil activo, no solo evitar la pregunta de interpretación.
+
+---
+
+## 🌐 MS2K.8 — Portabilidad Multi-Plataforma y Desacople de JUCE (`ABDShared T8.2`..`T8.5`)
+
+> **Plan maestro y normativa:** [`../ABDShared/ROADMAP.md`](../ABDShared/ROADMAP.md) (Bloque 8) · [`../ABDShared/Docs/architecture/GUIA_CREACION_SINTETIZADORES.md`](../ABDShared/Docs/architecture/GUIA_CREACION_SINTETIZADORES.md) (§4.9).
+
+- [x] **`T8.2` — Desacople completo de `ABDMS2000` (`2026-12-02`):**
+  - Target puro [`abdms2000_core_pure`](CMakeLists.txt) (C++20, `ABDMS2000_CORE_PURE_CPP=1`, **0 JUCE**), [`FlatParamStore.h`](Source/Core/FlatParamStore.h), `PhaseReal` en `DWGSOscillator` y tono diagnóstico, `abd::synth::LinearSmoother` (de [`ABDShared/Code/SynthCore/LinearSmoother.h`](../ABDShared/Code/SynthCore/LinearSmoother.h)), `ABDMS2000_MAX_VOICES` configurable (`32` Full / `4` embebido), `ABDMS2000_DISABLE_SCOPE` y tablas `DWGSTables` acotadas a los `64` slots hardware bajo `ABD_EMBEDDED_STATIC`.
+  - **Métricas verificadas (`2026-12-02`):**
+    - `ABDMS2000_CorePureSmokeTest`: `max_voices=32`, `sizeof(PhaseReal)=8`, `scope=1`, `sizeof(SynthEngineCore)=109 704 B`, `rms=0.094585`.
+    - `ABDMS2000_CoreEmbeddedTest`: `max_voices=4`, `sizeof(PhaseReal)=4`, `scope=0`, `sizeof(SynthEngineCore)=32 152 B`, `rms=0.094585`.
+    - `ABDMS2000_Tests` (`559/559`), `ABDMS2000_Benchmarks --ci` (`0` allocs en `processBlock`), `ABDMS2000_Standalone` (`ABDMS2000.exe`) y Vitest (`23/23` suites, `263/263` tests) en verde.
+- [ ] **`T8.3` — Prueba de humo M-VAVE FM-1 (`pi32v2-llvm` + `felucca-bsp`):** Compilar el perfil embebido de 4 voces (`float32`, estático, sin Scope) con `-fno-exceptions -fno-rtti -Os` y medir huella real de Flash XIP (especial atención a `MS2000HardwareDWGSData.h` y tablas) y SRAM en `AC7911B`.
+- [ ] **`T8.4` — Host Linux headless ARM64 para Raspberry Pi (Pi 5 / Pi 4 / Pi 400 / Pi Zero 2 W):** Host mínimo ALSA/`miniaudio`/JACK + RawMIDI + carga de programas SysEx sobre `abdms2000_core_pure` (sin JUCE GUI ni WebView2).
+- [ ] **`T8.5` — Migración de `ABDMS2000/wasm/` a `abdms2000_core_pure`:** Enlazar Emscripten directamente a `abdms2000_core_pure` unificando `WasmBridge` sobre `SynthEngineCore::processBlock(AudioBlockView, ...)` y eliminando el subconjunto separado `MS2000_DSP_SOURCES_WASM`.
 

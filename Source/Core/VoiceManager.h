@@ -72,11 +72,15 @@ struct VoiceSlotState
  * - Portamento con glide (fingered/legato en Mono/Unison, per-voice en Poly)
  * - Soporte de HOLD / Latch
  */
+#ifndef ABDMS2000_MAX_VOICES
+#define ABDMS2000_MAX_VOICES 32
+#endif
+
 class VoiceManager
 {
   public:
     static constexpr size_t NUM_HW_VOICES = 4;
-    static constexpr size_t MAX_EXPANDED_VOICES = 32;
+    static constexpr size_t MAX_EXPANDED_VOICES = static_cast<size_t>(ABDMS2000_MAX_VOICES);
 
     VoiceManager() = default;
 

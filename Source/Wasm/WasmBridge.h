@@ -66,4 +66,9 @@ extern "C"
      * Resets patch to canonical "Init Synth" default.
      */
     WASM_EXPORT void initPatch();
+
+    /**
+     * Randomizes musical synthesis parameters from a factory patch base.
+     */
+    WASM_EXPORT void randomizePatch();
 }

@@ -1,0 +1,109 @@
+/* ════════════════════════════════════════════════════════════════════
+   MAIN — UX: BANK A..H & TIMBRE 1/2 MATRIX
+   ════════════════════════════════════════════════════════════════════ */
+
+.bank-timbre-matrix {
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-3);
+}
+
+.bank-quick-row,
+.timbre-quick-row {
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.matrix-mini-label {
+  font-family: var(--font-lcd);
+  font-size: var(--text-2xs);
+  font-weight: 800;
+  color: var(--color-text-muted);
+  letter-spacing: 0.6px;
+  width: 28px;
+  text-align: right;
+  margin-right: var(--space-1);
+  user-select: none;
+}
+
+.bank-quick-btn {
+  background: var(--color-panel-bg);
+  border: 1px solid var(--color-panel-border);
+  color: var(--color-text-main);
+  font-family: var(--font-lcd);
+  font-size: var(--text-2xs);
+  font-weight: 800;
+  width: 21px;
+  height: 20px;
+  padding: 0;
+  border-radius: var(--panel-radius);
+  cursor: pointer;
+  transition: all 0.12s ease;
+  text-align: center;
+}
+
+.bank-quick-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.bank-quick-btn.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-bg-base);
+  box-shadow: 0 0 6px rgba(var(--color-accent-rgb), 0.5);
+}
+
+.timbre-quick-btn {
+  background: var(--color-panel-bg);
+  border: 1px solid var(--color-panel-border);
+  color: var(--color-text-main);
+  font-family: var(--font-lcd);
+  font-size: var(--text-2xs);
+  font-weight: 800;
+  padding: var(--space-1) var(--space-3);
+  height: 20px;
+  border-radius: var(--panel-radius);
+  cursor: pointer;
+  transition: all 0.12s ease;
+  letter-spacing: 0.4px;
+}
+
+.timbre-quick-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.timbre-quick-btn.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-bg-base);
+  box-shadow: 0 0 6px rgba(var(--color-accent-rgb), 0.5);
+}
+
+.timbre-mode-pill {
+  background: color-mix(in srgb, var(--color-accent) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 40%, transparent);
+  color: var(--color-accent);
+  font-family: var(--font-lcd);
+  font-size: var(--text-2xs);
+  font-weight: 800;
+  padding: var(--space-1) var(--space-3);
+  height: 20px;
+  border-radius: var(--panel-radius);
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.timbre-mode-pill:hover {
+  background: var(--color-accent);
+  color: var(--color-bg-base);
+}
+
+#btn-compare.active {
+  background: var(--color-warning);
+  border-color: color-mix(in srgb, var(--color-warning) 60%, var(--color-text-main));
+  color: var(--color-bg-base);
+  box-shadow: 0 0 10px rgba(var(--color-warning-rgb), 0.75);
+}

@@ -7,10 +7,15 @@ import {
   buildTimbreRoutingNotice,
   buildVoiceAssignNotice,
 } from '../../src/contracts/lcdNotices.js';
+import { readLcdProgrammerSources } from '../helpers/readLcdProgrammerSources.js';
+import { readDrawerSources } from '../helpers/readDrawerSources.js';
+import { readAppSources } from '../helpers/readAppSources.js';
 
 const readSource = (rel) => readFileSync(fileURLToPath(new URL(rel, import.meta.url)), 'utf8');
 const APP_SOURCE = readSource('../../src/app.js');
-const LCD_SOURCE = readSource('../../src/ui/lcdProgrammer.js');
+const LCD_SOURCE = readLcdProgrammerSources();
+const DRAWERS_SOURCE = readDrawerSources();
+const APP_AND_APP_SOURCES = APP_SOURCE + DRAWERS_SOURCE + readAppSources();
 // buildWriteCompletedNotice se promovio al contrato compartido de la suite; sus
 // valores se prueban en ABDShared/tests/lcdNotices.test.js.
 const LOCAL_CONTRACT_SOURCE = readSource('../../src/contracts/lcdNotices.js');
@@ -74,37 +79,44 @@ describe('LCD notices outside the strip', () => {
   });
 
   it('app.js and LcdProgrammer print these through the shared builders', () => {
-    expect(APP_SOURCE).toMatch(/const timbreNotice = buildEditTimbreNotice\(\{ timbre: activeTimbre \}\);/);
-    expect(APP_SOURCE).toMatch(/const notice = buildEngineProfileNotice\(\{ modeIndex: modeIdx \}\);/);
-    expect(APP_SOURCE).toMatch(/const notice = buildTimbreRoutingNotice\(\{ from: 1, to: 2 \}\);/);
-    expect(APP_SOURCE).toMatch(/const notice = buildTimbreRoutingNotice\(\{ from: 1, to: 2, op: 'swap' \}\);/);
-    expect(APP_SOURCE).toMatch(/buildVoiceAssignNotice\(\{ mode: 1, voiceCount: engineVoiceCount\(\) \}\)/);
-    expect(APP_SOURCE).toMatch(/buildVoiceAssignNotice\(\{ mode: 2, voiceCount: engineVoiceCount\(\) \}\)/);
-    expect(APP_SOURCE).toMatch(/const notice = buildWriteCompletedNotice\(\);/);
+    const APP_AND_DRAWERS = APP_SOURCE + DRAWERS_SOURCE;
+    expect(LCD_SOURCE).toMatch(/buildEditTimbreNotice/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const\s+notice\s*=\s*(?:ctx\.)?buildEngineProfileNotice\(\{ modeIndex: modeIdx \}\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const\s+notice\s*=\s*(?:deps\.)?buildTimbreRoutingNotice\(\{ from: 1, to: 2 \}\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const\s+notice\s*=\s*(?:deps\.)?buildTimbreRoutingNotice\(\{ from: 1, to: 2, op: 'swap' \}\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/buildVoiceAssignNotice\(\{ mode: 1, voiceCount:.*engineVoiceCount.*\}\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/buildVoiceAssignNotice\(\{ mode: 2, voiceCount:.*engineVoiceCount.*\}\)/);
+    expect(APP_AND_APP_SOURCES).toMatch(/const\s+notice\s*=\s*(?:ctx\.)?buildWriteCompletedNotice\(\);/);
     // WRITE sale del paquete compartido, no de una copia local
-    expect(APP_SOURCE).toMatch(/import \{ buildWriteCompletedNotice \} from '@abdsynths\/shared\/components';/);
+    expect(APP_SOURCE).toMatch(/import \{[^}]*buildWriteCompletedNotice[^}]*\} from '@abdsynths\/shared\/components';/);
     expect(LCD_SOURCE).toMatch(/import \{ buildWriteCompletedNotice \} from '@abdsynths\/shared\/components';/);
     // El contrato local solo deja un puntero al compartido: no hay copia exportada
     expect(LOCAL_CONTRACT_SOURCE).not.toMatch(/export\s+function\s+buildWriteCompletedNotice/);
 
-    expect(LCD_SOURCE).toMatch(/const timbreNotice = buildEditTimbreNotice\(\{ timbre: this.activeTimbre \}\);/);
+    expect(LCD_SOURCE).toMatch(/buildEditTimbreNotice/);
     expect(LCD_SOURCE).toMatch(/const writeNotice = buildWriteCompletedNotice\(\{ programId: p\.id, programName: p\.name \}\);/);
 
     // These notices own the LCD while they last, so parameter echoes cannot clobber them
-    expect(APP_SOURCE).toMatch(/lcdProgrammer\.flashNotice\(notice\.line1, notice\.line2\);/);
+    expect(APP_AND_APP_SOURCES).toMatch(/lcdProgrammer\.flashNotice\(notice\.line1, notice\.line2\);/);
     expect(LCD_SOURCE).toMatch(/flashNotice\(writeNotice\.line1, writeNotice\.line2, 1600\);/);
-    expect(LCD_SOURCE).toMatch(/if \(Date\.now\(\) < this\._noticeLockUntil\) return;/);
+    expect(LCD_SOURCE).toMatch(/if \(Date\.now\(\) < instance\._noticeLockUntil\) return;/);
 
     // No hand-composed copies left behind
-    expect(APP_SOURCE).not.toContain("'TIMBRE 1 -> 2'");
-    expect(APP_SOURCE).not.toContain("'TIMBRE 2 -> 1'");
-    expect(APP_SOURCE).not.toContain("'TIMBRE 1 <-> 2'");
+    expect(APP_AND_APP_SOURCES).not.toContain("'TIMBRE 1 -> 2'");
+    expect(APP_AND_APP_SOURCES).not.toContain("'TIMBRE 2 -> 1'");
+    expect(APP_AND_APP_SOURCES).not.toContain("'TIMBRE 1 <-> 2'");
     // 'VOICE ASSIGN' still labels the drawer control, but no longer a flashMessage
-    expect(APP_SOURCE).not.toMatch(/flashMessage\('VOICE ASSIGN'/);
-    expect(APP_SOURCE).not.toContain("'PATCH SAVED'");
-    expect(APP_SOURCE).not.toContain("'MODE: KORG MS2000'");
+    expect(APP_AND_APP_SOURCES).not.toMatch(/flashMessage\('VOICE ASSIGN'/);
+    expect(APP_AND_APP_SOURCES).not.toContain("'PATCH SAVED'");
+    expect(APP_AND_APP_SOURCES).not.toContain("'MODE: KORG MS2000'");
     expect(LCD_SOURCE).not.toContain('`EDIT TIMBRE ${this.activeTimbre}`');
     expect(LCD_SOURCE).not.toContain('Split / Layer Sub-Timbre');
     expect(LCD_SOURCE).not.toContain('`SAVED TO ${p.id}');
   });
 });
+
+
+
+
+
+

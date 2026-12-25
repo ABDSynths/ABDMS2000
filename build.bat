@@ -6,19 +6,7 @@ echo          ABDMS2000 - Compilacion Release
 echo =======================================================
 
 echo [0/6] Sincronizando modulos compartidos...
-REM NOTA: keyboard.js y utils.js se importan desde @abdsynths/midi-keyb (ABDSharedCode)
-REM via Vite workspace. El CSS se importa via JS en app.js. No mantener forks locales.
-REM Ver Scripts/SYNC_DOCUMENTATION.md para el inventario completo de sincronizaciones.
-node Scripts/sync_bankmanager.js
-if %ERRORLEVEL% neq 0 (
-    echo [ERROR] Fallo al sincronizar ABDBankManager.
-    goto error_exit
-)
-node Scripts/sync_bankmanager_ui.js
-if %ERRORLEVEL% neq 0 (
-    echo [ERROR] Fallo al sincronizar BankManagerModal desde packages/ui.
-    goto error_exit
-)
+REM Bank Manager unificado Zero-Iframe se importa directo desde @abdsynths/shared.
 node Scripts/sync_scope.js
 if %ERRORLEVEL% neq 0 (
     echo [ERROR] Fallo al sincronizar ABDScope.

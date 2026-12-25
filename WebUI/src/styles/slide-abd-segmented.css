@@ -1,0 +1,119 @@
+/* ════════════════════════════════════════════════════════════════════
+   SLIDE DRAWER — ABD SEGMENTED (SHAREDASSETS WRAPPER)
+   ════════════════════════════════════════════════════════════════════ */
+
+.abd-segmented,
+.abd-segmented--labelled,
+.drawer-section-card .abd-segmented,
+.drawer-section-card .abd-segmented--labelled {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  box-sizing: border-box !important;
+}
+
+.abd-segmented__label,
+.drawer-section-card .abd-segmented__label {
+  text-align: center !important;
+  margin-bottom: var(--space-2) !important;
+  width: 100% !important;
+  font-size: var(--text-xs) !important;
+  letter-spacing: 0.08em !important;
+}
+
+.abd-segmented__group,
+.drawer-section-card .abd-segmented__group {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  box-sizing: border-box !important;
+}
+
+.abd-segmented__segment,
+.drawer-section-card .abd-segmented__segment {
+  flex: 1 0 0px !important;
+  min-width: max-content !important;
+  padding: var(--space-2) var(--space-5) !important;
+  font-size: var(--text-xs) !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  box-sizing: border-box !important;
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   MULTI-ROW & GRID SEGMENTED BUTTON LAYOUTS
+   ════════════════════════════════════════════════════════════════════ */
+
+.abd-segmented--wrap .abd-segmented__group,
+.drawer-section-card .abd-segmented--wrap .abd-segmented__group {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: var(--space-2) !important;
+}
+
+.abd-segmented--wrap .abd-segmented__segment,
+.drawer-section-card .abd-segmented--wrap .abd-segmented__segment {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding: var(--space-2) var(--space-1) !important;
+  font-size: var(--text-xs) !important;
+  border-radius: var(--panel-radius) !important;
+  margin-left: 0 !important;
+}
+
+/* 5-column grid (ModSeq Time Resolution: 10 items in 2 rows of 5) */
+.abd-segmented--grid-5 .abd-segmented__group,
+.drawer-section-card .abd-segmented--grid-5 .abd-segmented__group {
+  display: grid !important;
+  grid-template-columns: repeat(5, 1fr) !important;
+  gap: var(--space-2) !important;
+}
+
+.abd-segmented--grid-5 .abd-segmented__segment,
+.drawer-section-card .abd-segmented--grid-5 .abd-segmented__segment {
+  min-width: 0 !important;
+  padding: var(--space-2) var(--space-1) !important;
+  font-size: var(--text-xs) !important;
+  border-radius: var(--panel-radius) !important;
+  margin-left: 0 !important;
+}
+
+/* 6-column wrap (LFO Sync Note Division: 11 items -> 6 in row 1, 5 in row 2) */
+.abd-segmented--grid-6 .abd-segmented__group,
+.drawer-section-card .abd-segmented--grid-6 .abd-segmented__group {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: var(--space-2) !important;
+}
+
+.abd-segmented--grid-6 .abd-segmented__segment,
+.drawer-section-card .abd-segmented--grid-6 .abd-segmented__segment {
+  flex: 1 0 calc(16.66% - var(--space-2)) !important;
+  min-width: 0 !important;
+  padding: var(--space-2) var(--space-1) !important;
+  font-size: var(--text-xs) !important;
+  border-radius: var(--panel-radius) !important;
+  margin-left: 0 !important;
+}
+
+/* 8-column grid (ModSeq Last Step: 16 items in 2 rows of 8) */
+.abd-segmented--grid-8 .abd-segmented__group,
+.drawer-section-card .abd-segmented--grid-8 .abd-segmented__group {
+  display: grid !important;
+  grid-template-columns: repeat(8, 1fr) !important;
+  gap: var(--space-2) !important;
+}
+
+.abd-segmented--grid-8 .abd-segmented__segment,
+.drawer-section-card .abd-segmented--grid-8 .abd-segmented__segment {
+  min-width: 0 !important;
+  padding: var(--space-2) var(--space-1) !important;
+  font-size: var(--text-xs) !important;
+  font-weight: 700 !important;
+  border-radius: var(--panel-radius) !important;
+  margin-left: 0 !important;
+}

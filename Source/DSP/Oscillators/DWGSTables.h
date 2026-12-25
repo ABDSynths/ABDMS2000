@@ -28,7 +28,11 @@ class DWGSTables
   public:
     static constexpr size_t NUM_STANDARD_TABLES = 64;
     static constexpr size_t NUM_AKWF_TABLES = 128;
+#if defined(ABD_EMBEDDED_STATIC)
+    static constexpr size_t MAX_EXPANDED_TABLES = NUM_STANDARD_TABLES;
+#else
     static constexpr size_t MAX_EXPANDED_TABLES = 512;
+#endif
     static constexpr size_t SAMPLES_PER_TABLE = 2048;
     static constexpr size_t TOTAL_MAX_SAMPLES = MAX_EXPANDED_TABLES * SAMPLES_PER_TABLE;
 

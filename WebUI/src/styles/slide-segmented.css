@@ -1,0 +1,122 @@
+/* ════════════════════════════════════════════════════════════════════
+   SLIDE DRAWER — TACTILE SEGMENTED BUTTONS & SELECTORS
+   ════════════════════════════════════════════════════════════════════ */
+
+.segmented-control-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.segmented-label {
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.segmented-group {
+  display: flex;
+  background: color-mix(in srgb, var(--color-bg-base) 60%, transparent);
+  border: 1px solid var(--color-panel-border);
+  border-radius: var(--chassis-radius);
+  padding: var(--space-1);
+  gap: var(--space-1);
+  box-shadow: inset 0 2px 4px rgba(var(--color-bg-base-rgb), 0.5);
+}
+
+.segmented-layout-row {
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+
+.segmented-layout-wrap {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.segmented-layout-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.segmented-layout-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.segmented-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-2) var(--space-3);
+  background: linear-gradient(180deg, var(--color-panel-surface) 0%, var(--color-panel-bg) 100%);
+  border: 1px solid color-mix(in srgb, var(--color-text-main) 6%, transparent);
+  border-radius: var(--panel-radius);
+  color: var(--color-text-muted);
+  font-family: inherit;
+  font-size: var(--text-2xs);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.segmented-size-sm .segmented-btn {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-2xs);
+}
+
+.segmented-size-lg .segmented-btn {
+  padding: var(--space-3) var(--space-5);
+  font-size: var(--text-sm);
+}
+
+.segmented-btn:hover {
+  background: var(--color-panel-surface);
+  color: var(--color-text-main);
+  border-color: color-mix(in srgb, var(--color-text-main) 15%, transparent);
+}
+
+.segmented-btn.active {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent) 28%, transparent) 0%, color-mix(in srgb, var(--color-accent) 10%, transparent) 100%);
+  border-color: var(--color-accent);
+  color: var(--color-text-main);
+  box-shadow: 0 0 10px rgba(var(--color-accent-rgb), 0.35), inset 0 1px 2px rgba(var(--color-text-main-rgb), 0.2);
+}
+
+.segmented-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 14px;
+  margin-bottom: var(--space-1);
+}
+
+.segmented-btn-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.segmented-btn-led {
+  position: absolute;
+  top: var(--space-1);
+  right: var(--space-1);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--color-knob-collar);
+  transition: all 0.15s ease;
+}
+
+.segmented-btn.active .segmented-btn-led {
+  background: var(--color-accent);
+  box-shadow: 0 0 6px var(--color-accent);
+}
