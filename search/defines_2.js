@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['handle_5fsysex_5fshim_0',['HANDLE_SYSEX_SHIM',['../TestCompat_8h.html#aca61035ef1ad9c6c95c10142b91e18e3',1,'TestCompat.h']]]
+  ['wasm_5fexport_0',['WASM_EXPORT',['../WasmBridge_8h.html#ab80fa049e17f19d3051ba78bcccdbbc9',1,'WasmBridge.h']]]
 ];

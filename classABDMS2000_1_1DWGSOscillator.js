@@ -8,8 +8,8 @@ var classABDMS2000_1_1DWGSOscillator =
     [ "setWaveIndex", "classABDMS2000_1_1DWGSOscillator.html#a1f34c48a9e0bd0cf61253e9ba01dcacc", null ],
     [ "currentWaveIndex_", "classABDMS2000_1_1DWGSOscillator.html#a194602b078317bdbd7a5e6ee7afd158f", null ],
     [ "frequency_", "classABDMS2000_1_1DWGSOscillator.html#a054a687f9a20f5b479491a7bac42fa29", null ],
-    [ "phase_", "classABDMS2000_1_1DWGSOscillator.html#a7ccc84e6f19b717faa9f291b826991da", null ],
-    [ "phaseIncrement_", "classABDMS2000_1_1DWGSOscillator.html#a700702cca429c97c4681f926c76525d8", null ],
+    [ "phase_", "classABDMS2000_1_1DWGSOscillator.html#a1fd56ccd9f5f69336232965c76888a65", null ],
+    [ "phaseIncrement_", "classABDMS2000_1_1DWGSOscillator.html#a7dc616d6d12b03c44f252ea5509cb36f", null ],
     [ "sampleRate_", "classABDMS2000_1_1DWGSOscillator.html#a657919129880d76e2ca7f8daa692e45e", null ],
     [ "tableData_", "classABDMS2000_1_1DWGSOscillator.html#a4c975ab040a9a5a7ada6569594a35ce4", null ]
 ];

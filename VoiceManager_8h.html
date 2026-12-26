@@ -102,7 +102,7 @@ Gráfico de dependencias incluidas en VoiceManager.h:</div>
 </div><div class="textblock"><div class="dynheader">
 Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="VoiceManager_8h__dep__incl.svg" width="100%" height="581"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="VoiceManager_8h__dep__incl.svg" width="100%" height="537"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="VoiceManager_8h_source.html">Ir al código fuente de este archivo.</a></p>
@@ -112,11 +112,15 @@ Clases</h2></td></tr>
 <tr class="memitem:ABDMS2000_3A_3AVoiceSlotState" id="r_ABDMS2000_3A_3AVoiceSlotState"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structABDMS2000_1_1VoiceSlotState.html">ABDMS2000::VoiceSlotState</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estado de una ranura de voz individual.  <a href="structABDMS2000_1_1VoiceSlotState.html#details">Más...</a><br /></td></tr>
 <tr class="memitem:ABDMS2000_3A_3AVoiceManager" id="r_ABDMS2000_3A_3AVoiceManager"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classABDMS2000_1_1VoiceManager.html">ABDMS2000::VoiceManager</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Administrador de voces de alto rendimiento.  <a href="classABDMS2000_1_1VoiceManager.html#details">Más...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Espacios de nombres</h2></td></tr>
 <tr class="memitem:ABDMS2000" id="r_ABDMS2000"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceABDMS2000.html">ABDMS2000</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+defines</h2></td></tr>
+<tr class="memitem:aa5b8f96e8c57427a59c056a2021b11b3" id="r_aa5b8f96e8c57427a59c056a2021b11b3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5b8f96e8c57427a59c056a2021b11b3">ABDMS2000_MAX_VOICES</a>&#160;&#160;&#160;32</td></tr>
+<tr class="memdesc:aa5b8f96e8c57427a59c056a2021b11b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Administrador de voces de alto rendimiento.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumeraciones</h2></td></tr>
@@ -135,6 +139,36 @@ Enumeraciones</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a7993ead6b5450b3b5ab34a20591dd06f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prioridad de tecla en Mono/Unison (byte FLAGS, bits 0..1).  <a href="namespaceABDMS2000.html#a7993ead6b5450b3b5ab34a20591dd06f">Más...</a><br /></td></tr>
 </table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
+<a id="aa5b8f96e8c57427a59c056a2021b11b3" name="aa5b8f96e8c57427a59c056a2021b11b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5b8f96e8c57427a59c056a2021b11b3">&#9670;&#160;</a></span>ABDMS2000_MAX_VOICES</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ABDMS2000_MAX_VOICES&#160;&#160;&#160;32</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Administrador de voces de alto rendimiento. </p>
+<p>Implementa la asignación de voces idéntica al hardware Korg MS2000 / microKORG:</p><ul>
+<li>4 voces de polifonía auténtica (ampliable a 32 en modo avanzado)</li>
+<li>Sistema inteligente de "voice stealing":<ol type="1">
+<li>Protección de re- triggering de notas repetidas</li>
+<li>Robo de voces marcadas con HOLD cuya tecla fue liberada</li>
+<li>Robo en fase de release (voz más cercana al silencio)</li>
+<li>Robo FIFO de notas sostenidas más antiguas</li>
+</ol>
+</li>
+<li>Anti-click con rampa descendente rápida en voces robadas</li>
+<li>Portamento con glide (fingered/legato en Mono/Unison, per-voice en Poly)</li>
+<li>Soporte de HOLD / Latch </li>
+</ul>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">

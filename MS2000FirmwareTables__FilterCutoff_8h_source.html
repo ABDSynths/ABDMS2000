@@ -1,0 +1,432 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator: Archivo de código fuente Source/Core/MS2000FirmwareTables_FilterCutoff.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('MS2000FirmwareTables__FilterCutoff_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">MS2000FirmwareTables_FilterCutoff.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="MS2000FirmwareTables__FilterCutoff_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;cstring&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;limits&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000.html">ABDMS2000</a></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>{</div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="}">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html">   10</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000_1_1FirmwareTables.html">FirmwareTables</a></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// 4. Tabla Maestra de Pitch / Pre-warping Bilineal (ROM 0x240F0, 256 entradas)</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// ============================================================================</span></div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="};">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a7321ae26c7fba20274ded282fb7487e8">   16</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> uint32_t <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a7321ae26c7fba20274ded282fb7487e8">kRomMasterPitchQ23</a>[256] = {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    0x00000Bu, 0x00000Bu, 0x00000Cu, 0x00000Du, 0x00000Du, 0x00000Eu, 0x00000Fu, 0x000010u, 0x000011u, 0x000012u,</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    0x000013u, 0x000014u, 0x000016u, 0x000017u, 0x000018u, 0x00001Au, 0x00001Bu, 0x00001Du, 0x00001Fu, 0x000021u,</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    0x000023u, 0x000025u, 0x000027u, 0x000029u, 0x00002Cu, 0x00002Eu, 0x000031u, 0x000034u, 0x000037u, 0x00003Au,</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    0x00003Eu, 0x000042u, 0x000046u, 0x00004Au, 0x00004Eu, 0x000053u, 0x000058u, 0x00005Du, 0x000063u, 0x000069u,</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    0x00006Fu, 0x000075u, 0x00007Cu, 0x000084u, 0x00008Cu, 0x000094u, 0x00009Du, 0x0000A6u, 0x0000B0u, 0x0000BBu,</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    0x0000C6u, 0x0000D2u, 0x0000DEu, 0x0000EBu, 0x0000F9u, 0x000108u, 0x000118u, 0x000129u, 0x00013Au, 0x00014Du,</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    0x000161u, 0x000176u, 0x00018Cu, 0x0001A4u, 0x0001BDu, 0x0001D7u, 0x0001F3u, 0x000211u, 0x000231u, 0x000252u,</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    0x000275u, 0x00029Bu, 0x0002C2u, 0x0002ECu, 0x000319u, 0x000348u, 0x00037Au, 0x0003AFu, 0x0003E7u, 0x000423u,</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    0x000461u, 0x0004A4u, 0x0004EBu, 0x000536u, 0x000585u, 0x0005D9u, 0x000632u, 0x000690u, 0x0006F4u, 0x00075Eu,</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    0x0007CEu, 0x000845u, 0x0008C3u, 0x000948u, 0x0009D6u, 0x000A6Bu, 0x000B0Au, 0x000BB2u, 0x000C64u, 0x000D20u,</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    0x000DE8u, 0x000EBBu, 0x000F9Cu, 0x001089u, 0x001185u, 0x00128Fu, 0x0013A9u, 0x0014D4u, 0x001611u, 0x001761u,</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    0x0018C4u, 0x001A3Du, 0x001BCCu, 0x001D72u, 0x001F32u, 0x00210Cu, 0x002305u, 0x002519u, 0x002750u, 0x0029A5u,</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    0x002C24u, 0x002ECDu, 0x003198u, 0x00348Du, 0x0037AAu, 0x003AFCu, 0x003E7Bu, 0x00422Fu, 0x004621u, 0x004A4Eu,</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    0x004EB5u, 0x005365u, 0x005862u, 0x005D9Eu, 0x00632Fu, 0x00691Eu, 0x006F55u, 0x0075FCu, 0x007CF6u, 0x00846Cu,</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    0x008C49u, 0x0094A8u, 0x009D7Au, 0x00A6D1u, 0x00B0C2u, 0x00BB49u, 0x00C67Eu, 0x00D24Du, 0x00DECFu, 0x00EBFBu,</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    0x00F9FFu, 0x0108D6u, 0x011890u, 0x012941u, 0x013ADCu, 0x014DAEu, 0x01614Eu, 0x01767Fu, 0x018CA9u, 0x01A449u,</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    0x01BD36u, 0x01D7CDu, 0x01F3CDu, 0x02116Du, 0x0230EDu, 0x025240u, 0x02759Du, 0x029B19u, 0x02C2BFu, 0x02ECC4u,</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    0x031940u, 0x034854u, 0x037A4Fu, 0x03AF41u, 0x03E71Cu, 0x042260u, 0x046185u, 0x04A3E9u, 0x04EA42u, 0x053541u,</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    0x058412u, 0x05D7CDu, 0x063063u, 0x068E62u, 0x06F198u, 0x075B09u, 0x07CA69u, 0x08408Fu, 0x08BD2Cu, 0x0941D9u,</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    0x09CD4Fu, 0x0A6107u, 0x0AFD79u, 0x0BA31Fu, 0x0C527Du, 0x0D0B23u, 0x0DCE7Au, 0x0E9CA5u, 0x0F7787u, 0x105E74u,</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    0x115280u, 0x11F271u, 0x12D5EFu, 0x13C2A8u, 0x14B8CEu, 0x15B892u, 0x16C21Fu, 0x17D59Eu, 0x18F334u, 0x1A1AFFu,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    0x1B4D1Au, 0x1C8999u, 0x1DA492u, 0x1EC661u, 0x1FEEDCu, 0x211DD1u, 0x225301u, 0x238E25u, 0x24CEE7u, 0x2614E3u,</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    0x275FA4u, 0x28AEA5u, 0x2A014Au, 0x2B56E1u, 0x2CAE9Bu, 0x2E078Du, 0x2F60A6u, 0x30B8B1u, 0x320E47u, 0x335FCFu,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    0x34AB73u, 0x35EF18u, 0x372854u, 0x385462u, 0x397014u, 0x3A77C5u, 0x3B6746u, 0x3C39C7u, 0x3CE9C4u, 0x3DC28Eu,</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    0x3EB851u, 0x3FAE13u, 0x40A3D6u, 0x419999u, 0x428F5Bu, 0x43851Eu, 0x447AE0u, 0x4570A3u, 0x466665u, 0x475C28u,</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    0x4851EAu, 0x4947ADu, 0x4A3D70u, 0x4B3332u, 0x4C28F5u, 0x4D1EB7u,</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>};</div>
+</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment">// 5. Tabla de Frecuencia de Corte VCF (ROM 0x26154, 256 entradas)</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment">// ============================================================================</span></div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="};">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a8ad8992640fe0101ce74f185cbb6c292">   48</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> uint32_t <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a8ad8992640fe0101ce74f185cbb6c292">kRomFilterCutoffQ23</a>[256] = {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    0x000038u, 0x000070u, 0x0000A8u, 0x0000E0u, 0x000118u, 0x000150u, 0x000187u, 0x0001BFu, 0x0001F7u, 0x00022Fu,</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    0x000267u, 0x00029Fu, 0x0002D7u, 0x00030Fu, 0x000347u, 0x00037Fu, 0x0003B7u, 0x0003EFu, 0x000427u, 0x00045Eu,</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    0x000496u, 0x0004CEu, 0x000506u, 0x00053Eu, 0x000576u, 0x00065Fu, 0x000748u, 0x00091Au, 0x000AECu, 0x000CBEu,</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    0x000E90u, 0x001062u, 0x001234u, 0x001406u, 0x0015D8u, 0x001893u, 0x001B4Fu, 0x001E0Au, 0x0020C5u, 0x002380u,</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    0x00263Bu, 0x0028F6u, 0x002BB1u, 0x002E6Cu, 0x003127u, 0x0033E2u, 0x00369Du, 0x003958u, 0x003C13u, 0x003ECEu,</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    0x004189u, 0x004444u, 0x0046FFu, 0x0049BAu, 0x004C75u, 0x004F30u, 0x0051ECu, 0x0054A7u, 0x005762u, 0x005B06u,</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    0x005EAAu, 0x00624Eu, 0x0065F2u, 0x006996u, 0x006D3Au, 0x00756Bu, 0x007D9Cu, 0x0085CDu, 0x008DFFu, 0x009630u,</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    0x009F1Eu, 0x00A894u, 0x00B29Au, 0x00BD39u, 0x00C87Au, 0x00D465u, 0x00E107u, 0x00EE68u, 0x00FC95u, 0x010B9Au,</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    0x011B84u, 0x012C60u, 0x013E3Cu, 0x015128u, 0x016535u, 0x017A72u, 0x0190F3u, 0x01A8CBu, 0x01C20Du, 0x01DCD0u,</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    0x01F92Au, 0x021734u, 0x023708u, 0x0258BFu, 0x027C78u, 0x02A251u, 0x02CA6Au, 0x02F4E5u, 0x0321E7u, 0x035196u,</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    0x03841Au, 0x03B9A0u, 0x03F255u, 0x042E69u, 0x046E0Fu, 0x04B17Eu, 0x04F8F0u, 0x0544A1u, 0x0594D3u, 0x05E9C9u,</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    0x0643CDu, 0x06A32Bu, 0x070835u, 0x077340u, 0x07E4AAu, 0x085CD1u, 0x08DC1Eu, 0x0962FDu, 0x09F1E0u, 0x0A8943u,</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    0x0B29A6u, 0x0BD393u, 0x0C879Au, 0x0D4656u, 0x0E1069u, 0x0EE681u, 0x0FC953u, 0x10B9A3u, 0x11B83Cu, 0x12C5F9u,</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    0x13E3C0u, 0x151286u, 0x16534Cu, 0x17A726u, 0x190F34u, 0x1A8CACu, 0x1C20D3u, 0x1DCD02u, 0x1F92A7u, 0x217345u,</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    0x237078u, 0x258BF2u, 0x27C781u, 0x2A250Cu, 0x2CA698u, 0x2F4E4Bu, 0x321E69u, 0x351958u, 0x3841A6u, 0x3B9A04u,</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    0x3F254Eu, 0x42E68Bu, 0x46E0F0u, 0x4B17E5u, 0x4F8F01u, 0x544A17u, 0x594D31u, 0x5E9C96u, 0x643CD2u, 0x6A32B1u,</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    0x70834Cu, 0x773407u, 0x7E4A9Bu, 0x85CD15u, 0x8DC1E1u, 0x962FC9u, 0x9F1E03u, 0xA8942Eu, 0xB29A62u, 0xBD392Du,</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    0xC879A3u, 0xD46562u, 0xE10697u, 0xEE680Fu, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u, 0xFC9536u,</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>};</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment"></span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment"> * @brief Techo del coeficiente de corte del VCF en el DSP56362: `$770000` (`0.9297`),</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment"> *        el límite que el microcódigo aplica en P:$0760..$0766 (`#&gt;$77` en Q7).</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a329b8d01b9288ac7e6f5a6828f2ed391">   81</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a329b8d01b9288ac7e6f5a6828f2ed391">kHardwareFilterMaxCoefficient</a> = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(0x770000u) / <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a>;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment"></span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment"> * @brief Frecuencia de corte exacta en Hz del VCF tal como la implementa el hardware.</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment"> * El H8S **no** envía el cutoff desde `kRomFilterCutoffQ23` (0x26154): el valor que escribe</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"> * al DSP es la tabla maestra de pitch, `kRomMasterPitchQ23[128 + knob]` (0x240F0).</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment"> * Verificado por volcado de X: del DSP56362 en ms2000r-emu (7 knobs, 0x4B0 = word exacto,</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> * idéntico en las 4 voces e independiente de la resonancia):</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment"> *     X:$04B0(voice i) = kRomMasterPitchQ23[128 + knob]</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment"> * El microcódigo (P:$0740..$078F) convierte ese word en el coeficiente de la cámara resonante</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment"> * y lo recorta en `$770000` (`kHardwareFilterMaxCoefficient`, 0.9297). La relación exacta,</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="comment"> * medida por autoscilación del filtro en el emulador (reso 127, cola tras note-off) en los</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment"> * knobs 20/60/90/100/127, es un coeficiente tipo Chamberlin:</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment"> *     c = min(2 * w, 0.9297)      con w = word / 2^23</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment"> *     c = sin(pi * fc / fs)       =&gt;  fc = (fs / pi) * asin(c)</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="comment"> * Error de la ley frente a la autoscilación medida: 0.14 / 0.13 / 0.15 / 0.18 / 0.28 %</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment"> * (207.5 / 2090 / 9348 / 13696 / 18186 Hz). Las leyes de tipo `tan` (pre-warping bilineal)</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment"> * fallan en el extremo alto: `atan(2w)` queda 26 % bajo en el knob 127 porque el hardware</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment"> * NO pre-warpéa, satura en 0.9297.</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment"> * Consecuencias de la ley:</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment"> *  - knob 0 = 65.4 Hz, 1 semitono por paso hasta ~knob 72 (ahí empieza la compresión de la sin).</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment"> *  - El techo de 0.9297 se alcanza en el knob ~109: de ahí en adelante fc = 18,193 Hz.</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="comment"> *  - Por debajo del knob 0 la misma tabla (índices 0..127) sigue bajando hasta ~0.2 Hz para</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="comment"> *    modulación negativa.</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment"> * `modOctaves` replica el bloque `P:$0749..$0768`:</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment"> *  - `X:$04B0` (`wStatic`) se obtiene de `kRomMasterPitchQ23[128 + knob + kbdSemis]` (`H8S 0x13390`).</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment"> *  - La modulación dinámica (`EG1`, `VirtualPatch`, `FilterVelo`) se recorta a `[-8.0, +8.0]` octavas</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment"> *    (`P:$074D..$074F`: `add #$40,a` + clamp `[0, $7FFFFF]`) y se convierte en el multiplicador lineal</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment"> *    `2^modOctaves` (`P:$0751..$075B`) que multiplica a `wStatic` (`P:$075E..$075F`) antes de saturar en `$770000`.</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00118" data-start="{" data-end="}">
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a266846ca05e2706e10a909595e38396b">  118</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a266846ca05e2706e10a909595e38396b">getHardwareFilterCutoffHz</a>(<span class="keywordtype">float</span> cutoffNorm0to1,</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>                                       <span class="keywordtype">float</span> modOctaves = 0.0f,</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>                                       <span class="keywordtype">float</span> w3Scale = 1.0f,</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>                                       <span class="keywordtype">float</span> kbdOctaves = 0.0f) noexcept</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>{</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> knob0to127 = std::clamp(cutoffNorm0to1, 0.0f, 1.0f) * 127.0f;</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> staticRomIndex = std::clamp(128.0f + knob0to127 + (kbdOctaves * 12.0f), 0.0f, 255.0f);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(staticRomIndex);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i1 = std::min(255, i0 + 1);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> frac = staticRomIndex - <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(i0);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span> </div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> w0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a7321ae26c7fba20274ded282fb7487e8">kRomMasterPitchQ23</a>[i0]);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> w1 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a7321ae26c7fba20274ded282fb7487e8">kRomMasterPitchQ23</a>[i1]);</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> wStatic = (w0 + <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(frac) * (w1 - w0)) / <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a>;</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span> </div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> clampedModOctaves = std::clamp(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(modOctaves), -8.0, 8.0);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> w = wStatic * std::exp2(clampedModOctaves);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> c = std::min(2.0 * w, <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a329b8d01b9288ac7e6f5a6828f2ed391">kHardwareFilterMaxCoefficient</a>) * <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(w3Scale);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> hz = (<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">kHardwareSampleRate</a>) / 3.14159265358979323846) * std::asin(std::clamp(c, 0.0, 0.999));</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(std::clamp(hz, 5.0, 20000.0));</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>}</div>
+</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span> </div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><span class="comment">// 5a-bis. Tablas de Descriptores por Modo del VCF (ROM 0x25DF4 / 0x25ECC / 0x25FA4 / 0x2607C)</span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="comment">//         y Curva Bipolar de EG1 Intensity / Pan (ROM 0x2BD1C)</span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment">//         En H8S 0x16106..0x16274, el selector Filter Type (0..3) recorre 36 entradas</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment">//         de 6 bytes (`216 B` por tabla = 9 registros × 4 voces), donde cada entrada es:</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="comment">//           - +0x00..0x01: dirección `uint16_t` en memoria X del DSP56362 (big-endian)</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment">//           - +0x02..0x04: palabra `Q23` de 24 bits con signo (big-endian)</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment">//           - +0x05:       `0x00` (byte de padding del longword de 32 bits)</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment">//         Las 9 entradas de la Voz 0 (replicadas en las Voces 1..3) son exactamente:</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="comment">//           [0] +0x00 -&gt; X:$04E3 (puntero Y de salida de Etapa 1: $0424 LP1 / $0425 BP1 / $0426 HP1)</span></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="comment">//           [1] +0x06 -&gt; X:$04E4 (puntero Y de salida de Etapa 2: $0427 LP2 / $0428 BP2 / $0429 HP2)</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="comment">//           [2] +0x0C -&gt; X:$04B2 (mezcla etapa 1/2 y flag de saturación post-SVF en P:$083F..$0842)</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="comment">//           [3] +0x12 -&gt; X:$04E5 ($000000)</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="comment">//           [4] +0x18 -&gt; X:$04E6 (ganancia post-SVF que multiplica a w0: $200000 / $400000 / $600000 / $47B000)</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="comment">//           [5] +0x1E -&gt; X:$04DC (puntero Y de entrada a Etapa 2: $0208 en 24dB/BPF/HPF, $0424 en 12LPF)</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="comment">//           [6] +0x24 -&gt; X:$0524 (coeficiente a1/8 del filtro de salida en P:$086D..$0890: $044985 o $000000)</span></div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span><span class="comment">//           [7] +0x2A -&gt; X:$0526 (coeficiente b1/8 del filtro de salida: $EC6079 = -1285991 o $000000)</span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="comment">//           [8] +0x30 -&gt; X:$0528 (coeficiente b0/8 del filtro de salida: $1F5601 o $100000 = 0.125 -&gt; x8 = 1.0)</span></div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span><span class="comment">// ============================================================================</span></div>
+<div class="foldopen" id="foldopen00160" data-start="{" data-end="};">
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html">  160</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html">HardwareFilterModeCoeffs</a></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>{</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#ac221c328c0c407cb554417fbc6670ef3">  162</a></span>    uint16_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#ac221c328c0c407cb554417fbc6670ef3">stage1TapYAddr</a>;        <span class="comment">///&lt; Entry 0 (+0x00) -&gt; X:$04E3 ($0424 LP1, $0425 BP1, $0426 HP1)</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a843b380694f509049db82cc171503cd7">  163</a></span>    uint16_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a843b380694f509049db82cc171503cd7">stage2TapYAddr</a>;        <span class="comment">///&lt; Entry 1 (+0x06) -&gt; X:$04E4 ($0427 LP2, $0428 BP2, $0429 HP2)</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#af857fe4749fdebd890fc3b62cfdc3e57">  164</a></span>    int32_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#af857fe4749fdebd890fc3b62cfdc3e57">stageMixAndSatFlagQ23</a>;  <span class="comment">///&lt; Entry 2 (+0x0C) -&gt; X:$04B2 (&gt;= 0 activa saturador post-SVF P:$083F..$0842; &lt; 0 lo puentea)</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a30cb5782ed9ac90f1dd1a8afb75a0198">  165</a></span>    int32_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a30cb5782ed9ac90f1dd1a8afb75a0198">stageAuxQ23</a>;            <span class="comment">///&lt; Entry 3 (+0x12) -&gt; X:$04E5 ($000000)</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a95b0f8532819b0d408c1a3f5676bcaae">  166</a></span>    uint32_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a95b0f8532819b0d408c1a3f5676bcaae">postGainScaleQ23</a>;      <span class="comment">///&lt; Entry 4 (+0x18) -&gt; X:$04E6 (multiplica a w0 en P:$0771: X:$04E8 = 2 * X:$04E6 * w0)</span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a1d43d877f6dc789cda94644a7c8c0470">  167</a></span>    uint16_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a1d43d877f6dc789cda94644a7c8c0470">stage2InputYAddr</a>;      <span class="comment">///&lt; Entry 5 (+0x1E) -&gt; X:$04DC ($0208 o $0424)</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a438063b959900ed55dcf4e6c9d2d6cd5">  168</a></span>    int32_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a438063b959900ed55dcf4e6c9d2d6cd5">postFilterA1Q23</a>;        <span class="comment">///&lt; Entry 6 (+0x24) -&gt; X:$0524 ($044985 en LPF; $000000 en BPF/HPF)</span></div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a8f09af85369e9680e92355c5587d8a10">  169</a></span>    int32_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a8f09af85369e9680e92355c5587d8a10">postFilterB1Q23</a>;        <span class="comment">///&lt; Entry 7 (+0x2A) -&gt; X:$0526 ($EC6079 = -1285991 en LPF; $000000 en BPF/HPF)</span></div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a6c31d71177fa738a193bc62d3369dc60">  170</a></span>    int32_t <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a6c31d71177fa738a193bc62d3369dc60">postFilterB0Q23</a>;        <span class="comment">///&lt; Entry 8 (+0x30) -&gt; X:$0528 ($1F5601 en LPF; $100000 = 0.125 -&gt; x8 = 1.0 en BPF/HPF)</span></div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a775ea3fc1426378f62600bf786a6108c">  171</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a775ea3fc1426378f62600bf786a6108c">postSaturationEnabled</a>;     <span class="comment">///&lt; true cuando X:$04B2 &gt;= 0 (24LPF/12LPF); false cuando X:$04B2 = $800001 (12BPF/12HPF)</span></div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>};</div>
+</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span> </div>
+<div class="foldopen" id="foldopen00174" data-start="{" data-end="};">
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#af9ed9b6c62709cf23dd1696b819f8fd3">  174</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <a class="code hl_struct" href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html">HardwareFilterModeCoeffs</a> <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af9ed9b6c62709cf23dd1696b819f8fd3">kRomFilterModeDescriptors</a>[4] = {</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    <span class="comment">// 0: 24LPF (ROM 0x25DF4)</span></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    {0x0424u, 0x0427u, 0x000000, 0x000000, 0x200000u, 0x0208u, 0x044985, -1285991, 0x1F5601, <span class="keyword">true</span>},</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <span class="comment">// 1: 12LPF (ROM 0x25ECC)</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    {0x0424u, 0x0427u, 0x7FFFFF, 0x000000, 0x400000u, 0x0424u, 0x044985, -1285991, 0x1F5601, <span class="keyword">true</span>},</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <span class="comment">// 2: 12BPF (ROM 0x25FA4, X:$04B2 = $800001 = -8388607)</span></div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    {0x0425u, 0x0428u, -8388607, 0x000000, 0x600000u, 0x0208u, 0x000000, 0x000000, 0x100000, <span class="keyword">false</span>},</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    <span class="comment">// 3: 12HPF (ROM 0x2607C, X:$04B2 = $800001 = -8388607)</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    {0x0426u, 0x0429u, -8388607, 0x000000, 0x47B000u, 0x0208u, 0x000000, 0x000000, 0x100000, <span class="keyword">false</span>},</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>};</div>
+</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span> </div>
+<div class="foldopen" id="foldopen00185" data-start="{" data-end="};">
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a0becba5ef7a438d787beeb444d09b6d9">  185</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> int32_t <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a0becba5ef7a438d787beeb444d09b6d9">kRomSignedLinearIntensityQ23</a>[128] = {</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>    -8388607, -8388607, -8255455, -8122302, -7989150, -7855997, -7722845, -7589692, -7456540, -7323387, -7190235,</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    -7057082, -6923930, -6790777, -6657625, -6524472, -6391320, -6258167, -6125015, -5991862, -5858710, -5725557,</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    -5592405, -5459252, -5326100, -5192947, -5059795, -4926642, -4793490, -4660337, -4527185, -4394032, -4260880,</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>    -4127727, -3994575, -3861422, -3728270, -3595117, -3461965, -3328812, -3195660, -3062507, -2929355, -2796202,</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    -2663050, -2529897, -2396745, -2263592, -2130440, -1997287, -1864135, -1730982, -1597830, -1464677, -1331525,</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>    -1198372, -1065220, -932067,  -798915,  -665762,  -532610,  -399457,  -266305,  -133152,  0,        133152,</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    266305,   399457,   532610,   665762,   798915,   932067,   1065220,  1198372,  1331525,  1464677,  1597830,</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    1730982,  1864135,  1997287,  2130440,  2263592,  2396745,  2529897,  2663050,  2796202,  2929355,  3062507,</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    3195660,  3328812,  3461965,  3595117,  3728270,  3861422,  3994575,  4127727,  4260880,  4394032,  4527185,</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    4660337,  4793490,  4926642,  5059795,  5192947,  5326100,  5459252,  5592405,  5725557,  5858710,  5991862,</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>    6125015,  6258167,  6391320,  6524472,  6657625,  6790777,  6923930,  7057082,  7190235,  7323387,  7456540,</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    7589692,  7722845,  7855997,  7989150,  8122302,  8255455,  8388607,</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>};</div>
+</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="comment"></span> </div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span><span class="comment"> * @brief Devuelve el coeficiente X:$04AF (en rango [-0.5, +0.5]) para Filter EG1 Intensity,</span></div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="comment"> *        reproduciendo la lectura de 0x2BD1C seguida de `shar.l #1, er0` en H8S 0x0166BE.</span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00204" data-start="{" data-end="}">
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a9137ab7ae3237974ec3e376a08ce371f">  204</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a9137ab7ae3237974ec3e376a08ce371f">getHardwareFilterEg1IntensityCoeff</a>(<span class="keywordtype">float</span> normMinus1To1) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>{</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> rawIdx = std::clamp((normMinus1To1 * 63.0f) + 64.0f, 1.0f, 127.0f);</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(rawIdx);</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i1 = std::min(127, i0 + 1);</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> frac = rawIdx - <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(i0);</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> v0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a0becba5ef7a438d787beeb444d09b6d9">kRomSignedLinearIntensityQ23</a>[i0] &gt;&gt; 1);</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> v1 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a0becba5ef7a438d787beeb444d09b6d9">kRomSignedLinearIntensityQ23</a>[i1] &gt;&gt; 1);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> v = (v0 + <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(frac) * (v1 - v0)) / <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a>;</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(std::clamp(v, -0.5, 0.5));</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>}</div>
+</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span><span class="comment"></span> </div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span><span class="comment"> * @brief Devuelve el factor de ganancia post-SVF por modo (`2 * X:$04E6`) que multiplica a `w0`</span></div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span><span class="comment"> *        en `P:$077B` (`mpy x1,x0,a` -&gt; `X:$04E8`) y `P:$07B4..$07B5` (`mpy y0,x0,a` / `asl a`):</span></div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span><span class="comment"> *          - 0 (`24LPF`): `2 * ($200000 / 2^23) = 0.50`</span></div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span><span class="comment"> *          - 1 (`12LPF`): `2 * ($400000 / 2^23) = 1.00`</span></div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span><span class="comment"> *          - 2 (`12BPF`): `2 * ($600000 / 2^23) = 1.50`</span></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span><span class="comment"> *          - 3 (`12HPF`): `2 * ($47B000 / 2^23) = 1.120117`</span></div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00224" data-start="{" data-end="}">
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a2437f8c32e6f9ee2f391de1e9571333e">  224</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a2437f8c32e6f9ee2f391de1e9571333e">getHardwareFilterModePostGain</a>(<span class="keywordtype">int</span> filterTypeIndex) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>{</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> idx = (filterTypeIndex &gt;= 0 &amp;&amp; filterTypeIndex &lt; 4) ? filterTypeIndex : 0;</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>((2.0 * <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af9ed9b6c62709cf23dd1696b819f8fd3">kRomFilterModeDescriptors</a>[idx].postGainScaleQ23)) /</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>                              <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a>);</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>}</div>
+</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span><span class="comment"></span> </div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span><span class="comment"> * @brief Coeficientes escalados (`x8` desde `P:$087F`: `asl #$03,a,a`) del filtro de salida de voz</span></div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span><span class="comment"> *        de 1.er orden (`P:$086D..$0890`, `X:$0524..$0528`):</span></div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span><span class="comment"> *          `y[n] = b0 * x[n] + b1 * x[n-1] + a1 * y[n-1]`</span></div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span><span class="comment"> *        - En `24LPF`/`12LPF`: `b0 = 8 * $1F5601 = +1.95850`, `b1 = 8 * $EC6079 = -1.22645`, `a1 = 8 * $044985 = +0.26795`</span></div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span><span class="comment"> *          (ganancia DC exacta `= (1.95850 - 1.22645) / (1 - 0.26795) = 0.73205 / 0.73205 = 1.0000`,</span></div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span><span class="comment"> *          y realce de agudos `+12.9 dB` en Nyquist que compensa la caída del ZOH/SVF).</span></div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span><span class="comment"> *        - En `12BPF`/`12HPF`: `b0 = 8 * $100000 = 1.0`, `b1 = 0.0`, `a1 = 0.0` (bypass plano de ganancia unidad).</span></div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00240" data-start="{" data-end="};">
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html">  240</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html">HardwareVoiceOutputFilterCoeffs</a></div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>{</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a4c986284e34812381852e6967834a68a">  242</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a4c986284e34812381852e6967834a68a">b0</a>;</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a9e055becb73975bdba612bee49fa9803">  243</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a9e055becb73975bdba612bee49fa9803">b1</a>;</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a0a489808f9fd6e2c074af323fcef3632">  244</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a0a489808f9fd6e2c074af323fcef3632">a1</a>;</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>};</div>
+</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span> </div>
+<div class="foldopen" id="foldopen00247" data-start="{" data-end="}">
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a33c64817266fb0c126f85b19244ae582">  247</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <a class="code hl_struct" href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html">HardwareVoiceOutputFilterCoeffs</a> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a33c64817266fb0c126f85b19244ae582">getHardwareVoiceOutputFilterCoeffs</a>(</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>    <span class="keywordtype">int</span> filterTypeIndex, <span class="keywordtype">double</span> sampleRate = <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">kHardwareSampleRate</a>) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>{</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> idx = (filterTypeIndex &gt;= 0 &amp;&amp; filterTypeIndex &lt; 4) ? filterTypeIndex : 0;</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;desc = <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af9ed9b6c62709cf23dd1696b819f8fd3">kRomFilterModeDescriptors</a>[idx];</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> b0_48k = (8.0 * <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(desc.postFilterB0Q23)) / <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a>;</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> b1_48k = (8.0 * <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(desc.postFilterB1Q23)) / <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a>;</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> a1_48k = (8.0 * <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(desc.postFilterA1Q23)) / <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a>;</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span> </div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>    <span class="comment">// En 12BPF/12HPF (a1 = 0, b1 = 0) o exactamente a 48 kHz devolvemos los coeficientes nativos de ROM.</span></div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>    <span class="keywordflow">if</span> (desc.postFilterA1Q23 == 0 || std::abs(sampleRate - <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">kHardwareSampleRate</a>)) &lt; 1.0)</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>    {</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>        <span class="keywordflow">return</span> {<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(b0_48k), <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(b1_48k), <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(a1_48k)};</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>    }</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span> </div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>    <span class="comment">// Re-mapeo de polo/cero a la frecuencia de muestreo del host (P3.5) conservando ganancia DC = 1.0000</span></div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>    <span class="comment">// y ganancia de alta frecuencia (g_inf = (b0 - b1) / (1 + a1)) mediante transformada bilineal:</span></div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>    <span class="comment">//   polo continuo: K_p = (1 - a1_48k) / (1 + a1_48k) * (48000 / fs)  =&gt;  a1(fs) = (1 - K_p) / (1 + K_p)</span></div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> fsRatio = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">kHardwareSampleRate</a>) / std::max(1000.0, sampleRate);</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> kp = ((1.0 - a1_48k) / (1.0 + a1_48k)) * fsRatio;</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> a1Fs = std::clamp((1.0 - kp) / (1.0 + kp), -0.995, 0.995);</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> gInf = (b0_48k - b1_48k) / (1.0 + a1_48k);</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> sumB = 1.0 - a1Fs;          <span class="comment">// b0 + b1 = 1 - a1 (ganancia DC = 1.0000)</span></div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> diffB = gInf * (1.0 + a1Fs);  <span class="comment">// b0 - b1 = g_inf * (1 + a1)</span></div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>    <span class="keywordflow">return</span> {<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(0.5 * (sumB + diffB)),</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>            <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(0.5 * (sumB - diffB)),</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>            <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(a1Fs)};</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>}</div>
+</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span> </div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>}  <span class="comment">// namespace FirmwareTables</span></div>
+</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>}  <span class="comment">// namespace ABDMS2000</span></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html">ABDMS2000::FirmwareTables</a></div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:11</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a0becba5ef7a438d787beeb444d09b6d9"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a0becba5ef7a438d787beeb444d09b6d9">ABDMS2000::FirmwareTables::kRomSignedLinearIntensityQ23</a></div><div class="ttdeci">constexpr int32_t kRomSignedLinearIntensityQ23[128]</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:185</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a2437f8c32e6f9ee2f391de1e9571333e"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a2437f8c32e6f9ee2f391de1e9571333e">ABDMS2000::FirmwareTables::getHardwareFilterModePostGain</a></div><div class="ttdeci">constexpr float getHardwareFilterModePostGain(int filterTypeIndex) noexcept</div><div class="ttdoc">Devuelve el factor de ganancia post-SVF por modo (2 * X:$04E6) que multiplica a w0 en P:$077B (mpy x1...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:224</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a266846ca05e2706e10a909595e38396b"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a266846ca05e2706e10a909595e38396b">ABDMS2000::FirmwareTables::getHardwareFilterCutoffHz</a></div><div class="ttdeci">float getHardwareFilterCutoffHz(float cutoffNorm0to1, float modOctaves=0.0f, float w3Scale=1.0f, float kbdOctaves=0.0f) noexcept</div><div class="ttdoc">Frecuencia de corte exacta en Hz del VCF tal como la implementa el hardware.</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:118</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a329b8d01b9288ac7e6f5a6828f2ed391"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a329b8d01b9288ac7e6f5a6828f2ed391">ABDMS2000::FirmwareTables::kHardwareFilterMaxCoefficient</a></div><div class="ttdeci">constexpr double kHardwareFilterMaxCoefficient</div><div class="ttdoc">Techo del coeficiente de corte del VCF en el DSP56362: $770000 (0.9297), el límite que el microcódigo...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:81</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a33c64817266fb0c126f85b19244ae582"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a33c64817266fb0c126f85b19244ae582">ABDMS2000::FirmwareTables::getHardwareVoiceOutputFilterCoeffs</a></div><div class="ttdeci">constexpr HardwareVoiceOutputFilterCoeffs getHardwareVoiceOutputFilterCoeffs(int filterTypeIndex, double sampleRate=kHardwareSampleRate) noexcept</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:247</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a7321ae26c7fba20274ded282fb7487e8"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a7321ae26c7fba20274ded282fb7487e8">ABDMS2000::FirmwareTables::kRomMasterPitchQ23</a></div><div class="ttdeci">constexpr uint32_t kRomMasterPitchQ23[256]</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:16</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a8ad8992640fe0101ce74f185cbb6c292"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a8ad8992640fe0101ce74f185cbb6c292">ABDMS2000::FirmwareTables::kRomFilterCutoffQ23</a></div><div class="ttdeci">constexpr uint32_t kRomFilterCutoffQ23[256]</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:48</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a9137ab7ae3237974ec3e376a08ce371f"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a9137ab7ae3237974ec3e376a08ce371f">ABDMS2000::FirmwareTables::getHardwareFilterEg1IntensityCoeff</a></div><div class="ttdeci">float getHardwareFilterEg1IntensityCoeff(float normMinus1To1) noexcept</div><div class="ttdoc">Devuelve el coeficiente X:$04AF (en rango [-0.5, +0.5]) para Filter EG1 Intensity,...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:204</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_ae5ad9085be72fbfdd4b896bcaf704337"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">ABDMS2000::FirmwareTables::kQ23FractionOne</a></div><div class="ttdeci">constexpr double kQ23FractionOne</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:84</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_af21bbafa7eade654be63a017471c02d1"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">ABDMS2000::FirmwareTables::kHardwareSampleRate</a></div><div class="ttdeci">constexpr double kHardwareSampleRate</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:13</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_af9ed9b6c62709cf23dd1696b819f8fd3"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#af9ed9b6c62709cf23dd1696b819f8fd3">ABDMS2000::FirmwareTables::kRomFilterModeDescriptors</a></div><div class="ttdeci">constexpr HardwareFilterModeCoeffs kRomFilterModeDescriptors[4]</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:174</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html"><div class="ttname"><a href="namespaceABDMS2000.html">ABDMS2000</a></div><div class="ttdef"><b>Definition</b> AudioThreadSnapshot.h:13</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs</a></div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:161</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a1d43d877f6dc789cda94644a7c8c0470"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a1d43d877f6dc789cda94644a7c8c0470">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::stage2InputYAddr</a></div><div class="ttdeci">uint16_t stage2InputYAddr</div><div class="ttdoc">Entry 5 (+0x1E) -&gt; X:$04DC ($0208 o $0424).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:167</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a30cb5782ed9ac90f1dd1a8afb75a0198"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a30cb5782ed9ac90f1dd1a8afb75a0198">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::stageAuxQ23</a></div><div class="ttdeci">int32_t stageAuxQ23</div><div class="ttdoc">Entry 3 (+0x12) -&gt; X:$04E5 ($000000).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:165</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a438063b959900ed55dcf4e6c9d2d6cd5"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a438063b959900ed55dcf4e6c9d2d6cd5">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::postFilterA1Q23</a></div><div class="ttdeci">int32_t postFilterA1Q23</div><div class="ttdoc">Entry 6 (+0x24) -&gt; X:$0524 ($044985 en LPF; $000000 en BPF/HPF).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:168</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a6c31d71177fa738a193bc62d3369dc60"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a6c31d71177fa738a193bc62d3369dc60">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::postFilterB0Q23</a></div><div class="ttdeci">int32_t postFilterB0Q23</div><div class="ttdoc">Entry 8 (+0x30) -&gt; X:$0528 ($1F5601 en LPF; $100000 = 0.125 -&gt; x8 = 1.0 en BPF/HPF).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:170</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a775ea3fc1426378f62600bf786a6108c"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a775ea3fc1426378f62600bf786a6108c">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::postSaturationEnabled</a></div><div class="ttdeci">bool postSaturationEnabled</div><div class="ttdoc">true cuando X:$04B2 &gt;= 0 (24LPF/12LPF); false cuando X:$04B2 = $800001 (12BPF/12HPF)</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:171</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a843b380694f509049db82cc171503cd7"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a843b380694f509049db82cc171503cd7">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::stage2TapYAddr</a></div><div class="ttdeci">uint16_t stage2TapYAddr</div><div class="ttdoc">Entry 1 (+0x06) -&gt; X:$04E4 ($0427 LP2, $0428 BP2, $0429 HP2).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:163</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a8f09af85369e9680e92355c5587d8a10"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a8f09af85369e9680e92355c5587d8a10">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::postFilterB1Q23</a></div><div class="ttdeci">int32_t postFilterB1Q23</div><div class="ttdoc">Entry 7 (+0x2A) -&gt; X:$0526 ($EC6079 = -1285991 en LPF; $000000 en BPF/HPF).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:169</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_a95b0f8532819b0d408c1a3f5676bcaae"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a95b0f8532819b0d408c1a3f5676bcaae">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::postGainScaleQ23</a></div><div class="ttdeci">uint32_t postGainScaleQ23</div><div class="ttdoc">Entry 4 (+0x18) -&gt; X:$04E6 (multiplica a w0 en P:$0771: X:$04E8 = 2 * X:$04E6 * w0).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:166</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_ac221c328c0c407cb554417fbc6670ef3"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#ac221c328c0c407cb554417fbc6670ef3">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::stage1TapYAddr</a></div><div class="ttdeci">uint16_t stage1TapYAddr</div><div class="ttdoc">Entry 0 (+0x00) -&gt; X:$04E3 ($0424 LP1, $0425 BP1, $0426 HP1).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:162</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs_html_af857fe4749fdebd890fc3b62cfdc3e57"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#af857fe4749fdebd890fc3b62cfdc3e57">ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs::stageMixAndSatFlagQ23</a></div><div class="ttdeci">int32_t stageMixAndSatFlagQ23</div><div class="ttdoc">Entry 2 (+0x0C) -&gt; X:$04B2 (&gt;= 0 activa saturador post-SVF P:$083F..$0842; &lt; 0 lo puentea).</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:164</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs_html"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html">ABDMS2000::FirmwareTables::HardwareVoiceOutputFilterCoeffs</a></div><div class="ttdoc">Coeficientes escalados (x8 desde P:$087F: asl #$03,a,a) del filtro de salida de voz de 1....</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:241</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs_html_a0a489808f9fd6e2c074af323fcef3632"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a0a489808f9fd6e2c074af323fcef3632">ABDMS2000::FirmwareTables::HardwareVoiceOutputFilterCoeffs::a1</a></div><div class="ttdeci">float a1</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:244</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs_html_a4c986284e34812381852e6967834a68a"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a4c986284e34812381852e6967834a68a">ABDMS2000::FirmwareTables::HardwareVoiceOutputFilterCoeffs::b0</a></div><div class="ttdeci">float b0</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:242</div></div>
+<div class="ttc" id="astructABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs_html_a9e055becb73975bdba612bee49fa9803"><div class="ttname"><a href="structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html#a9e055becb73975bdba612bee49fa9803">ABDMS2000::FirmwareTables::HardwareVoiceOutputFilterCoeffs::b1</a></div><div class="ttdeci">float b1</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:243</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a href="dir_1ad6433457b0067ef8f54a4fa85f5c9a.html">Core</a></li><li class="navelem"><a href="MS2000FirmwareTables__FilterCutoff_8h.html">MS2000FirmwareTables_FilterCutoff.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

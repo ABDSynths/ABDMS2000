@@ -10,6 +10,7 @@ var classABDMS2000_1_1WasmEngineInstance =
     [ "prepare", "classABDMS2000_1_1WasmEngineInstance.html#a25063891f2bcca5a9b8ec3ff07b15adb", null ],
     [ "process", "classABDMS2000_1_1WasmEngineInstance.html#adb22dddf74de8dafbde3f9a7a0095b37", null ],
     [ "refreshDelayTime", "classABDMS2000_1_1WasmEngineInstance.html#a58e236384818d08460a8e58ef6dbdcae", null ],
+    [ "setEffectAndModParam", "classABDMS2000_1_1WasmEngineInstance.html#abb11e1ff2d7404b86aa0797064db16fd", null ],
     [ "setParam", "classABDMS2000_1_1WasmEngineInstance.html#aa20b61d3ffaa8226aa2cdad325a5da63", null ],
     [ "setTempoBPM", "classABDMS2000_1_1WasmEngineInstance.html#ada64bf44cf78200faad5d4719106efa1", null ],
     [ "arpeggiator_", "classABDMS2000_1_1WasmEngineInstance.html#aff557c47a58378c8e6f3040f7acab38e", null ],

@@ -1,0 +1,379 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator: Archivo de código fuente Source/Core/MS2000FirmwareTables_LfoEnv.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('MS2000FirmwareTables__LfoEnv_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">MS2000FirmwareTables_LfoEnv.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="MS2000FirmwareTables__LfoEnv_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;cstring&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;limits&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000.html">ABDMS2000</a></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>{</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000_1_1FirmwareTables.html">FirmwareTables</a></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">   13</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">kHardwareSampleRate</a> = 48000.0;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a4800d1b8d423b3b948800b0d996e9823">   14</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> uint32_t <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a4800d1b8d423b3b948800b0d996e9823">kQ23One</a> = 0x7FFFFFu;  <span class="comment">// 2^23 - 1 = 8,388,607</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">// 1. Tabla de Incremento de Envolventes EG1 / EG2 (ROM 0x27D54, 128 entradas)</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">//    Cada entrada es el incremento lineal por muestra en Q23 a 48.000 kHz:</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">//      N_samples(knob) = 0x7FFFFF / kRomEnvelopeIncrementQ23[knob]</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">//      Tiempo_segundos(knob) = N_samples(knob) / 48000.0</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">//    En knob=0: 0x02AAAA (174,762) -&gt; 48 muestras = 1.000 ms exactos.</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment">//    En knob=127: 0x00002E (46) -&gt; 182,361 muestras = 3.7992 s.</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment">// ============================================================================</span></div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="};">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#ab3335825c34e506b98a60b23f4b90aba">   24</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> uint32_t <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ab3335825c34e506b98a60b23f4b90aba">kRomEnvelopeIncrementQ23</a>[128] = {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    0x02AAAAu, 0x012CB2u, 0x010410u, 0x00EB0Eu, 0x00D20Du, 0x00C11Cu, 0x00B02Cu, 0x00A3F0u, 0x0097B4u, 0x008534u,</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    0x0076B9u, 0x006B15u, 0x006186u, 0x005987u, 0x0052BFu, 0x004CEBu, 0x0047DCu, 0x00436Cu, 0x003F80u, 0x003C03u,</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    0x0038E3u, 0x003612u, 0x0031A6u, 0x002DE4u, 0x002AAAu, 0x0027DDu, 0x002568u, 0x00233Cu, 0x00214Du, 0x001F91u,</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    0x001E01u, 0x001C97u, 0x001B4Eu, 0x001A01u, 0x0018D3u, 0x0017BEu, 0x0016C1u, 0x0015D8u, 0x001501u, 0x00143Au,</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    0x001381u, 0x0012D5u, 0x001181u, 0x001059u, 0x000F57u, 0x000E72u, 0x000DA7u, 0x000CF1u, 0x000C4Cu, 0x000BB8u,</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    0x000B30u, 0x000AB5u, 0x000A44u, 0x0009DBu, 0x00097Bu, 0x000921u, 0x0008CFu, 0x000881u, 0x000839u, 0x0007F6u,</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    0x0007B6u, 0x00077Bu, 0x000743u, 0x00070Eu, 0x0006DCu, 0x0006ADu, 0x000680u, 0x000655u, 0x00062Du, 0x000607u,</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    0x0005E2u, 0x0005BFu, 0x00059Eu, 0x00057Eu, 0x000560u, 0x000542u, 0x000526u, 0x00050Cu, 0x0004F2u, 0x0004D9u,</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    0x0004C1u, 0x0004AAu, 0x000494u, 0x00047Fu, 0x00046Bu, 0x000457u, 0x000444u, 0x000431u, 0x00041Fu, 0x00040Eu,</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    0x0003FEu, 0x0003EDu, 0x0003DEu, 0x0003CEu, 0x0003C0u, 0x0003B1u, 0x0003A4u, 0x000396u, 0x000389u, 0x00037Cu,</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    0x000370u, 0x000364u, 0x000358u, 0x000308u, 0x0002BBu, 0x00025Fu, 0x000219u, 0x0001E2u, 0x0001B4u, 0x00018Fu,</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    0x00016Fu, 0x00013Eu, 0x00011Du, 0x000102u, 0x0000ECu, 0x0000D9u, 0x0000C9u, 0x0000B3u, 0x0000A1u, 0x000092u,</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    0x000086u, 0x00007Cu, 0x00006Fu, 0x000057u, 0x000047u, 0x00003Cu, 0x000034u, 0x00002Eu,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>};</div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment">// 2. Tabla de Incremento de LFO1 (ROM 0x295E8, 128 entradas, 24-bit Q23)</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">// ============================================================================</span></div>
+<div class="foldopen" id="foldopen00043" data-start="{" data-end="};">
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a1b9e7b6894c68df2bef80a79cb38eb01">   43</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> uint32_t <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a1b9e7b6894c68df2bef80a79cb38eb01">kRomLfo1IncrementQ23</a>[128] = {</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u,</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    0x000010u, 0x000010u, 0x000010u, 0x000012u, 0x000012u, 0x000012u, 0x000012u, 0x000014u, 0x000014u, 0x000016u,</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    0x000018u, 0x00001Au, 0x00001Cu, 0x00001Eu, 0x000020u, 0x000022u, 0x000026u, 0x00002Au, 0x00002Eu, 0x000032u,</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    0x000038u, 0x00003Eu, 0x000044u, 0x00004Au, 0x000052u, 0x00005Au, 0x000062u, 0x00006Cu, 0x000076u, 0x000082u,</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    0x00008Eu, 0x00009Au, 0x0000A8u, 0x0000B8u, 0x0000C8u, 0x0000DAu, 0x0000ECu, 0x000100u, 0x000114u, 0x00012Au,</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    0x000142u, 0x00015Cu, 0x000176u, 0x000194u, 0x0001B2u, 0x0001D2u, 0x0001F2u, 0x000216u, 0x00023Cu, 0x000264u,</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    0x00028Cu, 0x0002B8u, 0x0002E6u, 0x000316u, 0x000348u, 0x00037Cu, 0x0003B4u, 0x0003EEu, 0x00042Au, 0x00046Au,</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    0x0004ACu, 0x0004F0u, 0x000538u, 0x000582u, 0x0005D0u, 0x000622u, 0x000676u, 0x0006CEu, 0x00072Au, 0x00078Au,</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    0x0007ECu, 0x000852u, 0x0008BCu, 0x00092Cu, 0x00099Eu, 0x000A14u, 0x000A90u, 0x000B0Eu, 0x000B92u, 0x000C1Au,</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    0x000CA8u, 0x000D38u, 0x000DD0u, 0x000E6Au, 0x000F0Cu, 0x000FB2u, 0x00105Cu, 0x00110Eu, 0x0011C4u, 0x001280u,</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    0x001340u, 0x001408u, 0x0014D6u, 0x0015AAu, 0x001684u, 0x001764u, 0x00184Au, 0x001938u, 0x001A2Cu, 0x001B26u,</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    0x001C28u, 0x001D32u, 0x001E42u, 0x001F5Au, 0x00207Au, 0x0021A0u, 0x0022D0u, 0x002406u, 0x002544u, 0x00268Cu,</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    0x0027DCu, 0x002932u, 0x002A94u, 0x002BFCu, 0x002D6Eu, 0x002EEAu, 0x00306Eu, 0x0031FCu,</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>};</div>
+</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment">// 3. Tabla de Incremento de LFO2 (ROM 0x29BE8, 128 entradas, 24-bit Q23)</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">//    Idéntica a LFO1 hasta el índice 114 (última palabra común: 0x00207A);</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment">//    difiere por primera vez en 115 y llega a 194.904 Hz en 127 (5.3239x LFO1).</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">//    El límite general de 500 Hz del LFO permite modulación adicional;</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment">//    no es un valor producido por esta tabla.</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment">// ============================================================================</span></div>
+<div class="foldopen" id="foldopen00066" data-start="{" data-end="};">
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#aab0541b4f1fcf6f17cc882d1bcfcc0db">   66</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> uint32_t <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aab0541b4f1fcf6f17cc882d1bcfcc0db">kRomLfo2IncrementQ23</a>[128] = {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u, 0x000010u,</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    0x000010u, 0x000010u, 0x000010u, 0x000012u, 0x000012u, 0x000012u, 0x000012u, 0x000014u, 0x000014u, 0x000016u,</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    0x000018u, 0x00001Au, 0x00001Cu, 0x00001Eu, 0x000020u, 0x000022u, 0x000026u, 0x00002Au, 0x00002Eu, 0x000032u,</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    0x000038u, 0x00003Eu, 0x000044u, 0x00004Au, 0x000052u, 0x00005Au, 0x000062u, 0x00006Cu, 0x000076u, 0x000082u,</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    0x00008Eu, 0x00009Au, 0x0000A8u, 0x0000B8u, 0x0000C8u, 0x0000DAu, 0x0000ECu, 0x000100u, 0x000114u, 0x00012Au,</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    0x000142u, 0x00015Cu, 0x000176u, 0x000194u, 0x0001B2u, 0x0001D2u, 0x0001F2u, 0x000216u, 0x00023Cu, 0x000264u,</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    0x00028Cu, 0x0002B8u, 0x0002E6u, 0x000316u, 0x000348u, 0x00037Cu, 0x0003B4u, 0x0003EEu, 0x00042Au, 0x00046Au,</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    0x0004ACu, 0x0004F0u, 0x000538u, 0x000582u, 0x0005D0u, 0x000622u, 0x000676u, 0x0006CEu, 0x00072Au, 0x00078Au,</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    0x0007ECu, 0x000852u, 0x0008BCu, 0x00092Cu, 0x00099Eu, 0x000A14u, 0x000A90u, 0x000B0Eu, 0x000B92u, 0x000C1Au,</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    0x000CA8u, 0x000D38u, 0x000DD0u, 0x000E6Au, 0x000F0Cu, 0x000FB2u, 0x00105Cu, 0x00110Eu, 0x0011C4u, 0x001280u,</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    0x001340u, 0x001408u, 0x0014D6u, 0x0015AAu, 0x001684u, 0x001764u, 0x00184Au, 0x001938u, 0x001A2Cu, 0x001B26u,</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    0x001C28u, 0x001D32u, 0x001E42u, 0x001F5Au, 0x00207Au, 0x0020D4u, 0x0020D6u, 0x0020EEu, 0x002152u, 0x002272u,</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    0x002514u, 0x002A5Cu, 0x0033F2u, 0x004406u, 0x005D76u, 0x0083DCu, 0x00BBA2u, 0x010A1Cu,</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>};</div>
+</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">// 1.0 en el espacio de coeficientes del DSP (Q23 fraccional, 2^23 = 0x800000).</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">   84</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">kQ23FractionOne</a> = 8388608.0;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"></span> </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"> * @brief Devuelve el tiempo de envolvente en segundos según la tabla ROM 0x27D54</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment"> *        a la frecuencia de muestreo hardware de 48.000 kHz.</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00090" data-start="{" data-end="}">
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a24d565483fbb75ff02e18d7af9eb4d7b">   90</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a24d565483fbb75ff02e18d7af9eb4d7b">getHardwareEnvelopeTimeSeconds</a>(<span class="keywordtype">int</span> midiValue0to127) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>{</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> idx = std::clamp(midiValue0to127, 0, 127);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="keyword">const</span> uint32_t incQ23 = <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#ab3335825c34e506b98a60b23f4b90aba">kRomEnvelopeIncrementQ23</a>[idx];</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keywordflow">if</span> (incQ23 == 0)</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        <span class="keywordflow">return</span> 10.0f;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> samples = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a4800d1b8d423b3b948800b0d996e9823">kQ23One</a>) / <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(incQ23);</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(samples / <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">kHardwareSampleRate</a>);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>}</div>
+</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment"></span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="comment"> * @brief Factor de aceleración de LFO2 respecto a LFO1 extraído de las tablas ROM</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment"> *        0x295E8 (LFO1) y 0x29BE8 (LFO2).</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment"> * Para valores de knob 0..114 ambos LFOs tienen exactamente el mismo incremento</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="comment"> * (ratio = 1.0f; última palabra común 0x00207A en 114). La primera diferencia es</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment"> * 115 (LFO1=0x0021A0, LFO2=0x0020D4); LFO2 queda por debajo en 115..120,</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment"> * vuelve a superarlo en 121 y alcanza una razón de 5.3239x en 127.</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00109" data-start="{" data-end="}">
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a0828e3170446330424c0ad5bf45716d1">  109</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a0828e3170446330424c0ad5bf45716d1">getHardwareLfo2SpeedRatio</a>(<span class="keywordtype">float</span> midiKnob0to127) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>{</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> clamped = std::clamp(midiKnob0to127, 0.0f, 127.0f);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(clamped);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i1 = std::min(127, i0 + 1);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> frac = clamped - <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(i0);</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> r0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aab0541b4f1fcf6f17cc882d1bcfcc0db">kRomLfo2IncrementQ23</a>[i0]) / <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a1b9e7b6894c68df2bef80a79cb38eb01">kRomLfo1IncrementQ23</a>[i0]);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> r1 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aab0541b4f1fcf6f17cc882d1bcfcc0db">kRomLfo2IncrementQ23</a>[i1]) / <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a1b9e7b6894c68df2bef80a79cb38eb01">kRomLfo1IncrementQ23</a>[i1]);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    <span class="keywordflow">return</span> r0 + frac * (r1 - r0);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>}</div>
+</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>
+<div class="foldopen" id="foldopen00121" data-start="{" data-end="}">
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html">  121</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html">detail</a></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>{<span class="comment"></span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="comment"> * @brief Frecuencia en Hz para un knob 0..127 sobre una tabla ROM de incrementos Q23.</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="comment"> *        f_Hz = (inc / 2^24) * fs, interpolando el incremento entre entradas contiguas.</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00127" data-start="{" data-end="}">
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">  127</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">lfoFreqHzFromIncrements</a>(<span class="keyword">const</span> uint32_t* table, <span class="keywordtype">float</span> midiKnob0to127) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>{</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> clamped = std::clamp(midiKnob0to127, 0.0f, 127.0f);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(clamped);</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i1 = std::min(127, i0 + 1);</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> frac = clamped - <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(i0);</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span> </div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> inc0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(table[i0]);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> inc1 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(table[i1]);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> inc = inc0 + <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(frac) * (inc1 - inc0);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>((inc / 16777216.0) * <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">kHardwareSampleRate</a>);</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>}</div>
+</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>} <span class="comment">// namespace detail</span></div>
+</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment"></span> </div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><span class="comment"> * @brief Frecuencia exacta en Hz de LFO1 según la tabla ROM 0x295E8 (DSP56362 P:$0500).</span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="comment"> *        El acumulador de fase de 24 bits con signo recorre 2 * 2^23 muestras por ciclo</span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment"> *        a fs = 48.000 kHz: f_Hz = (incQ23 / 2^24) * 48000.0 (0.0458 Hz .. 36.61 Hz).</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00146" data-start="{" data-end="}">
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a8962bb6b3e7511e3fc3eb683bff03955">  146</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a8962bb6b3e7511e3fc3eb683bff03955">getHardwareLfo1FreqHz</a>(<span class="keywordtype">float</span> midiKnob0to127) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>{</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">detail::lfoFreqHzFromIncrements</a>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a1b9e7b6894c68df2bef80a79cb38eb01">kRomLfo1IncrementQ23</a>, midiKnob0to127);</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>}</div>
+</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="comment"></span> </div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="comment"> * @brief Frecuencia exacta en Hz de LFO2 según la tabla ROM 0x29BE8 (DSP56362 P:$052A).</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="comment"> *        Idéntica a LFO1 entre knob 0..114 (0.0458 Hz .. 23.7865 Hz; última</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="comment"> *        palabra común 0x00207A en 114); difiere primero en 115 y alcanza</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="comment"> *        194.9043 Hz en 127 (5.3239x LFO1 en ese índice).</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00157" data-start="{" data-end="}">
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a2155848df5ebab0de0654192dc6e2841">  157</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a2155848df5ebab0de0654192dc6e2841">getHardwareLfo2FreqHz</a>(<span class="keywordtype">float</span> midiKnob0to127) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>{</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">detail::lfoFreqHzFromIncrements</a>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aab0541b4f1fcf6f17cc882d1bcfcc0db">kRomLfo2IncrementQ23</a>, midiKnob0to127);</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>}</div>
+</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span> </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="comment">// Resolucion de LUTs por `lutId` (contrato comun: ABDShared/Contracts/lut_tables.json)</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="comment">//    El contrato declara las tablas de firmware y los parametros que las usan con</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span><span class="comment">//    `curve: &quot;Lut&quot;` + `lutId` (CDD 4.5). `conversion::normalizedToDomain` y</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="comment">//    `conversion::domainToNormalized` resuelven aqui la tabla en vez de aproximarla</span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="comment">//    con una formula: la entrada `i` de 128 corresponde al normalizado `i/127`, que</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span><span class="comment">//    es exactamente el raw MIDI 0..127 del knob.</span></div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="comment">// ============================================================================</span></div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">  170</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">kLutLength</a> = 128;</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span><span class="comment"></span> </div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="comment">/** @brief Tabla de incrementos Q23 del `lutId`, o nullptr si el id no existe. */</span></div>
+<div class="foldopen" id="foldopen00173" data-start="{" data-end="}">
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a54633dff015f74df9564b5676cc5bd9f">  173</a></span><span class="keyword">inline</span> <span class="keyword">const</span> uint32_t* <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a54633dff015f74df9564b5676cc5bd9f">getLutIncrementsQ23</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* lutId) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>{</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    <span class="keywordflow">if</span> (lutId == <span class="keyword">nullptr</span>)</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <span class="keywordflow">if</span> (std::strcmp(lutId, <span class="stringliteral">&quot;ms2000_lfo1_hz&quot;</span>) == 0)</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#a1b9e7b6894c68df2bef80a79cb38eb01">kRomLfo1IncrementQ23</a>;</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <span class="keywordflow">if</span> (std::strcmp(lutId, <span class="stringliteral">&quot;ms2000_lfo2_hz&quot;</span>) == 0)</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aab0541b4f1fcf6f17cc882d1bcfcc0db">kRomLfo2IncrementQ23</a>;</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>}</div>
+</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span><span class="comment"></span> </div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="comment"> * @brief Normalizado 0..1 -&gt; valor de la tabla en Hz, interpolando entre entradas.</span></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="comment"> *        Devuelve NaN si el `lutId` no existe: nunca degrada a lineal en silencio.</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00188" data-start="{" data-end="}">
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a2665702b2813d45eb6357f24d3749e90">  188</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a2665702b2813d45eb6357f24d3749e90">getLutValueHz</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* lutId, <span class="keywordtype">float</span> normalized) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>{</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    <span class="keyword">const</span> uint32_t* table = <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a54633dff015f74df9564b5676cc5bd9f">getLutIncrementsQ23</a>(lutId);</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>    <span class="keywordflow">if</span> (table == <span class="keyword">nullptr</span>)</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>        <span class="keywordflow">return</span> std::numeric_limits&lt;float&gt;::quiet_NaN();</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> knob = std::clamp(normalized, 0.0f, 1.0f) * <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">kLutLength</a> - 1);</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">detail::lfoFreqHzFromIncrements</a>(table, knob);</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>}</div>
+</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span><span class="comment"></span> </div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span><span class="comment"> * @brief Inversa Hz -&gt; normalizado 0..1. En una meseta (entradas contiguas con el</span></div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="comment"> *        mismo valor) devuelve el inicio de la meseta, igual que</span></div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span><span class="comment"> *        `lutNormalizedForValue` del registro compartido.</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00202" data-start="{" data-end="}">
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno"><a class="line" href="namespaceABDMS2000_1_1FirmwareTables.html#a06e9b38e0889e852678fa743a2a9308c">  202</a></span><span class="keyword">inline</span> <span class="keywordtype">float</span> <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a06e9b38e0889e852678fa743a2a9308c">getLutNormalizedForHz</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* lutId, <span class="keywordtype">float</span> valueHz) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>{</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    <span class="keyword">const</span> uint32_t* table = <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables.html#a54633dff015f74df9564b5676cc5bd9f">getLutIncrementsQ23</a>(lutId);</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    <span class="keywordflow">if</span> (table == <span class="keyword">nullptr</span>)</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>        <span class="keywordflow">return</span> std::numeric_limits&lt;float&gt;::quiet_NaN();</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span> </div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> first = <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">detail::lfoFreqHzFromIncrements</a>(table, 0.0f);</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> last = <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">detail::lfoFreqHzFromIncrements</a>(table, <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">kLutLength</a> - 1));</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>    <span class="keywordflow">if</span> (valueHz &lt;= first)</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>        <span class="keywordflow">return</span> 0.0f;</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>    <span class="keywordflow">if</span> (valueHz &gt;= last)</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>        <span class="keywordflow">return</span> 1.0f;</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span> </div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>    <span class="keywordtype">float</span> previous = first;</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> index = 1; index &lt; <a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">kLutLength</a>; ++index)</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    {</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>        <span class="keyword">const</span> <span class="keywordtype">float</span> current = <a class="code hl_function" href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">detail::lfoFreqHzFromIncrements</a>(table, <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(index));</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>        <span class="keywordflow">if</span> (valueHz &lt;= current)</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>        {</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>            <span class="keywordflow">if</span> (current &lt;= previous) <span class="comment">// meseta: el valor ya existia en la entrada anterior</span></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>                <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(index - 1) / <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">kLutLength</a> - 1);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>            <span class="keyword">const</span> <span class="keywordtype">float</span> fraction = (valueHz - previous) / (current - previous);</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>            <span class="keywordflow">return</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(index - 1) + fraction) / <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">kLutLength</a> - 1);</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>        }</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>        previous = current;</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    }</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    <span class="keywordflow">return</span> 1.0f;</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>}</div>
+</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span> </div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>}  <span class="comment">// namespace FirmwareTables</span></div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>}  <span class="comment">// namespace ABDMS2000</span></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_1_1detail_html"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html">ABDMS2000::FirmwareTables::detail</a></div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:122</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_1_1detail_html_a2a21399a5b6e7a3bbe5b450a884efa72"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables_1_1detail.html#a2a21399a5b6e7a3bbe5b450a884efa72">ABDMS2000::FirmwareTables::detail::lfoFreqHzFromIncrements</a></div><div class="ttdeci">float lfoFreqHzFromIncrements(const uint32_t *table, float midiKnob0to127) noexcept</div><div class="ttdoc">Frecuencia en Hz para un knob 0..127 sobre una tabla ROM de incrementos Q23. f_Hz = (inc / 2^24) * fs...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:127</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html">ABDMS2000::FirmwareTables</a></div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_FilterCutoff.h:11</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a06e9b38e0889e852678fa743a2a9308c"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a06e9b38e0889e852678fa743a2a9308c">ABDMS2000::FirmwareTables::getLutNormalizedForHz</a></div><div class="ttdeci">float getLutNormalizedForHz(const char *lutId, float valueHz) noexcept</div><div class="ttdoc">Inversa Hz -&gt; normalizado 0..1. En una meseta (entradas contiguas con el mismo valor) devuelve el ini...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:202</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a0828e3170446330424c0ad5bf45716d1"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a0828e3170446330424c0ad5bf45716d1">ABDMS2000::FirmwareTables::getHardwareLfo2SpeedRatio</a></div><div class="ttdeci">float getHardwareLfo2SpeedRatio(float midiKnob0to127) noexcept</div><div class="ttdoc">Factor de aceleración de LFO2 respecto a LFO1 extraído de las tablas ROM 0x295E8 (LFO1) y 0x29BE8 (LF...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:109</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a1b9e7b6894c68df2bef80a79cb38eb01"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a1b9e7b6894c68df2bef80a79cb38eb01">ABDMS2000::FirmwareTables::kRomLfo1IncrementQ23</a></div><div class="ttdeci">constexpr uint32_t kRomLfo1IncrementQ23[128]</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:43</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a2155848df5ebab0de0654192dc6e2841"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a2155848df5ebab0de0654192dc6e2841">ABDMS2000::FirmwareTables::getHardwareLfo2FreqHz</a></div><div class="ttdeci">float getHardwareLfo2FreqHz(float midiKnob0to127) noexcept</div><div class="ttdoc">Frecuencia exacta en Hz de LFO2 según la tabla ROM 0x29BE8 (DSP56362 P:$052A). Idéntica a LFO1 entre ...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:157</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a24d565483fbb75ff02e18d7af9eb4d7b"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a24d565483fbb75ff02e18d7af9eb4d7b">ABDMS2000::FirmwareTables::getHardwareEnvelopeTimeSeconds</a></div><div class="ttdeci">float getHardwareEnvelopeTimeSeconds(int midiValue0to127) noexcept</div><div class="ttdoc">Devuelve el tiempo de envolvente en segundos según la tabla ROM 0x27D54 a la frecuencia de muestreo h...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:90</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a2665702b2813d45eb6357f24d3749e90"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a2665702b2813d45eb6357f24d3749e90">ABDMS2000::FirmwareTables::getLutValueHz</a></div><div class="ttdeci">float getLutValueHz(const char *lutId, float normalized) noexcept</div><div class="ttdoc">Normalizado 0..1 -&gt; valor de la tabla en Hz, interpolando entre entradas. Devuelve NaN si el lutId no...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:188</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a4800d1b8d423b3b948800b0d996e9823"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a4800d1b8d423b3b948800b0d996e9823">ABDMS2000::FirmwareTables::kQ23One</a></div><div class="ttdeci">constexpr uint32_t kQ23One</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:14</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a54633dff015f74df9564b5676cc5bd9f"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a54633dff015f74df9564b5676cc5bd9f">ABDMS2000::FirmwareTables::getLutIncrementsQ23</a></div><div class="ttdeci">const uint32_t * getLutIncrementsQ23(const char *lutId) noexcept</div><div class="ttdoc">Tabla de incrementos Q23 del lutId, o nullptr si el id no existe.</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:173</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_a8962bb6b3e7511e3fc3eb683bff03955"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#a8962bb6b3e7511e3fc3eb683bff03955">ABDMS2000::FirmwareTables::getHardwareLfo1FreqHz</a></div><div class="ttdeci">float getHardwareLfo1FreqHz(float midiKnob0to127) noexcept</div><div class="ttdoc">Frecuencia exacta en Hz de LFO1 según la tabla ROM 0x295E8 (DSP56362 P:$0500). El acumulador de fase ...</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:146</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_aa41900eacee3b4a2a1f6fc0cb220bfb8"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#aa41900eacee3b4a2a1f6fc0cb220bfb8">ABDMS2000::FirmwareTables::kLutLength</a></div><div class="ttdeci">constexpr int kLutLength</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:170</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_aab0541b4f1fcf6f17cc882d1bcfcc0db"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#aab0541b4f1fcf6f17cc882d1bcfcc0db">ABDMS2000::FirmwareTables::kRomLfo2IncrementQ23</a></div><div class="ttdeci">constexpr uint32_t kRomLfo2IncrementQ23[128]</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:66</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_ab3335825c34e506b98a60b23f4b90aba"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#ab3335825c34e506b98a60b23f4b90aba">ABDMS2000::FirmwareTables::kRomEnvelopeIncrementQ23</a></div><div class="ttdeci">constexpr uint32_t kRomEnvelopeIncrementQ23[128]</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:24</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_ae5ad9085be72fbfdd4b896bcaf704337"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#ae5ad9085be72fbfdd4b896bcaf704337">ABDMS2000::FirmwareTables::kQ23FractionOne</a></div><div class="ttdeci">constexpr double kQ23FractionOne</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:84</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1FirmwareTables_html_af21bbafa7eade654be63a017471c02d1"><div class="ttname"><a href="namespaceABDMS2000_1_1FirmwareTables.html#af21bbafa7eade654be63a017471c02d1">ABDMS2000::FirmwareTables::kHardwareSampleRate</a></div><div class="ttdeci">constexpr double kHardwareSampleRate</div><div class="ttdef"><b>Definition</b> MS2000FirmwareTables_LfoEnv.h:13</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html"><div class="ttname"><a href="namespaceABDMS2000.html">ABDMS2000</a></div><div class="ttdef"><b>Definition</b> AudioThreadSnapshot.h:13</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a href="dir_1ad6433457b0067ef8f54a4fa85f5c9a.html">Core</a></li><li class="navelem"><a href="MS2000FirmwareTables__LfoEnv_8h.html">MS2000FirmwareTables_LfoEnv.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -236,8 +236,7 @@ var NAVTREE =
         [ "Funciones", "namespacemembers_func.html", null ],
         [ "Variables", "namespacemembers_vars.html", "namespacemembers_vars" ],
         [ "typedefs", "namespacemembers_type.html", null ],
-        [ "Enumeraciones", "namespacemembers_enum.html", null ],
-        [ "Valores de enumeraciones", "namespacemembers_eval.html", null ]
+        [ "Enumeraciones", "namespacemembers_enum.html", null ]
       ] ]
     ] ],
     [ "Clases", "annotated.html", [
@@ -248,7 +247,6 @@ var NAVTREE =
         [ "Todos", "functions.html", "functions_dup" ],
         [ "Funciones", "functions_func.html", "functions_func" ],
         [ "Variables", "functions_vars.html", "functions_vars" ],
-        [ "typedefs", "functions_type.html", null ],
         [ "Enumeraciones", "functions_enum.html", null ],
         [ "Valores de enumeraciones", "functions_eval.html", null ]
       ] ]
@@ -266,25 +264,21 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"ABDSynthsSysEx_8h.html",
-"classABDMS2000_1_1ABDMS2000AudioProcessor.html#a76fc6a5eece915c05be0b1e47c94c628",
-"classABDMS2000_1_1DWGSOscillator.html",
-"classABDMS2000_1_1HardwareEffects_1_1HardwarePhaser.html#a10e676f73efbbef739cf8b1ea11c0a0e",
-"classABDMS2000_1_1MIDITelemetryManager.html#ae42039c80a46d56099a79e2c9b8147c6",
-"classABDMS2000_1_1MS2KVocoder16Band.html#a8e05d9297ec1dcd9c620ae73d3296bba",
-"classABDMS2000_1_1SynthEngine.html#a045561901d899f6e1c159f5abea23f07",
-"classABDMS2000_1_1SysExManager.html#a7a6980931429f78b05e9947acb9c360a",
-"classABDMS2000_1_1Tests_1_1TransferTests.html#abb48b981e572f670af41146e07b94ecf",
-"classABDMS2000_1_1Voice.html#ad8c87624f757a91f560b790a754ae6de",
-"functions_func_b.html",
-"md_DOCS_2korg__ms2000__menu__map.html#autotoc_md18",
-"namespaceABDMS2000_1_1Constants.html#ab48887f9a4bd1cef9b064b5d16a44e7c",
-"namespaceABDMS2000_1_1ParamIDs.html#a780e76040f205def7c46803cbca0bea3",
-"namespaceABDMS2000_1_1Tests.html#aa0582c93f0183844c35755d7a5f3c32e",
-"structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a6c31d71177fa738a193bc62d3369dc60",
-"structABDMS2000_1_1MS2000HardwareProgram.html#acdf25c4e1335be19c3ad9100fb2226bd",
-"structABDMS2000_1_1ParameterMeta.html#ac76d6b5b1cc4cb442a51d5b852d09e46",
-"structABDMS2000_1_1VoiceParameters.html#a8dd85dea60237f86bd9c0a2f0dc5a06b"
+"ABDMS2000PluginAdapter_8cpp.html",
+"classABDMS2000_1_1Arpeggiator.html#a537ee9ee843df10576dd15b8f8fc4c71",
+"classABDMS2000_1_1HardwareEffects_1_1HardwareDelay.html#a5700abf8094d5c83ad2d15651ba7019e",
+"classABDMS2000_1_1MS2KDelay.html#a7fde1550f3173233517630f2f2eb7558",
+"classABDMS2000_1_1ModSequencer.html#ac9fab3c0f527aea954cf682acb91b0ca",
+"classABDMS2000_1_1SynthEngine.html#a3d64ee1cb850629a253a77af2f0cdbed",
+"classABDMS2000_1_1Voice.html#a2ece6b36436340b3e711e58cb0bf0830",
+"classABDMS2000_1_1WasmEngineInstance.html#a8bc95c2a1db0a515672101c8d5a1ff31",
+"md_DOCS_2ReMS2000__Lua__Analysis.html#autotoc_md148",
+"namespaceABDMS2000.html#ae684545985d7be9cd7d291bcd814f5c4abe5dd267794f8f209543995a5461710f",
+"namespaceABDMS2000_1_1ParamIDs.html#a4a46abbed117f51aecaa53e6241c391f",
+"namespaceDWGSBinary.html",
+"structABDMS2000_1_1MS2000HardwareProgram.html#a5ac7b94731565b68f7d4a42256b9d3ca",
+"structABDMS2000_1_1MS2000ProgramData.html#ade06654d9f6fb4628fd2c6adca181bbb",
+"structABDMS2000_1_1VoiceParameters.html#a9d23815e7437f30abc427b5168c1b379"
 ];
 
 var SYNCONMSG = 'pulsar para deshabilitar sincronización';

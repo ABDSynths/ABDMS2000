@@ -8,7 +8,7 @@ var structABDMS2000_1_1MS2000ProgramData =
     [ "getDelaySyncNote", "structABDMS2000_1_1MS2000ProgramData.html#abb42397c86b063027bfccb756e0fe6f2", null ],
     [ "getDelayTempoSync", "structABDMS2000_1_1MS2000ProgramData.html#a85cb5b85b8db91babdb169766702a5c7", null ],
     [ "getName", "structABDMS2000_1_1MS2000ProgramData.html#a67b76be93c11e5b0dd0fa67265895579", null ],
-    [ "getStorageOffsetById", "structABDMS2000_1_1MS2000ProgramData.html#a540fdf9c488984dac63fe507c8984954", null ],
+    [ "getStorageOffsetById", "structABDMS2000_1_1MS2000ProgramData.html#a70d66bd06e03745fe37b696bba621feb", null ],
     [ "getTempoBPM", "structABDMS2000_1_1MS2000ProgramData.html#a8abcb8ca6dc7edbb108fac75a43c58dc", null ],
     [ "getVoiceModeName", "structABDMS2000_1_1MS2000ProgramData.html#a3febdd46b4a9ed7b69d160af8d8c5ae8", null ],
     [ "isVoiceByteParam", "structABDMS2000_1_1MS2000ProgramData.html#a018782833681ebe1782f9145d6a9735a", null ],

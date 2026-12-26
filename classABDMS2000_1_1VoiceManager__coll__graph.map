@@ -1,5 +1,5 @@
 <map id="ABDMS2000::VoiceManager" name="ABDMS2000::VoiceManager">
-<area shape="rect" id="Node000001" title="Administrador de voces de alto rendimiento." alt="" coords="113,207,314,234"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="113,207,314,234"/>
 <area shape="rect" id="Node000002" href="$structABDMS2000_1_1VoiceParameters.html" title="Parámetros completos de un timbre del MS2000/microKORG." alt="" coords="105,106,323,134"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,148,216,207,211,205,212,151"/>
 <area shape="rect" id="Node000003" href="$structABDMS2000_1_1SeqModulation.html" title="Modulación del Mod Sequence del timbre." alt="" coords="5,5,212,33"/>

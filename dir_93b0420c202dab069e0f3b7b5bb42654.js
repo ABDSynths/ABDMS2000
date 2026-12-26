@@ -5,7 +5,10 @@ var dir_93b0420c202dab069e0f3b7b5bb42654 =
     [ "Equalizer.h", "Equalizer_8h.html", "Equalizer_8h" ],
     [ "ModFX.cpp", "ModFX_8cpp.html", null ],
     [ "ModFX.h", "ModFX_8h.html", "ModFX_8h" ],
-    [ "MS2000HardwareEffects.h", "MS2000HardwareEffects_8h.html", "MS2000HardwareEffects_8h" ],
+    [ "MS2000HardwareEffects.h", "MS2000HardwareEffects_8h.html", null ],
+    [ "MS2000HardwareEffects_DistEq.h", "MS2000HardwareEffects__DistEq_8h.html", "MS2000HardwareEffects__DistEq_8h" ],
+    [ "MS2000HardwareEffects_Mod.h", "MS2000HardwareEffects__Mod_8h.html", "MS2000HardwareEffects__Mod_8h" ],
+    [ "MS2000HardwareEffects_PhaserDelay.h", "MS2000HardwareEffects__PhaserDelay_8h.html", "MS2000HardwareEffects__PhaserDelay_8h" ],
     [ "MS2KChorusFlanger.h", "MS2KChorusFlanger_8h.html", "MS2KChorusFlanger_8h" ],
     [ "MS2KDelay.cpp", "MS2KDelay_8cpp.html", null ],
     [ "MS2KDelay.h", "MS2KDelay_8h.html", "MS2KDelay_8h" ]

@@ -1,5 +1,10 @@
 var searchData=
 [
-  ['readme_2emd_0',['README.md',['../DOCS_2MAX_2max4live-main_2GM_01Progam_01Chooser_2README_8md.html',1,'(Espacio de nombres global)'],['../DOCS_2MAX_2max4live-main_2microKORG_2README_8md.html',1,'(Espacio de nombres global)'],['../DOCS_2MAX_2max4live-main_2MS-2000_2README_8md.html',1,'(Espacio de nombres global)'],['../DOCS_2MAX_2max4live-main_2README_8md.html',1,'(Espacio de nombres global)'],['../README_8md.html',1,'(Espacio de nombres global)']]],
-  ['rems2000_5flua_5fanalysis_2emd_1',['ReMS2000_Lua_Analysis.md',['../ReMS2000__Lua__Analysis_8md.html',1,'']]]
+  ['synthengine_2ecpp_0',['SynthEngine.cpp',['../SynthEngine_8cpp.html',1,'']]],
+  ['synthengine_2eh_1',['SynthEngine.h',['../SynthEngine_8h.html',1,'']]],
+  ['synthengine_5fmidi_2ecpp_2',['SynthEngine_Midi.cpp',['../SynthEngine__Midi_8cpp.html',1,'']]],
+  ['synthengine_5fmodseq_2ecpp_3',['SynthEngine_ModSeq.cpp',['../SynthEngine__ModSeq_8cpp.html',1,'']]],
+  ['synthengine_5fprocessblock_2ecpp_4',['SynthEngine_ProcessBlock.cpp',['../SynthEngine__ProcessBlock_8cpp.html',1,'']]],
+  ['synthengine_5ftimbreparams_2ecpp_5',['SynthEngine_TimbreParams.cpp',['../SynthEngine__TimbreParams_8cpp.html',1,'']]],
+  ['synthengine_5fupdateparams_2ecpp_6',['SynthEngine_UpdateParams.cpp',['../SynthEngine__UpdateParams_8cpp.html',1,'']]]
 ];

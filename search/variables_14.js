@@ -1,16 +1,20 @@
 var searchData=
 [
-  ['u_0',['U',['../structABDMS2000_1_1VowelFormants.html#a1fa2002c3ae22eed31d85343ee037aa2',1,'ABDMS2000::VowelFormants']]],
-  ['uimidiqueue_5f_1',['uiMidiQueue_',['../classABDMS2000_1_1SynthEngine.html#ac56e91fcf508c341f1c2eb31431fc21f',1,'ABDMS2000::SynthEngine']]],
-  ['uimidireadpos_5f_2',['uiMidiReadPos_',['../classABDMS2000_1_1SynthEngine.html#a4142a137aa5bf7ee352fd9e82084575e',1,'ABDMS2000::SynthEngine']]],
-  ['uimidiwritepos_5f_3',['uiMidiWritePos_',['../classABDMS2000_1_1SynthEngine.html#aa3d46f3a075029e15c97514540442d8d',1,'ABDMS2000::SynthEngine']]],
-  ['unisondetune_4',['unisonDetune',['../namespaceABDMS2000_1_1ParamIDs.html#a47a369faf450a3c1ac6576fe375397a9',1,'ABDMS2000::ParamIDs']]],
-  ['unisondetune_5f_5',['unisonDetune_',['../classABDMS2000_1_1VoiceManager.html#aee5252147a61fa1a27938ea2a9ff46e2',1,'ABDMS2000::VoiceManager']]],
-  ['unisonspread_6',['unisonSpread',['../namespaceABDMS2000_1_1ParamIDs.html#a2cb743951fcb78f043c3501700c52b62',1,'ABDMS2000::ParamIDs']]],
-  ['unisonspread_5f_7',['unisonSpread_',['../classABDMS2000_1_1VoiceManager.html#a09998a33921fc6f22ff6ba256d82b276',1,'ABDMS2000::VoiceManager']]],
-  ['unit_8',['unit',['../structABDMS2000_1_1MidiActivityEvent.html#a56bb6e9f44459dd767201864187462e1',1,'ABDMS2000::MidiActivityEvent::unit'],['../structABDMS2000_1_1ParameterMeta.html#a38c7a1d2761c666c8fa29c2004f3bc00',1,'ABDMS2000::ParameterMeta::unit'],['../structconversion_1_1ParameterMeta.html#a38c7a1d2761c666c8fa29c2004f3bc00',1,'conversion::ParameterMeta::unit']]],
-  ['unpacked_5fprogram_5fsize_9',['UNPACKED_PROGRAM_SIZE',['../structABDMS2000_1_1MS2000ProgramData.html#a6d99c5ab129ed7c468fdbbe24de61ce2',1,'ABDMS2000::MS2000ProgramData']]],
-  ['unpacked_5fprogram_5fsize_5fv1_10',['UNPACKED_PROGRAM_SIZE_V1',['../structABDMS2000_1_1MS2000ProgramData.html#a56bc62f310f817e43dc11b7e8194df5c',1,'ABDMS2000::MS2000ProgramData']]],
-  ['user_5fstart_5fslot_11',['USER_START_SLOT',['../classABDMS2000_1_1DWGSTables.html#a302bab3fb1c270078f49b2b706b7c4e4',1,'ABDMS2000::DWGSTables']]],
-  ['usr_12',['usr',['../structABDMS2000_1_1ms2kipl_1_1Version.html#a16ec1aca0355e4f1cbd7e9ca92bafdb9',1,'ABDMS2000::ms2kipl::Version']]]
+  ['w0_0',['w0',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs.html#a7d2c1f7491423f12c510e4663defe210',1,'ABDMS2000::FirmwareTables::HardwareFilterResonanceCoeffs']]],
+  ['w0_5f_1',['w0_',['../classABDMS2000_1_1MultiModeFilter.html#a6d240140bdbffa345bb2b64f29c07a5a',1,'ABDMS2000::MultiModeFilter']]],
+  ['w1_2',['w1',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs.html#aa8467da6b9fe534b7e70545e63f806a5',1,'ABDMS2000::FirmwareTables::HardwareFilterResonanceCoeffs']]],
+  ['w1_5f_3',['w1_',['../classABDMS2000_1_1MultiModeFilter.html#a761d939723a50a53adc79cb1c518cc00',1,'ABDMS2000::MultiModeFilter']]],
+  ['w2_4',['w2',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs.html#a3ef6a8120737320f6eb7498d595080cc',1,'ABDMS2000::FirmwareTables::HardwareFilterResonanceCoeffs']]],
+  ['w3_5',['w3',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs.html#a093031e1f7bdd0e002290e4f48a81788',1,'ABDMS2000::FirmwareTables::HardwareFilterResonanceCoeffs']]],
+  ['washostplaying_5f_6',['wasHostPlaying_',['../classABDMS2000_1_1SynthEngine.html#a03afd2d62384c49ba7d3f8a83d6fd324',1,'ABDMS2000::SynthEngine']]],
+  ['wavecategories_5f_7',['waveCategories_',['../classABDMS2000_1_1DWGSTables.html#a5c1a30efb7e330da301120f8c72bad0f',1,'ABDMS2000::DWGSTables']]],
+  ['waveform_5f_8',['waveform_',['../classABDMS2000_1_1VAOscillator.html#a306daed02dbbeb8ddc632ffa66a15f06',1,'ABDMS2000::VAOscillator']]],
+  ['waveinfile_9',['waveInFile',['../structABDMS2000_1_1AKWFEntry.html#a002ee08345fa5b85e1744472d8ecea01',1,'ABDMS2000::AKWFEntry']]],
+  ['wavenames_5f_10',['waveNames_',['../classABDMS2000_1_1DWGSTables.html#af98a3db7b4b4bf9a186614416290a7c1',1,'ABDMS2000::DWGSTables']]],
+  ['wavetablememory_5f_11',['wavetableMemory_',['../classABDMS2000_1_1DWGSTables.html#a6f079b1839c9a839d7d2c9a292a14630',1,'ABDMS2000::DWGSTables']]],
+  ['wetmix_5f_12',['wetMix_',['../classABDMS2000_1_1MS2KDelay.html#aad6ab5aac5cfc77c34cd0ba06071627c',1,'ABDMS2000::MS2KDelay']]],
+  ['whitenoisegen_5f_13',['whiteNoiseGen_',['../classABDMS2000_1_1MS2KVocoder16Band.html#a60207573612ba9ed5b62ca529c49c53f',1,'ABDMS2000::MS2KVocoder16Band']]],
+  ['wire_14',['wire',['../structABDMS2000_1_1ParameterMeta.html#a75414a4b49a82938c737ce0bbdecd071',1,'ABDMS2000::ParameterMeta::wire'],['../structconversion_1_1ParameterMeta.html#a75414a4b49a82938c737ce0bbdecd071',1,'conversion::ParameterMeta::wire']]],
+  ['wirecodec_15',['wireCodec',['../structABDMS2000_1_1ParameterMeta.html#afcee560bdc27d92acd8d7be61c319260',1,'ABDMS2000::ParameterMeta::wireCodec'],['../structconversion_1_1ParameterMeta.html#afcee560bdc27d92acd8d7be61c319260',1,'conversion::ParameterMeta::wireCodec']]],
+  ['writepos_5f_16',['writePos_',['../classABDMS2000_1_1HardwareEffects_1_1HardwareChorusFlanger.html#a88831a01c97cfd7f73f98241c592c658',1,'ABDMS2000::HardwareEffects::HardwareChorusFlanger::writePos_'],['../classABDMS2000_1_1HardwareEffects_1_1HardwareEnsemble.html#a64fc77d360ad235ea0df0aba6cc450f0',1,'ABDMS2000::HardwareEffects::HardwareEnsemble::writePos_'],['../classABDMS2000_1_1HardwareEffects_1_1HardwareDelay.html#abd9e5e7b3e30a8d4f81351635f5349ba',1,'ABDMS2000::HardwareEffects::HardwareDelay::writePos_']]]
 ];

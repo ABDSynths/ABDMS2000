@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator: Archivo de código fuente Source/Plugin/ABDMS2000PluginAdapter.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('ABDMS2000PluginAdapter_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">ABDMS2000PluginAdapter.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="ABDMS2000PluginAdapter_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;PluginWrapper/IPluginEngine.h&quot;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;PluginWrapper/SpscQueue.h&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="FlatParamStore_8h.html">../Core/FlatParamStore.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="SynthEngine_8h.html">../Core/SynthEngine.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;atomic&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;string_view&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000_1_1Plugin.html">ABDMS2000::Plugin</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>std::string <a class="code hl_function" href="namespaceABDMS2000_1_1Plugin.html#a47c57d34fd733fe04acd558a30ca8529">jsonEscape</a>(std::string_view s);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">const</span> std::vector&lt;abd::plugin::ParamDescriptor&gt;&amp; <a class="code hl_function" href="namespaceABDMS2000_1_1Plugin.html#a81e4c3e59c64af5d37fd88cb86cdd8fc">buildMs2000Descriptors</a>();</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html">   19</a></span><span class="keyword">class </span><a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aff4f8dd694122cad81c02596b9162dbf">ABDMS2000PluginAdapter</a> final : <span class="keyword">public</span> abd::plugin::IPluginEngine</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>{</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aff4f8dd694122cad81c02596b9162dbf">ABDMS2000PluginAdapter</a>();</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#af3d42a141dfc3004b0aaa7e729fbf550">   23</a></span>    <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#af3d42a141dfc3004b0aaa7e729fbf550">~ABDMS2000PluginAdapter</a>() <span class="keyword">override</span> = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#acbea2d75a5b310d861447c7be2cb2fbb">prepare</a>(<span class="keywordtype">double</span> sr, <span class="keywordtype">int</span> maxBlockSize) <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a2f5d15461de9c38dcc6f7be376202181">reset</a>() noexcept override;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4a2189c5da97345583f479ab9dd8408c">   28</a></span>    const <span class="keywordtype">char</span>* <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4a2189c5da97345583f479ab9dd8408c">getEngineTypeId</a>() const noexcept<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <span class="stringliteral">&quot;abdms2000&quot;</span>; }</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae5cd8a22991ec8e6437615d6a7e6c0a1">   29</a></span>    <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae5cd8a22991ec8e6437615d6a7e6c0a1">getEngineDisplayName</a>() const noexcept<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <span class="stringliteral">&quot;ABDMS2000&quot;</span>; }</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a67b0962d46c5edf747dc22da89274302">   30</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a67b0962d46c5edf747dc22da89274302">supportsDrumMode</a>() const noexcept<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="foldopen" id="foldopen00032" data-start="{" data-end="}">
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4b6a999ea256f07e6578ccef6e37813b">   32</a></span>    <span class="keyword">const</span> abd::engines::EngineControlInputDescriptor* <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4b6a999ea256f07e6578ccef6e37813b">getControlInputDescriptors</a>(std::size_t&amp; outCount) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        outCount = 0;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    }</div>
+</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a06306723dba556d60caf8f082caee63c">   37</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a06306723dba556d60caf8f082caee63c">setControlInputs</a>(<span class="keyword">const</span> <span class="keywordtype">float</span>*, std::size_t) <span class="keyword">noexcept</span> <span class="keyword">override</span> {}</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a65a161720f7084b10095223e382ea2ff">   38</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a65a161720f7084b10095223e382ea2ff">clearControlInputs</a>() noexcept<span class="keyword"> override </span>{}</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ac7c93518046a493b67c81d9e18d31799">setTransportContext</a>(<span class="keyword">const</span> abd::engines::EngineTransportContext&amp; ctx) <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a2b959f151736e29bbc55d6068bfc9944">noteOn</a>(<span class="keywordtype">int</span> midiNote, <span class="keywordtype">float</span> velocity01, <span class="keywordtype">float</span> accent01) <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae66c5774648a53487d4820bfe579a207">noteOff</a>(<span class="keywordtype">int</span> midiNote) <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a54dd5e14a36a4ef70d49ccd214ac43d9">allNotesOff</a>() noexcept override;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aad29dd8307334c3db8a32426497f3a17">setSustainPedal</a>(<span class="keywordtype">bool</span> down) noexcept override;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#adb9cc65a2fef13ac6220aacc44cbd609">handleRawMidi</a>(const std::uint8_t* data, std::<span class="keywordtype">size_t</span> size) noexcept override;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a1e68055c82acf7b5488e931d8b318158">renderBlock</a>(<span class="keywordtype">float</span>* outL, <span class="keywordtype">float</span>* outR, <span class="keywordtype">int</span> numSamples) noexcept override;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    std::<span class="keywordtype">size_t</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a065864d49c1657cccefa1bf90af1cfd5">getParamCount</a>() const noexcept override;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    const <a class="code hl_namespace" href="namespaceabd.html">abd</a>::plugin::ParamDescriptor* <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ad17df722e285d63e2fc94fb9b839ccbf">getParamDescriptors</a>() const noexcept override;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4db69b61500444387e21306a8103511e">getParamByIndex</a>(std::uint32_t index) const noexcept override;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aec6a78fb0986779ec2328ce1bbc4723f">setParamByIndex</a>(std::uint32_t index, <span class="keywordtype">float</span> plainValue) noexcept override;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#abc52c032fb404530dfb92200e840d503">setParamByKey</a>(std::string_view key, <span class="keywordtype">float</span> plainValue) noexcept override;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a8168f7e6dc1ae3401f74b0917f3973f0">getParamByKey</a>(std::string_view key, <span class="keywordtype">float</span>&amp; outValue) const noexcept override;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    std::<span class="keywordtype">string</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a11b19387eb1591115a6624b59c4cd223">serializeStateJson</a>() const override;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#adcaed09fa048ace1c377490b2a4ccc62">deserializeStateJson</a>(std::string_view jsonText) override;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    std::<span class="keywordtype">string</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a5725b925185341ae760abfa3fcd561f6">handleCustomBridgeCall</a>(std::string_view method, std::string_view argsJson) override;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>private:</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    std::<span class="keywordtype">string</span> <a class="code hl_function" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#af8a9b437cf0ad59279fd49f5872a9cba">buildSyncAllParamsObjectJson</a>() const;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a537e7b853612f1a8191642174f72dae4">   62</a></span>    <a class="code hl_namespace" href="namespaceABDMS2000.html">ABDMS2000</a>::<a class="code hl_class" href="classABDMS2000_1_1FlatParamStore.html">FlatParamStore</a> <a class="code hl_variable" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a537e7b853612f1a8191642174f72dae4">store</a>;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aa8682b2815b323b2f2c83300419cb79a">   63</a></span>    <a class="code hl_namespace" href="namespaceABDMS2000.html">ABDMS2000</a>::<a class="code hl_class" href="classABDMS2000_1_1SynthEngine.html">SynthEngine</a> <a class="code hl_variable" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aa8682b2815b323b2f2c83300419cb79a">engine</a>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#adbb4538c897c389408653514d026403a">   64</a></span>    <a class="code hl_namespace" href="namespaceabd.html">abd</a>::plugin::SpscQueue&lt;<a class="code hl_namespace" href="namespaceabd.html">abd</a>::synth::MidiEvent, 1024&gt; <a class="code hl_variable" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#adbb4538c897c389408653514d026403a">midiQueue</a>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae841166b11dd4956349d746b493e5ed5">   65</a></span>    std::atomic&lt;<span class="keywordtype">float</span>&gt; <a class="code hl_variable" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae841166b11dd4956349d746b493e5ed5">hostBpm</a> { 120.0f };</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#abb585e956f75a4f1300eb2c88daeb38e">   66</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#abb585e956f75a4f1300eb2c88daeb38e">sampleRate</a> { 44100.0 };</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#afca516f029b584674caa385e566a47eb">   67</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#afca516f029b584674caa385e566a47eb">blockSize</a> { 512 };</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>};</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>} <span class="comment">// namespace ABDMS2000::Plugin</span></div>
+<div class="ttc" id="aFlatParamStore_8h_html"><div class="ttname"><a href="FlatParamStore_8h.html">FlatParamStore.h</a></div></div>
+<div class="ttc" id="aSynthEngine_8h_html"><div class="ttname"><a href="SynthEngine_8h.html">SynthEngine.h</a></div></div>
+<div class="ttc" id="aclassABDMS2000_1_1FlatParamStore_html"><div class="ttname"><a href="classABDMS2000_1_1FlatParamStore.html">ABDMS2000::FlatParamStore</a></div><div class="ttdef"><b>Definition</b> FlatParamStore.h:22</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a06306723dba556d60caf8f082caee63c"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a06306723dba556d60caf8f082caee63c">ABDMS2000::Plugin::ABDMS2000PluginAdapter::setControlInputs</a></div><div class="ttdeci">void setControlInputs(const float *, std::size_t) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:37</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a065864d49c1657cccefa1bf90af1cfd5"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a065864d49c1657cccefa1bf90af1cfd5">ABDMS2000::Plugin::ABDMS2000PluginAdapter::getParamCount</a></div><div class="ttdeci">std::size_t getParamCount() const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:147</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a11b19387eb1591115a6624b59c4cd223"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a11b19387eb1591115a6624b59c4cd223">ABDMS2000::Plugin::ABDMS2000PluginAdapter::serializeStateJson</a></div><div class="ttdeci">std::string serializeStateJson() const override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter_Events.cpp:12</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a1e68055c82acf7b5488e931d8b318158"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a1e68055c82acf7b5488e931d8b318158">ABDMS2000::Plugin::ABDMS2000PluginAdapter::renderBlock</a></div><div class="ttdeci">bool renderBlock(float *outL, float *outR, int numSamples) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:128</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a2b959f151736e29bbc55d6068bfc9944"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a2b959f151736e29bbc55d6068bfc9944">ABDMS2000::Plugin::ABDMS2000PluginAdapter::noteOn</a></div><div class="ttdeci">void noteOn(int midiNote, float velocity01, float accent01) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:92</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a2f5d15461de9c38dcc6f7be376202181"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a2f5d15461de9c38dcc6f7be376202181">ABDMS2000::Plugin::ABDMS2000PluginAdapter::reset</a></div><div class="ttdeci">void reset() noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:78</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a4a2189c5da97345583f479ab9dd8408c"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4a2189c5da97345583f479ab9dd8408c">ABDMS2000::Plugin::ABDMS2000PluginAdapter::getEngineTypeId</a></div><div class="ttdeci">const char * getEngineTypeId() const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:28</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a4b6a999ea256f07e6578ccef6e37813b"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4b6a999ea256f07e6578ccef6e37813b">ABDMS2000::Plugin::ABDMS2000PluginAdapter::getControlInputDescriptors</a></div><div class="ttdeci">const abd::engines::EngineControlInputDescriptor * getControlInputDescriptors(std::size_t &amp;outCount) const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:32</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a4db69b61500444387e21306a8103511e"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a4db69b61500444387e21306a8103511e">ABDMS2000::Plugin::ABDMS2000PluginAdapter::getParamByIndex</a></div><div class="ttdeci">float getParamByIndex(std::uint32_t index) const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:150</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a537e7b853612f1a8191642174f72dae4"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a537e7b853612f1a8191642174f72dae4">ABDMS2000::Plugin::ABDMS2000PluginAdapter::store</a></div><div class="ttdeci">ABDMS2000::FlatParamStore store</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:62</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a54dd5e14a36a4ef70d49ccd214ac43d9"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a54dd5e14a36a4ef70d49ccd214ac43d9">ABDMS2000::Plugin::ABDMS2000PluginAdapter::allNotesOff</a></div><div class="ttdeci">void allNotesOff() noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:102</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a5725b925185341ae760abfa3fcd561f6"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a5725b925185341ae760abfa3fcd561f6">ABDMS2000::Plugin::ABDMS2000PluginAdapter::handleCustomBridgeCall</a></div><div class="ttdeci">std::string handleCustomBridgeCall(std::string_view method, std::string_view argsJson) override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter_Events.cpp:41</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a65a161720f7084b10095223e382ea2ff"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a65a161720f7084b10095223e382ea2ff">ABDMS2000::Plugin::ABDMS2000PluginAdapter::clearControlInputs</a></div><div class="ttdeci">void clearControlInputs() noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:38</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a67b0962d46c5edf747dc22da89274302"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a67b0962d46c5edf747dc22da89274302">ABDMS2000::Plugin::ABDMS2000PluginAdapter::supportsDrumMode</a></div><div class="ttdeci">bool supportsDrumMode() const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:30</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_a8168f7e6dc1ae3401f74b0917f3973f0"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#a8168f7e6dc1ae3401f74b0917f3973f0">ABDMS2000::Plugin::ABDMS2000PluginAdapter::getParamByKey</a></div><div class="ttdeci">bool getParamByKey(std::string_view key, float &amp;outValue) const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:169</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_aa8682b2815b323b2f2c83300419cb79a"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aa8682b2815b323b2f2c83300419cb79a">ABDMS2000::Plugin::ABDMS2000PluginAdapter::engine</a></div><div class="ttdeci">ABDMS2000::SynthEngine engine</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:63</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_aad29dd8307334c3db8a32426497f3a17"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aad29dd8307334c3db8a32426497f3a17">ABDMS2000::Plugin::ABDMS2000PluginAdapter::setSustainPedal</a></div><div class="ttdeci">void setSustainPedal(bool down) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:107</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_abb585e956f75a4f1300eb2c88daeb38e"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#abb585e956f75a4f1300eb2c88daeb38e">ABDMS2000::Plugin::ABDMS2000PluginAdapter::sampleRate</a></div><div class="ttdeci">double sampleRate</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:66</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_abc52c032fb404530dfb92200e840d503"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#abc52c032fb404530dfb92200e840d503">ABDMS2000::Plugin::ABDMS2000PluginAdapter::setParamByKey</a></div><div class="ttdeci">bool setParamByKey(std::string_view key, float plainValue) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:164</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_ac7c93518046a493b67c81d9e18d31799"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ac7c93518046a493b67c81d9e18d31799">ABDMS2000::Plugin::ABDMS2000PluginAdapter::setTransportContext</a></div><div class="ttdeci">void setTransportContext(const abd::engines::EngineTransportContext &amp;ctx) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:83</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_acbea2d75a5b310d861447c7be2cb2fbb"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#acbea2d75a5b310d861447c7be2cb2fbb">ABDMS2000::Plugin::ABDMS2000PluginAdapter::prepare</a></div><div class="ttdeci">void prepare(double sr, int maxBlockSize) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:69</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_ad17df722e285d63e2fc94fb9b839ccbf"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ad17df722e285d63e2fc94fb9b839ccbf">ABDMS2000::Plugin::ABDMS2000PluginAdapter::getParamDescriptors</a></div><div class="ttdeci">const abd::plugin::ParamDescriptor * getParamDescriptors() const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:148</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_adb9cc65a2fef13ac6220aacc44cbd609"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#adb9cc65a2fef13ac6220aacc44cbd609">ABDMS2000::Plugin::ABDMS2000PluginAdapter::handleRawMidi</a></div><div class="ttdeci">void handleRawMidi(const std::uint8_t *data, std::size_t size) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:117</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_adbb4538c897c389408653514d026403a"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#adbb4538c897c389408653514d026403a">ABDMS2000::Plugin::ABDMS2000PluginAdapter::midiQueue</a></div><div class="ttdeci">abd::plugin::SpscQueue&lt; abd::synth::MidiEvent, 1024 &gt; midiQueue</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:64</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_adcaed09fa048ace1c377490b2a4ccc62"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#adcaed09fa048ace1c377490b2a4ccc62">ABDMS2000::Plugin::ABDMS2000PluginAdapter::deserializeStateJson</a></div><div class="ttdeci">bool deserializeStateJson(std::string_view jsonText) override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter_Events.cpp:17</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_ae5cd8a22991ec8e6437615d6a7e6c0a1"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae5cd8a22991ec8e6437615d6a7e6c0a1">ABDMS2000::Plugin::ABDMS2000PluginAdapter::getEngineDisplayName</a></div><div class="ttdeci">const char * getEngineDisplayName() const noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:29</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_ae66c5774648a53487d4820bfe579a207"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae66c5774648a53487d4820bfe579a207">ABDMS2000::Plugin::ABDMS2000PluginAdapter::noteOff</a></div><div class="ttdeci">void noteOff(int midiNote) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:97</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_ae841166b11dd4956349d746b493e5ed5"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#ae841166b11dd4956349d746b493e5ed5">ABDMS2000::Plugin::ABDMS2000PluginAdapter::hostBpm</a></div><div class="ttdeci">std::atomic&lt; float &gt; hostBpm</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:65</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_aec6a78fb0986779ec2328ce1bbc4723f"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aec6a78fb0986779ec2328ce1bbc4723f">ABDMS2000::Plugin::ABDMS2000PluginAdapter::setParamByIndex</a></div><div class="ttdeci">void setParamByIndex(std::uint32_t index, float plainValue) noexcept override</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:157</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_af3d42a141dfc3004b0aaa7e729fbf550"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#af3d42a141dfc3004b0aaa7e729fbf550">ABDMS2000::Plugin::ABDMS2000PluginAdapter::~ABDMS2000PluginAdapter</a></div><div class="ttdeci">~ABDMS2000PluginAdapter() override=default</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_af8a9b437cf0ad59279fd49f5872a9cba"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#af8a9b437cf0ad59279fd49f5872a9cba">ABDMS2000::Plugin::ABDMS2000PluginAdapter::buildSyncAllParamsObjectJson</a></div><div class="ttdeci">std::string buildSyncAllParamsObjectJson() const</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter_Events.cpp:152</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_afca516f029b584674caa385e566a47eb"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#afca516f029b584674caa385e566a47eb">ABDMS2000::Plugin::ABDMS2000PluginAdapter::blockSize</a></div><div class="ttdeci">int blockSize</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.h:67</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter_html_aff4f8dd694122cad81c02596b9162dbf"><div class="ttname"><a href="classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#aff4f8dd694122cad81c02596b9162dbf">ABDMS2000::Plugin::ABDMS2000PluginAdapter::ABDMS2000PluginAdapter</a></div><div class="ttdeci">ABDMS2000PluginAdapter()</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:63</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1SynthEngine_html"><div class="ttname"><a href="classABDMS2000_1_1SynthEngine.html">ABDMS2000::SynthEngine</a></div><div class="ttdoc">Motor de sintetizador principal (MS2000/microKORG, arquitectura de dos timbres).</div><div class="ttdef"><b>Definition</b> SynthEngine.h:49</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1Plugin_html"><div class="ttname"><a href="namespaceABDMS2000_1_1Plugin.html">ABDMS2000::Plugin</a></div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:10</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1Plugin_html_a47c57d34fd733fe04acd558a30ca8529"><div class="ttname"><a href="namespaceABDMS2000_1_1Plugin.html#a47c57d34fd733fe04acd558a30ca8529">ABDMS2000::Plugin::jsonEscape</a></div><div class="ttdeci">std::string jsonEscape(std::string_view s)</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:12</div></div>
+<div class="ttc" id="anamespaceABDMS2000_1_1Plugin_html_a81e4c3e59c64af5d37fd88cb86cdd8fc"><div class="ttname"><a href="namespaceABDMS2000_1_1Plugin.html#a81e4c3e59c64af5d37fd88cb86cdd8fc">ABDMS2000::Plugin::buildMs2000Descriptors</a></div><div class="ttdeci">const std::vector&lt; abd::plugin::ParamDescriptor &gt; &amp; buildMs2000Descriptors()</div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:31</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html"><div class="ttname"><a href="namespaceABDMS2000.html">ABDMS2000</a></div><div class="ttdef"><b>Definition</b> AudioThreadSnapshot.h:13</div></div>
+<div class="ttc" id="anamespaceabd_html"><div class="ttname"><a href="namespaceabd.html">abd</a></div><div class="ttdef"><b>Definition</b> ABDMS2000PluginAdapter.cpp:180</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a href="dir_1e2b7963a8a8999ee633c134c5eb4ce2.html">Plugin</a></li><li class="navelem"><a href="ABDMS2000PluginAdapter_8h.html">ABDMS2000PluginAdapter.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

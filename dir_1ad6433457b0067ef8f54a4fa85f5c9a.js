@@ -1,14 +1,26 @@
 var dir_1ad6433457b0067ef8f54a4fa85f5c9a =
 [
-    [ "AppLogger.h", "AppLogger_8h.html", "AppLogger_8h" ],
     [ "AudioThreadSnapshot.h", "AudioThreadSnapshot_8h.html", null ],
     [ "BuildVersion.h", "BuildVersion_8h.html", "BuildVersion_8h" ],
+    [ "FlatParamStore.h", "FlatParamStore_8h.html", "FlatParamStore_8h" ],
     [ "HardwareConstants.h", "HardwareConstants_8h.html", "HardwareConstants_8h" ],
-    [ "MS2000FirmwareTables.h", "MS2000FirmwareTables_8h.html", "MS2000FirmwareTables_8h" ],
+    [ "MS2000FirmwareTables.h", "MS2000FirmwareTables_8h.html", null ],
+    [ "MS2000FirmwareTables_FilterCutoff.h", "MS2000FirmwareTables__FilterCutoff_8h.html", "MS2000FirmwareTables__FilterCutoff_8h" ],
+    [ "MS2000FirmwareTables_FilterRes.h", "MS2000FirmwareTables__FilterRes_8h.html", "MS2000FirmwareTables__FilterRes_8h" ],
+    [ "MS2000FirmwareTables_LfoEnv.h", "MS2000FirmwareTables__LfoEnv_8h.html", "MS2000FirmwareTables__LfoEnv_8h" ],
+    [ "MS2000FirmwareTables_ScalePatchOsc.h", "MS2000FirmwareTables__ScalePatchOsc_8h.html", "MS2000FirmwareTables__ScalePatchOsc_8h" ],
     [ "SynthEngine.cpp", "SynthEngine_8cpp.html", null ],
     [ "SynthEngine.h", "SynthEngine_8h.html", "SynthEngine_8h" ],
+    [ "SynthEngine_Midi.cpp", "SynthEngine__Midi_8cpp.html", null ],
+    [ "SynthEngine_ModSeq.cpp", "SynthEngine__ModSeq_8cpp.html", null ],
+    [ "SynthEngine_ProcessBlock.cpp", "SynthEngine__ProcessBlock_8cpp.html", null ],
+    [ "SynthEngine_TimbreParams.cpp", "SynthEngine__TimbreParams_8cpp.html", null ],
+    [ "SynthEngine_UpdateParams.cpp", "SynthEngine__UpdateParams_8cpp.html", null ],
     [ "Voice.cpp", "Voice_8cpp.html", null ],
     [ "Voice.h", "Voice_8h.html", "Voice_8h" ],
+    [ "Voice_Oscillators.cpp", "Voice__Oscillators_8cpp.html", null ],
+    [ "Voice_Render.cpp", "Voice__Render_8cpp.html", null ],
     [ "VoiceManager.cpp", "VoiceManager_8cpp.html", null ],
-    [ "VoiceManager.h", "VoiceManager_8h.html", "VoiceManager_8h" ]
+    [ "VoiceManager.h", "VoiceManager_8h.html", "VoiceManager_8h" ],
+    [ "VoiceManager_Process.cpp", "VoiceManager__Process_8cpp.html", null ]
 ];

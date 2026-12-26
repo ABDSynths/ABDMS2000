@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['delayfx_0',['DelayFX',['../namespaceABDMS2000.html#ab540a80c411d11fa7b12a328065a2bdb',1,'ABDMS2000']]]
+  ['lcdscreentext_0',['LCDScreenText',['../namespaceABDMS2000.html#a0e0d248c3fae82d4dbaae4efccb1f5d2',1,'ABDMS2000']]]
 ];

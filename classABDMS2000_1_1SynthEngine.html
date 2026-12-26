@@ -92,7 +92,7 @@ $(function(){initNavTree('classABDMS2000_1_1SynthEngine.html','','classABDMS2000
 </div><!--header-->
 <div class="contents">
 
-<p>Motor de sintetizador principal (abstracción de hardware MS2000/microKORG).  
+<p>Motor de sintetizador principal (MS2000/microKORG, arquitectura de dos timbres).  
  <a href="#details">Más...</a></p>
 
 <p><code>#include &lt;<a class="el" href="SynthEngine_8h_source.html">SynthEngine.h</a>&gt;</code></p>
@@ -109,15 +109,19 @@ Clases</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Métodos públicos</h2></td></tr>
-<tr class="memitem:a550bbfd8c944c09f23a780a79ccbdf8d" id="r_a550bbfd8c944c09f23a780a79ccbdf8d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a550bbfd8c944c09f23a780a79ccbdf8d">SynthEngine</a> (juce::AudioProcessorValueTreeState &amp;apvts)</td></tr>
+<tr class="memitem:a21d16f405e315af7040086ed7f3a3aec" id="r_a21d16f405e315af7040086ed7f3a3aec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a21d16f405e315af7040086ed7f3a3aec">SynthEngine</a> ()</td></tr>
 <tr class="memitem:a23d87d2393cc1e99fecd05040e878316" id="r_a23d87d2393cc1e99fecd05040e878316"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23d87d2393cc1e99fecd05040e878316">~SynthEngine</a> ()=default</td></tr>
 <tr class="memitem:af894964b28080d0748da8e60fbb8b10e" id="r_af894964b28080d0748da8e60fbb8b10e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af894964b28080d0748da8e60fbb8b10e">prepare</a> (double sampleRate, int samplesPerBlock)</td></tr>
 <tr class="memitem:a3a8e31c9bb45f9fde440663fe591ae02" id="r_a3a8e31c9bb45f9fde440663fe591ae02"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a8e31c9bb45f9fde440663fe591ae02">reset</a> ()</td></tr>
+<tr class="memitem:a378479d4c26b7c86ee4f66edd74722a0" id="r_a378479d4c26b7c86ee4f66edd74722a0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a378479d4c26b7c86ee4f66edd74722a0">bindParameterSource</a> (std::atomic&lt; float &gt; *(*resolvePtr)(void *userData, const char *id) noexcept, void *userData)</td></tr>
+<tr class="memitem:a7f97ef149ed4e246cd2358f381636786" id="r_a7f97ef149ed4e246cd2358f381636786"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f97ef149ed4e246cd2358f381636786">bindFlatParamStore</a> (<a class="el" href="classABDMS2000_1_1FlatParamStore.html">FlatParamStore</a> &amp;store)</td></tr>
+<tr class="memitem:a3528d1f42027d6fc065f79e828778408" id="r_a3528d1f42027d6fc065f79e828778408"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3528d1f42027d6fc065f79e828778408">updateParameters</a> () noexcept</td></tr>
+<tr class="memitem:a38c6f7fd2da73327faefe272e5c2ced6" id="r_a38c6f7fd2da73327faefe272e5c2ced6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38c6f7fd2da73327faefe272e5c2ced6">updateParameters</a> (const abd::synth::ParamReadContext &amp;ctx) noexcept</td></tr>
 <tr class="memitem:a1a839ac4642426316f6ad2c252525f3a" id="r_a1a839ac4642426316f6ad2c252525f3a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classABDMS2000_1_1ModSequencer.html">ModSequencer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a839ac4642426316f6ad2c252525f3a">testGetModSequencer</a> () const noexcept</td></tr>
 <tr class="memitem:a83c38afc59bbb6e11bee9ee63144d8e6" id="r_a83c38afc59bbb6e11bee9ee63144d8e6"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83c38afc59bbb6e11bee9ee63144d8e6">testGetVoiceParamsA</a> () const noexcept</td></tr>
 <tr class="memitem:ad74ffd0579e59961f27d986735db7853" id="r_ad74ffd0579e59961f27d986735db7853"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad74ffd0579e59961f27d986735db7853">testGetVoiceParamsB</a> () const noexcept</td></tr>
 <tr class="memitem:a273bda0c8b3524558c3c0a26d1e7bd9a" id="r_a273bda0c8b3524558c3c0a26d1e7bd9a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a273bda0c8b3524558c3c0a26d1e7bd9a">testApplySeqModulation</a> (bool second, <a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;out) const noexcept</td></tr>
-<tr class="memitem:a0b4af7192caaa2b0b317cd0ee3733aa5" id="r_a0b4af7192caaa2b0b317cd0ee3733aa5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b4af7192caaa2b0b317cd0ee3733aa5">processBlock</a> (juce::AudioBuffer&lt; float &gt; &amp;buffer, juce::MidiBuffer &amp;midiMessages, juce::AudioPlayHead *playHead=nullptr)</td></tr>
+<tr class="memitem:ae4afc3b26ba764278d574b8387c4c0ee" id="r_ae4afc3b26ba764278d574b8387c4c0ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4afc3b26ba764278d574b8387c4c0ee">processBlock</a> (abd::synth::AudioBlockView buffer, const abd::synth::MidiEvent *midiEvents, int numMidiEvents, float hostBpm=0.0f, bool hostPlaying=false, double hostPpq=0.0)</td></tr>
 <tr class="memitem:a002e061533f59d92c433ae5457904b05" id="r_a002e061533f59d92c433ae5457904b05"><td class="memItemLeft" align="right" valign="top">const AudioThreadSnapshot &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a002e061533f59d92c433ae5457904b05">getSnapshot</a> () const noexcept</td></tr>
 <tr class="memitem:a8190b941d871c63deb247fccd5a26bc0" id="r_a8190b941d871c63deb247fccd5a26bc0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8190b941d871c63deb247fccd5a26bc0">noteOn</a> (int midiChannel, int midiNoteNumber, float velocity)</td></tr>
 <tr class="memitem:a16e96ec888cea10a09b94c56898da5cc" id="r_a16e96ec888cea10a09b94c56898da5cc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16e96ec888cea10a09b94c56898da5cc">noteOff</a> (int midiChannel, int midiNoteNumber, float velocity, bool allowTailOff=true)</td></tr>
@@ -131,7 +135,8 @@ Métodos públicos</h2></td></tr>
 <tr class="memitem:a152cc8ac124f16b76ba6649a4f6887ae" id="r_a152cc8ac124f16b76ba6649a4f6887ae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a152cc8ac124f16b76ba6649a4f6887ae">setTempoBPM</a> (float bpm) noexcept</td></tr>
 <tr class="memitem:a3631fa7e8f4c3e2d0a3a2fb748c3a9ca" id="r_a3631fa7e8f4c3e2d0a3a2fb748c3a9ca"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3631fa7e8f4c3e2d0a3a2fb748c3a9ca">setTestToneEnabled</a> (bool enabled) noexcept</td></tr>
 <tr class="memitem:a924fa2b7e22059c0c383fb6a46dcc3ca" id="r_a924fa2b7e22059c0c383fb6a46dcc3ca"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a924fa2b7e22059c0c383fb6a46dcc3ca">setDiagnosticTone</a> (int point, float freqHz=440.0f, float level=0.25f) noexcept</td></tr>
-<tr class="memitem:a63ad54a6ef97289e93afd56355839b6d" id="r_a63ad54a6ef97289e93afd56355839b6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63ad54a6ef97289e93afd56355839b6d">setDiagnosticBypass</a> (const juce::String &amp;stage, bool enabled) noexcept</td></tr>
+<tr class="memitem:a41d1b34308958abdd727ec2f0c406062" id="r_a41d1b34308958abdd727ec2f0c406062"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41d1b34308958abdd727ec2f0c406062">setDiagnosticBypass</a> (std::string_view stage, bool enabled) noexcept</td></tr>
+<tr class="memitem:a9cff02b376f5b92262a276dcf73e71be" id="r_a9cff02b376f5b92262a276dcf73e71be"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cff02b376f5b92262a276dcf73e71be">setDiagnosticBypass</a> (const char *stage, bool enabled) noexcept</td></tr>
 <tr class="memitem:a7370a3f9505b43a8122be129eaf5e0df" id="r_a7370a3f9505b43a8122be129eaf5e0df"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7370a3f9505b43a8122be129eaf5e0df">resetAllDiagnosticBypasses</a> () noexcept</td></tr>
 <tr class="memitem:a980a19aebf11fc1b2e2edf99b1f42ecd" id="r_a980a19aebf11fc1b2e2edf99b1f42ecd"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a980a19aebf11fc1b2e2edf99b1f42ecd">getDiagnosticTonePoint</a> () const noexcept</td></tr>
 <tr class="memitem:ac72a938fb2ed4e33d7427242552c30c7" id="r_ac72a938fb2ed4e33d7427242552c30c7"><td class="memItemLeft" align="right" valign="top">const abd::scope::ScopeDataCollector &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac72a938fb2ed4e33d7427242552c30c7">getScopeCollector</a> () const noexcept</td></tr>
@@ -142,18 +147,12 @@ Métodos públicos</h2></td></tr>
 <tr class="memitem:ad6a57121e6fecded6e6930a3698934cf" id="r_ad6a57121e6fecded6e6930a3698934cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceABDMS2000.html#ab540a80c411d11fa7b12a328065a2bdb">DelayFX</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6a57121e6fecded6e6930a3698934cf">getDelayFX</a> () noexcept</td></tr>
 <tr class="memitem:aefd87fcc901bd333b2eb0180276f65a0" id="r_aefd87fcc901bd333b2eb0180276f65a0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classABDMS2000_1_1Equalizer.html">Equalizer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefd87fcc901bd333b2eb0180276f65a0">getMasterEQ</a> () noexcept</td></tr>
 <tr class="memitem:a39604316ac8237336baa21d98c891e7c" id="r_a39604316ac8237336baa21d98c891e7c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceABDMS2000.html#ab4a4dccad186f6feb7c462d9bd59836d">Vocoder16Band</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39604316ac8237336baa21d98c891e7c">getVocoder</a> () noexcept</td></tr>
-<tr class="memitem:a045561901d899f6e1c159f5abea23f07" id="r_a045561901d899f6e1c159f5abea23f07"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a045561901d899f6e1c159f5abea23f07">updateParametersFromAPVTS</a> () noexcept</td></tr>
 <tr class="memitem:ad06783772e451e0f7b7eb0292008a903" id="r_ad06783772e451e0f7b7eb0292008a903"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad06783772e451e0f7b7eb0292008a903">triggerArpNote</a> (int note, float velocity, bool isNoteOn) noexcept</td></tr>
 <tr class="memitem:acadf7148409bc00aafa6c950ea2fa32d" id="r_acadf7148409bc00aafa6c950ea2fa32d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acadf7148409bc00aafa6c950ea2fa32d">paramValueById</a> (const char *id, float defaultVal=0.0f) const noexcept</td></tr>
-<tr class="memitem:a14b93e8f99ed3abefe1e0a32b40bd940" id="r_a14b93e8f99ed3abefe1e0a32b40bd940"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14b93e8f99ed3abefe1e0a32b40bd940">paramValueById</a> (const juce::String &amp;id, float defaultVal) const noexcept</td></tr>
 <tr class="memitem:ab1ccb3bacab1db150ce5d42620bb169c" id="r_ab1ccb3bacab1db150ce5d42620bb169c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1ccb3bacab1db150ce5d42620bb169c">paramValue</a> (bool second, const char *id, float defaultVal=0.0f) const noexcept</td></tr>
 <tr class="memitem:a07e7744fe8b893cf8d3e338432bed6e3" id="r_a07e7744fe8b893cf8d3e338432bed6e3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07e7744fe8b893cf8d3e338432bed6e3">readTimbreParams</a> (bool second, <a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;out) noexcept</td></tr>
 <tr class="memitem:a00e397dbef31959a9646eef7abc73bee" id="r_a00e397dbef31959a9646eef7abc73bee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00e397dbef31959a9646eef7abc73bee">configureTimbreSeq</a> (bool second, size_t firstTrack) noexcept</td></tr>
 <tr class="memitem:a402ab2d2fdf457530cb78ac71ab5b6d8" id="r_a402ab2d2fdf457530cb78ac71ab5b6d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a402ab2d2fdf457530cb78ac71ab5b6d8">applySeqModulation</a> (bool second, <a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;out) noexcept</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Atributos públicos</h2></td></tr>
-<tr class="memitem:ad1b616f0551f8fbc3f93200b3e6faefe" id="r_ad1b616f0551f8fbc3f93200b3e6faefe"><td class="memItemLeft" align="right" valign="top">juce::AudioProcessorValueTreeState &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1b616f0551f8fbc3f93200b3e6faefe">apvts_</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Métodos privados</h2></td></tr>
@@ -161,7 +160,9 @@ Métodos privados</h2></td></tr>
 <tr class="memitem:a6fd6224b55e99a508e248280eb9e0e01" id="r_a6fd6224b55e99a508e248280eb9e0e01"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fd6224b55e99a508e248280eb9e0e01">drainUiMidiEvents</a> () noexcept</td></tr>
 <tr class="memitem:a4cd5133bfd7545612866d58310817467" id="r_a4cd5133bfd7545612866d58310817467"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4cd5133bfd7545612866d58310817467">registerScopeTaps</a> ()</td></tr>
 <tr class="memitem:af72aef55f612e1778d86c60586a34bc2" id="r_af72aef55f612e1778d86c60586a34bc2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af72aef55f612e1778d86c60586a34bc2">flushScopeTaps</a> (int numSamples) noexcept</td></tr>
-<tr class="memitem:a4aa69999876a90d522fc3366fa2a1a2b" id="r_a4aa69999876a90d522fc3366fa2a1a2b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4aa69999876a90d522fc3366fa2a1a2b">dispatchMidiMessage</a> (const juce::MidiMessage &amp;msg)</td></tr>
+<tr class="memitem:a0ad08fbac8377e5e376ea6fe027f906c" id="r_a0ad08fbac8377e5e376ea6fe027f906c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ad08fbac8377e5e376ea6fe027f906c">dispatchMidiEvent</a> (const abd::synth::MidiEvent &amp;ev)</td></tr>
+<tr class="memitem:a3ccd75205f82f41c143683616fd25075" id="r_a3ccd75205f82f41c143683616fd25075"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ccd75205f82f41c143683616fd25075">SynthEngine</a> (const SynthEngine &amp;)=delete</td></tr>
+<tr class="memitem:a85f72e995e17f79014fc8df491547c71" id="r_a85f72e995e17f79014fc8df491547c71"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a21d16f405e315af7040086ed7f3a3aec">SynthEngine</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a85f72e995e17f79014fc8df491547c71">operator=</a> (const <a class="el" href="#a21d16f405e315af7040086ed7f3a3aec">SynthEngine</a> &amp;)=delete</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Atributos privados</h2></td></tr>
@@ -206,8 +207,10 @@ Atributos privados</h2></td></tr>
 <tr class="memitem:af5c5da04dd957292909a856492483027" id="r_af5c5da04dd957292909a856492483027"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5c5da04dd957292909a856492483027">diagBypassModFX_</a> {false}</td></tr>
 <tr class="memitem:a2118b22f7ca979f7683988fc6066b8fc" id="r_a2118b22f7ca979f7683988fc6066b8fc"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2118b22f7ca979f7683988fc6066b8fc">diagBypassDelayFX_</a> {false}</td></tr>
 <tr class="memitem:a2f396fa31809b6688d1a800c52beb65e" id="r_a2f396fa31809b6688d1a800c52beb65e"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f396fa31809b6688d1a800c52beb65e">diagBypassMasterEQ_</a> {false}</td></tr>
-<tr class="memitem:a6aad375c1dc6d09a7132e05c2a3368ba" id="r_a6aad375c1dc6d09a7132e05c2a3368ba"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6aad375c1dc6d09a7132e05c2a3368ba">testTonePhase_</a> {0.0}</td></tr>
-<tr class="memitem:a81cd0c78161f64173d8647c87894dd54" id="r_a81cd0c78161f64173d8647c87894dd54"><td class="memItemLeft" align="right" valign="top">juce::LinearSmoothedValue&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81cd0c78161f64173d8647c87894dd54">smoothedMasterGain_</a> {0.8f}</td></tr>
+<tr class="memitem:aa0e458f0ff296f63b18d3b8a4db6114e" id="r_aa0e458f0ff296f63b18d3b8a4db6114e"><td class="memItemLeft" align="right" valign="top">abd::synth::PhaseReal&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0e458f0ff296f63b18d3b8a4db6114e">testTonePhase_</a> {0}</td></tr>
+<tr class="memitem:ad8813cfb722376241f2b7c8efef284ab" id="r_ad8813cfb722376241f2b7c8efef284ab"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8813cfb722376241f2b7c8efef284ab">vocLfoPhase_</a> {0.0f}</td></tr>
+<tr class="memitem:a06424044b1f47864d731259aa31366c7" id="r_a06424044b1f47864d731259aa31366c7"><td class="memItemLeft" align="right" valign="top">abd::synth::LinearSmoother&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a06424044b1f47864d731259aa31366c7">smoothedMasterGain_</a> {0.8f}</td></tr>
+<tr class="memitem:aac4f25f6ef4545fc1d9079c1189da11f" id="r_aac4f25f6ef4545fc1d9079c1189da11f"><td class="memItemLeft" align="right" valign="top">const abd::synth::ParamReadContext *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac4f25f6ef4545fc1d9079c1189da11f">activeParamCtx_</a> {nullptr}</td></tr>
 <tr class="memitem:a03afd2d62384c49ba7d3f8a83d6fd324" id="r_a03afd2d62384c49ba7d3f8a83d6fd324"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03afd2d62384c49ba7d3f8a83d6fd324">wasHostPlaying_</a> {false}</td></tr>
 <tr class="memitem:a39445009b0620bab5a69da9b075a0b6f" id="r_a39445009b0620bab5a69da9b075a0b6f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39445009b0620bab5a69da9b075a0b6f">hostPpqPosition_</a> {0.0}</td></tr>
 <tr class="memitem:a128bed2f86320ff987a5a42536538a61" id="r_a128bed2f86320ff987a5a42536538a61"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a128bed2f86320ff987a5a42536538a61">idleTailSamplesRemaining_</a> {0}</td></tr>
@@ -233,31 +236,21 @@ Atributos estáticos privados</h2></td></tr>
 <tr class="memitem:a3814777e1ae95ad3ee75363e300dc766" id="r_a3814777e1ae95ad3ee75363e300dc766"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3814777e1ae95ad3ee75363e300dc766">kUiMidiQueueSize</a> = 256</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
-<div class="textblock"><p>Motor de sintetizador principal (abstracción de hardware MS2000/microKORG). </p>
-<p>La arquitectura de dos timbres (Single/Split/Layer) replica exactamente el comportamiento del equipo físico: cada timbre tiene sus propios parámetros y su propio juego de voces, con modo y reparto de voces globales del programa.</p>
-<dl class="section note"><dt>Nota</dt><dd>Este motor es completamente thread-safe para el thread de audio y proporciona snapshoting a 60 FPS para ABDScope. </dd></dl>
+<div class="textblock"><p>Motor de sintetizador principal (MS2000/microKORG, arquitectura de dos timbres). </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentación de constructores y destructores</h2>
-<a id="a550bbfd8c944c09f23a780a79ccbdf8d" name="a550bbfd8c944c09f23a780a79ccbdf8d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a550bbfd8c944c09f23a780a79ccbdf8d">&#9670;&#160;</a></span>SynthEngine()</h2>
+<a id="a21d16f405e315af7040086ed7f3a3aec" name="a21d16f405e315af7040086ed7f3a3aec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21d16f405e315af7040086ed7f3a3aec">&#9670;&#160;</a></span>SynthEngine() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">ABDMS2000::SynthEngine::SynthEngine </td>
           <td>(</td>
-          <td class="paramtype">juce::AudioProcessorValueTreeState &amp;</td>          <td class="paramname"><span class="paramname"><em>apvts</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -281,6 +274,31 @@ Atributos estáticos privados</h2></td></tr>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3ccd75205f82f41c143683616fd25075" name="a3ccd75205f82f41c143683616fd25075"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ccd75205f82f41c143683616fd25075">&#9670;&#160;</a></span>SynthEngine() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ABDMS2000::SynthEngine::SynthEngine </td>
+          <td>(</td>
+          <td class="paramtype">const SynthEngine &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel delete">delete</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -337,6 +355,44 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
+<a id="a7f97ef149ed4e246cd2358f381636786" name="a7f97ef149ed4e246cd2358f381636786"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f97ef149ed4e246cd2358f381636786">&#9670;&#160;</a></span>bindFlatParamStore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ABDMS2000::SynthEngine::bindFlatParamStore </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classABDMS2000_1_1FlatParamStore.html">FlatParamStore</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>store</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a378479d4c26b7c86ee4f66edd74722a0" name="a378479d4c26b7c86ee4f66edd74722a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a378479d4c26b7c86ee4f66edd74722a0">&#9670;&#160;</a></span>bindParameterSource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ABDMS2000::SynthEngine::bindParameterSource </td>
+          <td>(</td>
+          <td class="paramtype">std::atomic&lt; float &gt; *(*</td>          <td class="paramname"><span class="paramname"><em>resolvePtr&#160;</em></span>)(void *userData, const char *id) noexcept, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>userData</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a00e397dbef31959a9646eef7abc73bee" name="a00e397dbef31959a9646eef7abc73bee"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a00e397dbef31959a9646eef7abc73bee">&#9670;&#160;</a></span>configureTimbreSeq()</h2>
 
@@ -363,13 +419,12 @@ Atributos estáticos privados</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Lee las 3 filas del mod sequence del timbre en sus pistas del secuenciador.</p>
-<p>Vuelca las 3 filas del timbre en sus pistas del secuenciador. Los pasos viajan como byte real (−63..+63) y aquí se guardan normalizados 0..1, que es como los consume <span class="tt"><a class="el" href="classABDMS2000_1_1ModSequencer.html" title="Mod sequencer de 6 pistas de 16 pasos.">ModSequencer</a></span>; a la salida se vuelven a bipolar con el rango del destino. </p>
+<p>Lee las 3 filas del mod sequence del timbre en sus pistas del secuenciador. </p>
 
 </div>
 </div>
-<a id="a4aa69999876a90d522fc3366fa2a1a2b" name="a4aa69999876a90d522fc3366fa2a1a2b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4aa69999876a90d522fc3366fa2a1a2b">&#9670;&#160;</a></span>dispatchMidiMessage()</h2>
+<a id="a0ad08fbac8377e5e376ea6fe027f906c" name="a0ad08fbac8377e5e376ea6fe027f906c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ad08fbac8377e5e376ea6fe027f906c">&#9670;&#160;</a></span>dispatchMidiEvent()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -378,9 +433,9 @@ Atributos estáticos privados</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ABDMS2000::SynthEngine::dispatchMidiMessage </td>
+          <td class="memname">void ABDMS2000::SynthEngine::dispatchMidiEvent </td>
           <td>(</td>
-          <td class="paramtype">const juce::MidiMessage &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span></td><td>)</td>
+          <td class="paramtype">const abd::synth::MidiEvent &amp;</td>          <td class="paramname"><span class="paramname"><em>ev</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -848,6 +903,31 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
+<a id="a85f72e995e17f79014fc8df491547c71" name="a85f72e995e17f79014fc8df491547c71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85f72e995e17f79014fc8df491547c71">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a21d16f405e315af7040086ed7f3a3aec">SynthEngine</a> &amp; ABDMS2000::SynthEngine::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a21d16f405e315af7040086ed7f3a3aec">SynthEngine</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ab1ccb3bacab1db150ce5d42620bb169c" name="ab1ccb3bacab1db150ce5d42620bb169c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab1ccb3bacab1db150ce5d42620bb169c">&#9670;&#160;</a></span>paramValue()</h2>
 
@@ -883,7 +963,7 @@ Atributos estáticos privados</h2></td></tr>
 </div>
 </div>
 <a id="acadf7148409bc00aafa6c950ea2fa32d" name="acadf7148409bc00aafa6c950ea2fa32d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acadf7148409bc00aafa6c950ea2fa32d">&#9670;&#160;</a></span>paramValueById() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acadf7148409bc00aafa6c950ea2fa32d">&#9670;&#160;</a></span>paramValueById()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -900,35 +980,6 @@ Atributos estáticos privados</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>defaultVal</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.0f</span>&#160;) const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a14b93e8f99ed3abefe1e0a32b40bd940" name="a14b93e8f99ed3abefe1e0a32b40bd940"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a14b93e8f99ed3abefe1e0a32b40bd940">&#9670;&#160;</a></span>paramValueById() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">float ABDMS2000::SynthEngine::paramValueById </td>
-          <td>(</td>
-          <td class="paramtype">const juce::String &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>defaultVal</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -961,8 +1012,8 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
-<a id="a0b4af7192caaa2b0b317cd0ee3733aa5" name="a0b4af7192caaa2b0b317cd0ee3733aa5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0b4af7192caaa2b0b317cd0ee3733aa5">&#9670;&#160;</a></span>processBlock()</h2>
+<a id="ae4afc3b26ba764278d574b8387c4c0ee" name="ae4afc3b26ba764278d574b8387c4c0ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4afc3b26ba764278d574b8387c4c0ee">&#9670;&#160;</a></span>processBlock()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -970,17 +1021,32 @@ Atributos estáticos privados</h2></td></tr>
         <tr>
           <td class="memname">void ABDMS2000::SynthEngine::processBlock </td>
           <td>(</td>
-          <td class="paramtype">juce::AudioBuffer&lt; float &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+          <td class="paramtype">abd::synth::AudioBlockView</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">juce::MidiBuffer &amp;</td>          <td class="paramname"><span class="paramname"><em>midiMessages</em></span>, </td>
+          <td class="paramtype">const abd::synth::MidiEvent *</td>          <td class="paramname"><span class="paramname"><em>midiEvents</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">juce::AudioPlayHead *</td>          <td class="paramname"><span class="paramname"><em>playHead</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numMidiEvents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>hostBpm</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.0f</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>hostPlaying</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>hostPpq</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.0</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1135,8 +1201,8 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
-<a id="a63ad54a6ef97289e93afd56355839b6d" name="a63ad54a6ef97289e93afd56355839b6d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a63ad54a6ef97289e93afd56355839b6d">&#9670;&#160;</a></span>setDiagnosticBypass()</h2>
+<a id="a9cff02b376f5b92262a276dcf73e71be" name="a9cff02b376f5b92262a276dcf73e71be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cff02b376f5b92262a276dcf73e71be">&#9670;&#160;</a></span>setDiagnosticBypass() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1147,7 +1213,36 @@ Atributos estáticos privados</h2></td></tr>
         <tr>
           <td class="memname">void ABDMS2000::SynthEngine::setDiagnosticBypass </td>
           <td>(</td>
-          <td class="paramtype">const juce::String &amp;</td>          <td class="paramname"><span class="paramname"><em>stage</em></span>, </td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>stage</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a41d1b34308958abdd727ec2f0c406062" name="a41d1b34308958abdd727ec2f0c406062"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41d1b34308958abdd727ec2f0c406062">&#9670;&#160;</a></span>setDiagnosticBypass() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ABDMS2000::SynthEngine::setDiagnosticBypass </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>stage</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1436,8 +1531,8 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
-<a id="a045561901d899f6e1c159f5abea23f07" name="a045561901d899f6e1c159f5abea23f07"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a045561901d899f6e1c159f5abea23f07">&#9670;&#160;</a></span>updateParametersFromAPVTS()</h2>
+<a id="a3528d1f42027d6fc065f79e828778408" name="a3528d1f42027d6fc065f79e828778408"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3528d1f42027d6fc065f79e828778408">&#9670;&#160;</a></span>updateParameters() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1446,7 +1541,7 @@ Atributos estáticos privados</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ABDMS2000::SynthEngine::updateParametersFromAPVTS </td>
+          <td class="memname">void ABDMS2000::SynthEngine::updateParameters </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1461,7 +1556,54 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
+<a id="a38c6f7fd2da73327faefe272e5c2ced6" name="a38c6f7fd2da73327faefe272e5c2ced6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38c6f7fd2da73327faefe272e5c2ced6">&#9670;&#160;</a></span>updateParameters() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ABDMS2000::SynthEngine::updateParameters </td>
+          <td>(</td>
+          <td class="paramtype">const abd::synth::ParamReadContext &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentación de datos miembro</h2>
+<a id="aac4f25f6ef4545fc1d9079c1189da11f" name="aac4f25f6ef4545fc1d9079c1189da11f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac4f25f6ef4545fc1d9079c1189da11f">&#9670;&#160;</a></span>activeParamCtx_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const abd::synth::ParamReadContext* ABDMS2000::SynthEngine::activeParamCtx_ {nullptr}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ad46a252b399388b501496385ca99a010" name="ad46a252b399388b501496385ca99a010"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad46a252b399388b501496385ca99a010">&#9670;&#160;</a></span>aftertouchValue_</h2>
 
@@ -1480,20 +1622,6 @@ Atributos estáticos privados</h2></td></tr>
 <span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ad1b616f0551f8fbc3f93200b3e6faefe" name="ad1b616f0551f8fbc3f93200b3e6faefe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad1b616f0551f8fbc3f93200b3e6faefe">&#9670;&#160;</a></span>apvts_</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">juce::AudioProcessorValueTreeState&amp; ABDMS2000::SynthEngine::apvts_</td>
-        </tr>
-      </table>
 </div><div class="memdoc">
 
 </div>
@@ -2334,8 +2462,8 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
-<a id="a81cd0c78161f64173d8647c87894dd54" name="a81cd0c78161f64173d8647c87894dd54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a81cd0c78161f64173d8647c87894dd54">&#9670;&#160;</a></span>smoothedMasterGain_</h2>
+<a id="a06424044b1f47864d731259aa31366c7" name="a06424044b1f47864d731259aa31366c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06424044b1f47864d731259aa31366c7">&#9670;&#160;</a></span>smoothedMasterGain_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2344,7 +2472,7 @@ Atributos estáticos privados</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">juce::LinearSmoothedValue&lt;float&gt; ABDMS2000::SynthEngine::smoothedMasterGain_ {0.8f}</td>
+          <td class="memname">abd::synth::LinearSmoother&lt;float&gt; ABDMS2000::SynthEngine::smoothedMasterGain_ {0.8f}</td>
         </tr>
       </table>
   </td>
@@ -2598,8 +2726,8 @@ Atributos estáticos privados</h2></td></tr>
 
 </div>
 </div>
-<a id="a6aad375c1dc6d09a7132e05c2a3368ba" name="a6aad375c1dc6d09a7132e05c2a3368ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6aad375c1dc6d09a7132e05c2a3368ba">&#9670;&#160;</a></span>testTonePhase_</h2>
+<a id="aa0e458f0ff296f63b18d3b8a4db6114e" name="aa0e458f0ff296f63b18d3b8a4db6114e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0e458f0ff296f63b18d3b8a4db6114e">&#9670;&#160;</a></span>testTonePhase_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2608,7 +2736,7 @@ Atributos estáticos privados</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double ABDMS2000::SynthEngine::testTonePhase_ {0.0}</td>
+          <td class="memname">abd::synth::PhaseReal ABDMS2000::SynthEngine::testTonePhase_ {0}</td>
         </tr>
       </table>
   </td>
@@ -2719,6 +2847,28 @@ Atributos estáticos privados</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">std::atomic&lt;size_t&gt; ABDMS2000::SynthEngine::uiMidiWritePos_ {0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad8813cfb722376241f2b7c8efef284ab" name="ad8813cfb722376241f2b7c8efef284ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8813cfb722376241f2b7c8efef284ab">&#9670;&#160;</a></span>vocLfoPhase_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float ABDMS2000::SynthEngine::vocLfoPhase_ {0.0f}</td>
         </tr>
       </table>
   </td>
@@ -2865,6 +3015,11 @@ Atributos estáticos privados</h2></td></tr>
 <hr/>La documentación de esta clase está generada de los siguientes archivos:<ul>
 <li>Source/Core/<a class="el" href="SynthEngine_8h_source.html">SynthEngine.h</a></li>
 <li>Source/Core/<a class="el" href="SynthEngine_8cpp.html">SynthEngine.cpp</a></li>
+<li>Source/Core/<a class="el" href="SynthEngine__Midi_8cpp.html">SynthEngine_Midi.cpp</a></li>
+<li>Source/Core/<a class="el" href="SynthEngine__ModSeq_8cpp.html">SynthEngine_ModSeq.cpp</a></li>
+<li>Source/Core/<a class="el" href="SynthEngine__ProcessBlock_8cpp.html">SynthEngine_ProcessBlock.cpp</a></li>
+<li>Source/Core/<a class="el" href="SynthEngine__TimbreParams_8cpp.html">SynthEngine_TimbreParams.cpp</a></li>
+<li>Source/Core/<a class="el" href="SynthEngine__UpdateParams_8cpp.html">SynthEngine_UpdateParams.cpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -91,6 +91,8 @@ $(function(){initNavTree('classABDMS2000_1_1WasmEngineInstance.html','','classAB
   <div class="headertitle"><div class="title">Referencia de la clase ABDMS2000::WasmEngineInstance</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p><code>#include &lt;<a class="el" href="WasmEngineInstance_8h_source.html">WasmEngineInstance.h</a>&gt;</code></p>
 <div class="dynheader">
 Diagrama de colaboración de ABDMS2000::WasmEngineInstance:</div>
 <div class="dyncontent">
@@ -108,9 +110,13 @@ Métodos públicos</h2></td></tr>
 <tr class="memitem:a3da5f980d6706420081f66079496d05d" id="r_a3da5f980d6706420081f66079496d05d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3da5f980d6706420081f66079496d05d">noteOff</a> (int noteNumber)</td></tr>
 <tr class="memitem:a2b1921eec2a665bbb91cbce4d809ae22" id="r_a2b1921eec2a665bbb91cbce4d809ae22"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b1921eec2a665bbb91cbce4d809ae22">allNotesOff</a> ()</td></tr>
 <tr class="memitem:aa20b61d3ffaa8226aa2cdad325a5da63" id="r_aa20b61d3ffaa8226aa2cdad325a5da63"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa20b61d3ffaa8226aa2cdad325a5da63">setParam</a> (const char *paramId, float value)</td></tr>
-<tr class="memitem:a9daa4ec55ac000d9cb2a3cf15da47a02" id="r_a9daa4ec55ac000d9cb2a3cf15da47a02"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9daa4ec55ac000d9cb2a3cf15da47a02">applyModSeq</a> (<a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;vp)</td></tr>
 <tr class="memitem:ac37d9e78221f47a7cd9751fc6bcff3b7" id="r_ac37d9e78221f47a7cd9751fc6bcff3b7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac37d9e78221f47a7cd9751fc6bcff3b7">getSnapshot</a> (float *scopeOut, float *vuL, float *vuR, int *activeVoices)</td></tr>
 <tr class="memitem:ad6bd45c55ef91f8979f41f7965e3f7c1" id="r_ad6bd45c55ef91f8979f41f7965e3f7c1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6bd45c55ef91f8979f41f7965e3f7c1">loadFactoryPreset</a> (int index)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Métodos privados</h2></td></tr>
+<tr class="memitem:abb11e1ff2d7404b86aa0797064db16fd" id="r_abb11e1ff2d7404b86aa0797064db16fd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb11e1ff2d7404b86aa0797064db16fd">setEffectAndModParam</a> (const std::string &amp;id, float value)</td></tr>
+<tr class="memitem:a9daa4ec55ac000d9cb2a3cf15da47a02" id="r_a9daa4ec55ac000d9cb2a3cf15da47a02"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9daa4ec55ac000d9cb2a3cf15da47a02">applyModSeq</a> (<a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;vp)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Atributos privados</h2></td></tr>
@@ -143,9 +149,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">ABDMS2000::WasmEngineInstance::WasmEngineInstance </td>
@@ -154,11 +157,6 @@ Atributos privados</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -169,9 +167,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::allNotesOff </td>
@@ -180,11 +175,6 @@ Atributos privados</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -207,7 +197,7 @@ Atributos privados</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -219,9 +209,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::getSnapshot </td>
@@ -244,11 +231,6 @@ Atributos privados</h2></td></tr>
           <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>activeVoices</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -258,9 +240,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::loadFactoryPreset </td>
@@ -269,11 +248,6 @@ Atributos privados</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -283,9 +257,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::noteOff </td>
@@ -294,11 +265,6 @@ Atributos privados</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -308,9 +274,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::noteOn </td>
@@ -323,11 +286,6 @@ Atributos privados</h2></td></tr>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>velocity</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -337,9 +295,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::prepare </td>
@@ -348,11 +303,6 @@ Atributos privados</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -362,9 +312,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::process </td>
@@ -382,11 +329,6 @@ Atributos privados</h2></td></tr>
           <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSamples</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -409,11 +351,40 @@ Atributos privados</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Tiempo de delay resultante de <span class="tt">delayTime</span> o de <span class="tt">delaySyncNote</span> + BPM. Paridad con <a class="el" href="classABDMS2000_1_1SynthEngine.html#a045561901d899f6e1c159f5abea23f07">SynthEngine::updateParametersFromAPVTS</a> (misma tabla DELAY_FLAGS y mismos clamps). </p>
+<p>Tiempo de delay resultante de <span class="tt">delayTime</span> o de <span class="tt">delaySyncNote</span> + BPM. Paridad con SynthEngine::updateParametersFromAPVTS (misma tabla DELAY_FLAGS y mismos clamps). </p>
+
+</div>
+</div>
+<a id="abb11e1ff2d7404b86aa0797064db16fd" name="abb11e1ff2d7404b86aa0797064db16fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb11e1ff2d7404b86aa0797064db16fd">&#9670;&#160;</a></span>setEffectAndModParam()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ABDMS2000::WasmEngineInstance::setEffectAndModParam </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -422,9 +393,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::setParam </td>
@@ -437,11 +405,6 @@ Atributos privados</h2></td></tr>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -451,9 +414,6 @@ Atributos privados</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::WasmEngineInstance::setTempoBPM </td>
@@ -462,11 +422,6 @@ Atributos privados</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -956,8 +911,12 @@ Atributos privados</h2></td></tr>
 
 </div>
 </div>
-<hr/>La documentación de esta clase está generada del siguiente archivo:<ul>
+<hr/>La documentación de esta clase está generada de los siguientes archivos:<ul>
+<li>Source/Wasm/<a class="el" href="WasmEngineInstance_8h_source.html">WasmEngineInstance.h</a></li>
 <li>Source/Wasm/<a class="el" href="WasmBridge_8cpp.html">WasmBridge.cpp</a></li>
+<li>Source/Wasm/<a class="el" href="WasmEngine__ModParam_8cpp.html">WasmEngine_ModParam.cpp</a></li>
+<li>Source/Wasm/<a class="el" href="WasmEngine__ModSeq_8cpp.html">WasmEngine_ModSeq.cpp</a></li>
+<li>Source/Wasm/<a class="el" href="WasmEngine__SetParam_8cpp.html">WasmEngine_SetParam.cpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

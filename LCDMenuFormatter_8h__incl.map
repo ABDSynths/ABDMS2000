@@ -1,24 +1,29 @@
 <map id="Source/State/LCDMenuFormatter.h" name="Source/State/LCDMenuFormatter.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="161,5,406,33"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,90,90,117"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,36,102,84,95,86,92,82,100,78,243,31"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="113,90,168,117"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="259,35,178,84,175,79,262,32"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="192,90,255,117"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="276,32,244,79,240,75,272,35"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="502,249,561,277"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="406,21,484,26,560,37,624,54,648,65,666,79,678,101,678,125,670,148,655,170,613,211,568,243,566,238,609,207,651,167,665,145,673,124,672,103,661,83,646,70,622,59,559,42,483,32,407,26"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="435,90,652,117"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="325,31,490,83,485,85,325,36"/>
-<area shape="rect" id="Node000007" href="$DWGSTables_8h.html" title=" " alt="" coords="279,81,411,126"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="294,31,322,68,317,68,293,36"/>
-<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="411,124,469,147,492,160,508,172,525,202,532,235,527,232,520,204,504,175,489,164,467,152,410,129"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="263,249,328,277"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="313,125,290,149,273,175,269,190,270,205,281,237,276,235,265,206,264,189,268,173,286,145,309,128"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="432,174,495,201"/>
-<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="377,123,435,165,429,165,375,129"/>
-<area shape="rect" id="Node000010" href="$WaveCategory_8h.html" title=" " alt="" coords="282,174,408,201"/>
-<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="346,124,347,159,343,157,343,128"/>
-<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="379,199,491,245,485,245,378,205"/>
-<area shape="poly" id="edge11_Node000010_Node000008" title=" " alt="" coords="338,201,314,238,311,234,334,203"/>
+<area shape="rect" id="Node000002" href="$LCDMenuFormatter__Tone_8h.html" title=" " alt="" coords="185,157,382,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,36,254,56,241,82,238,95,241,108,250,127,262,145,257,145,245,129,236,110,233,95,236,80,250,53,271,31"/>
+<area shape="rect" id="Node000012" href="$LCDMenuFormatter__ModFx_8h.html" title=" " alt="" coords="250,81,461,109"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="296,31,335,70,330,70,296,36"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,241,90,268"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="240,187,102,235,95,237,92,233,100,230,243,183"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="113,241,168,268"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="259,187,178,235,175,231,262,183"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="192,241,255,268"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="276,183,244,230,240,227,272,187"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="502,401,561,428"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="382,171,464,176,548,186,620,204,647,216,666,231,678,253,678,276,670,299,655,321,613,362,568,394,566,390,609,358,651,318,665,297,673,275,672,254,661,234,644,220,618,209,547,191,463,181,383,176"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="435,241,652,268"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="325,182,490,235,485,237,325,188"/>
+<area shape="rect" id="Node000008" href="$DWGSTables_8h.html" title=" " alt="" coords="279,232,411,277"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="294,182,322,220,317,219,293,188"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="411,275,469,298,492,311,508,323,525,353,532,387,527,384,520,355,504,327,489,315,467,303,410,280"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="263,401,328,428"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="313,276,290,300,273,326,269,341,270,357,281,388,276,386,265,358,264,341,268,324,286,297,309,279"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="432,325,495,353"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="377,275,435,316,429,316,375,280"/>
+<area shape="rect" id="Node000011" href="$WaveCategory_8h.html" title=" " alt="" coords="282,325,408,353"/>
+<area shape="poly" id="edge11_Node000008_Node000011" title=" " alt="" coords="346,275,347,311,343,308,343,280"/>
+<area shape="poly" id="edge13_Node000011_Node000006" title=" " alt="" coords="379,351,491,396,485,396,378,356"/>
+<area shape="poly" id="edge12_Node000011_Node000009" title=" " alt="" coords="338,352,314,390,311,386,334,354"/>
+<area shape="poly" id="edge15_Node000012_Node000002" title=" " alt="" coords="345,107,309,147,305,144,341,111"/>
 </map>

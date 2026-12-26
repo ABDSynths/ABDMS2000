@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['generador_0',['Generador',['../classABDMS2000_1_1Tests_1_1Generador.html',1,'ABDMS2000::Tests']]]
+  ['lcdmenuformatter_0',['LCDMenuFormatter',['../classABDMS2000_1_1LCDMenuFormatter.html',1,'ABDMS2000']]]
 ];

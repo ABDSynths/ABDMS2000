@@ -1,0 +1,362 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator: Archivo de código fuente Source/MIDI/MS2000HardwareProgram_Sysex.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('MS2000HardwareProgram__Sysex_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">MS2000HardwareProgram_Sysex.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="MS2000HardwareProgram__Sysex_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000.html">ABDMS2000</a></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span>{</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="foldopen" id="foldopen00006" data-start="{" data-end="}">
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a33b59dec84aabef1b91c005bc188e848">    6</a></span><span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a33b59dec84aabef1b91c005bc188e848">MS2000HardwareProgram::loadInitProgram</a>()</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>{</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    <span class="keyword">static</span> <span class="keyword">const</span> uint8_t kInit[<a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a>] = {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>        0x49, 0x4e, 0x49, 0x54, 0x20, 0x50, 0x72, 0x6f, 0x67, 0x72, 0x61, 0x6d, 0x00, 0x00, 0x00, 0x00, 0x40,</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>        0x00, 0x3c, 0x05, 0x28, 0x00, 0x00, 0x14, 0x00, 0x00, 0x14, 0x40, 0x0f, 0x40, 0x00, 0x78, 0x00, 0x00,</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        0x50, 0x01, 0x00, 0x00, 0xff, 0x70, 0x0a, 0x40, 0x42, 0x40, 0x45, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        0x40, 0x40, 0x00, 0x7f, 0x00, 0x00, 0x01, 0x7f, 0x14, 0x40, 0x40, 0x40, 0x7f, 0x40, 0x00, 0x40, 0x40,</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        0x00, 0x40, 0x7f, 0x00, 0x00, 0x40, 0x7f, 0x00, 0x02, 0x0a, 0x03, 0x02, 0x46, 0x0c, 0x02, 0x40, 0x03,</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        0x40, 0x42, 0x40, 0x43, 0x40, 0x43, 0xf1, 0x01, 0x01, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40,</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x00, 0x01, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40,</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x00, 0x01, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40,</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0xff, 0x70, 0x0a, 0x40, 0x42, 0x40, 0x45,</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x40, 0x40, 0x00, 0x7f, 0x00, 0x00, 0x01, 0x7f, 0x14, 0x40, 0x40,</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        0x40, 0x7f, 0x40, 0x00, 0x40, 0x40, 0x00, 0x40, 0x7f, 0x00, 0x00, 0x40, 0x7f, 0x00, 0x02, 0x0a, 0x03,</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        0x02, 0x46, 0x0c, 0x02, 0x40, 0x03, 0x40, 0x42, 0x40, 0x43, 0x40, 0x43, 0xf1, 0x01, 0x01, 0x40, 0x40,</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x00, 0x01, 0x40,</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x00, 0x01,</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40, 0x40,</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    };</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    std::memcpy(<a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgram.html#a27e804063e8712aa6d74ef6a5a87607c">raw</a>.data(), kInit, <a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a>);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>}</div>
+</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="foldopen" id="foldopen00028" data-start="{" data-end="}">
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#ac567689632ec86563a905ddef6e7246c">   28</a></span><span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#ac567689632ec86563a905ddef6e7246c">MS2000HardwareProgram::unpackFromSysexPayload</a>(<span class="keyword">const</span> uint8_t *payload, <span class="keywordtype">size_t</span> payloadLen)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>{</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    std::vector&lt;uint8_t&gt; unpacked;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordflow">if</span> (!SysExCodec::unpack7to8(payload, payloadLen, unpacked) || unpacked.empty())</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordflow">if</span> (unpacked.size() &lt; <a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a>)</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    std::copy_n(unpacked.begin(), <a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a>, <a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgram.html#a27e804063e8712aa6d74ef6a5a87607c">raw</a>.begin());</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>}</div>
+</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment"></span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment">/** Empaqueta los 254 B al payload 7→8 real (291 B con el último grupo parcial sin rellenar). */</span></div>
+<div class="foldopen" id="foldopen00040" data-start="{" data-end="}">
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#ac163ad0f3cd3278d79fdf9808abde4cb">   40</a></span><span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#ac163ad0f3cd3278d79fdf9808abde4cb">MS2000HardwareProgram::packToSysexPayload</a>(std::vector&lt;uint8_t&gt; &amp;outPayload)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordflow">return</span> SysExCodec::pack8to7(<a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgram.html#a27e804063e8712aa6d74ef6a5a87607c">raw</a>.data(), <a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a>, outPayload);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
+</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"></span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> * Byte `3n` de la cabecera de Korg: `0x30 | (canal - 1)` (canal 1 -&gt; `0x30`).</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"> * Convención consolidada con el contrato del Bank Manager: canal 1 -&gt; `0x30`</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment"> * y canal 16 -&gt; `0x3F`. La fórmula está compartida por las tramas C++ y TS;</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment"> * cualquier validación frente a un MS2000 real queda documentada en ROADMAP §4.</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00052" data-start="{" data-end="}">
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">   52</a></span><span class="keyword">inline</span> uint8_t <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">MS2000HardwareProgram::korgChannelByte</a>(<span class="keywordtype">int</span> channel)</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>{</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> ch = std::max(1, std::min(16, channel));</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(0x30 | (ch - 1));</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>}</div>
+</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment"></span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment">/** Trama completa `F0 42 3n 58 40 [payload] F7`. */</span></div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="}">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#aa7667784a708092da76b60cf955c1f9a">   59</a></span><span class="keyword">inline</span> std::vector&lt;uint8_t&gt; <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#aa7667784a708092da76b60cf955c1f9a">MS2000HardwareProgram::buildProgramDump</a>(<span class="keywordtype">int</span> channel, uint8_t function)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    std::vector&lt;uint8_t&gt; packed;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#ac163ad0f3cd3278d79fdf9808abde4cb">packToSysexPayload</a>(packed))</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    std::vector&lt;uint8_t&gt; sysex;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    sysex.reserve(6 + packed.size());</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    sysex.push_back(0xF0);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    sysex.push_back(0x42);  <span class="comment">// Korg</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    sysex.push_back(<a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">korgChannelByte</a>(channel));</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    sysex.push_back(0x58);      <span class="comment">// MS2000 / MS2000R</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    sysex.push_back(function);  <span class="comment">// 0x40 = Program Data Dump</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    sysex.insert(sysex.end(), packed.begin(), packed.end());</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    sysex.push_back(0xF7);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordflow">return</span> sysex;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment"></span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment">/** Longitud del payload empaquetado del programa real (254 B → 291 B). */</span></div>
+<div class="foldopen" id="foldopen00078" data-start="{" data-end="}">
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a19b1204b8e311b61fca6e7bbc428a340">   78</a></span><span class="keyword">inline</span> <span class="keywordtype">size_t</span> <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a19b1204b8e311b61fca6e7bbc428a340">MS2000HardwareProgram::packedPayloadSize</a>()</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>{</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordflow">return</span> ((<a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a> + 6) / 7) * 8 - (7 - (<a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a> % 7));</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>}</div>
+</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">// ─── All Data Dump (`0x4C`): la memoria completa del equipo ──────────────</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment"></span> </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment"> * Comando del volcado completo de la memoria (`MS2000_SysEx_Spec.md` §2).</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"> * Se llama `CMD_` por el mismo motivo que los acuses: `0x4C` no es un offset.</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="namespaceABDMS2000.html#a946041025226dc96412803a30c8b8679">   89</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> uint8_t <a class="code hl_variable" href="namespaceABDMS2000.html#a946041025226dc96412803a30c8b8679">CMD_ALL_DATA_DUMP</a> = 0x4C;</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment"></span> </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"> * Longitud del payload empaquetado de un All Data Dump de `count` programas.</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment"> * El empaquetado de Korg se aplica al **flujo completo** (los `count × 254` B</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="comment"> * concatenados), no a cada programa por separado. La diferencia importa: 254 no es</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment"> * múltiplo de 7, así que empaquetar cada programa y concatenar los trozos deja los</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment"> * bytes de MSBs en otro sitio y el receptor descodifica otra cosa. Con 128 programas</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment"> * el flujo son 32 512 B → 37 157 B de payload (y 37 163 B de trama), mientras que</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment"> * 128 trozos independientes darían 37 248 B.</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="comment"> * [NOTA] Hipótesis **pendiente de verificar contra hardware real**: el receptor de este</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment"> * repo (`SysExManager`, comando `0x4C`) deshace el volcado como flujo único, que es</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment"> * lo coherente con esto, pero nadie ha grabado todavía un All Data Dump del MS2000</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment"> * para confirmarlo (ver el roadmap).</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00106" data-start="{" data-end="}">
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a7894f4bf5a5ed17155c1490759ccafb6">  106</a></span><span class="keyword">inline</span> <span class="keywordtype">size_t</span> <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a7894f4bf5a5ed17155c1490759ccafb6">MS2000HardwareProgram::allDataDumpPayloadSize</a>(<span class="keywordtype">size_t</span> count)</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>{</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="keyword">const</span> <span class="keywordtype">size_t</span> total = count * <a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a>;</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <span class="keyword">const</span> <span class="keywordtype">size_t</span> remainder = total % 7;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordflow">return</span> ((total / 7) * 8) + (remainder == 0 ? 0 : remainder + 1);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>}</div>
+</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment"></span> </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment"> * Trama de All Data Dump: `F0 42 3n 58 4C [count × 254 B empaquetados] F7`.</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment"> * Es la memoria completa del equipo (los 128 programas de la máquina) con la</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><span class="comment"> * cabecera de Korg. Devuelve vacío si no hay programas: un volcado sin memoria no</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment"> * significa nada y no se manda.</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00120" data-start="{" data-end="}">
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a584223fd37d52dbb1b9cb64b58239cfc">  120</a></span><span class="keyword">inline</span> std::vector&lt;uint8_t&gt; <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a584223fd37d52dbb1b9cb64b58239cfc">MS2000HardwareProgram::buildAllDataDump</a>(<span class="keywordtype">int</span> channel, <span class="keyword">const</span> std::vector&lt;MS2000HardwareProgram&gt; &amp;programs)</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>{</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <span class="keywordflow">if</span> (programs.empty())</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    std::vector&lt;uint8_t&gt; unpacked;</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    unpacked.reserve(programs.size() * <a class="code hl_variable" href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">PROGRAM_SIZE</a>);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;program : programs)</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        unpacked.insert(unpacked.end(), program.raw.begin(), program.raw.end());</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    std::vector&lt;uint8_t&gt; packed;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keywordflow">if</span> (!SysExCodec::pack8to7(unpacked.data(), unpacked.size(), packed))</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span> </div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    std::vector&lt;uint8_t&gt; sysex;</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    sysex.reserve(6 + packed.size());</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    sysex.push_back(0xF0);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    sysex.push_back(0x42);  <span class="comment">// Korg</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    sysex.push_back(<a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">korgChannelByte</a>(channel));</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    sysex.push_back(0x58);  <span class="comment">// MS2000 / MS2000R</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    sysex.push_back(<a class="code hl_variable" href="namespaceABDMS2000.html#a946041025226dc96412803a30c8b8679">CMD_ALL_DATA_DUMP</a>);</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    sysex.insert(sysex.end(), packed.begin(), packed.end());</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    sysex.push_back(0xF7);</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <span class="keywordflow">return</span> sysex;</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>}</div>
+</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span> </div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="comment">// Acuse de escritura del equipo (`MS2000_SysEx_Spec.md` §2): el MS2000 real manda</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment">// `0x23` Write Completed tras guardar un programa recibido y `0x24` Write Error si</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment">// no pudo. Ojo: `ARP_RES`/`ARP_SWING` de arriba son **offsets** del programa, no</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment">// comandos; de ahí el prefijo `CMD_`.</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno"><a class="line" href="namespaceABDMS2000.html#a02bd20d3558419d36109b769f41b1e69">  150</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> uint8_t <a class="code hl_variable" href="namespaceABDMS2000.html#a02bd20d3558419d36109b769f41b1e69">CMD_PROGRAM_WRITE_REQUEST</a> = 0x11;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="namespaceABDMS2000.html#a926502805c2ae5a936bc907975194bfd">  151</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> uint8_t <a class="code hl_variable" href="namespaceABDMS2000.html#a926502805c2ae5a936bc907975194bfd">CMD_WRITE_COMPLETED</a> = 0x23;</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno"><a class="line" href="namespaceABDMS2000.html#a5514074d33bd393a136504055c045568">  152</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> uint8_t <a class="code hl_variable" href="namespaceABDMS2000.html#a5514074d33bd393a136504055c045568">CMD_WRITE_ERROR</a> = 0x24;</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno"><a class="line" href="namespaceABDMS2000.html#a6f0e0ab50ea48fb424e6585e17dc45b0">  153</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> uint8_t <a class="code hl_variable" href="namespaceABDMS2000.html#a6f0e0ab50ea48fb424e6585e17dc45b0">CMD_PARAMETER_CHANGE</a> = 0x41;</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno"><a class="line" href="namespaceABDMS2000.html#a5c7447073b8a68f836d05e7b4cf40b1f">  154</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> uint8_t <a class="code hl_variable" href="namespaceABDMS2000.html#a5c7447073b8a68f836d05e7b4cf40b1f">CMD_MODE_CHANGE</a> = 0x4E;</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="comment"></span> </div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="comment">/** `F0 42 3n 58 [23|24] F7` — acuse de 6 B, sin payload, en el canal del emisor. */</span></div>
+<div class="foldopen" id="foldopen00157" data-start="{" data-end="}">
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a5f932ce9f695d990ac3d18dbc8a13432">  157</a></span><span class="keyword">inline</span> std::vector&lt;uint8_t&gt; <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a5f932ce9f695d990ac3d18dbc8a13432">MS2000HardwareProgram::buildWriteAcknowledgement</a>(<span class="keywordtype">int</span> channel, <span class="keywordtype">bool</span> ok)</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>{</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keywordflow">return</span> {0xF0, 0x42, <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">korgChannelByte</a>(channel), 0x58, ok ? <a class="code hl_variable" href="namespaceABDMS2000.html#a926502805c2ae5a936bc907975194bfd">CMD_WRITE_COMPLETED</a> : <a class="code hl_variable" href="namespaceABDMS2000.html#a5514074d33bd393a136504055c045568">CMD_WRITE_ERROR</a>, 0xF7};</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>}</div>
+</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span><span class="comment"></span> </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span><span class="comment">/** `F0 42 3n 58 11 00 &lt;prog&gt; F7` — petición de escritura en slot 0..127 (A01..H16). */</span></div>
+<div class="foldopen" id="foldopen00163" data-start="{" data-end="}">
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a52816ea1b0c8a12c3cc0f05365d0d928">  163</a></span><span class="keyword">inline</span> std::vector&lt;uint8_t&gt; <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a52816ea1b0c8a12c3cc0f05365d0d928">MS2000HardwareProgram::buildProgramWriteRequest</a>(<span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> programIndex)</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>{</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <span class="keyword">const</span> uint8_t prog = <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(std::clamp(programIndex, 0, 127) &amp; 0x7F);</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <span class="keywordflow">return</span> {0xF0, 0x42, <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">korgChannelByte</a>(channel), 0x58, <a class="code hl_variable" href="namespaceABDMS2000.html#a02bd20d3558419d36109b769f41b1e69">CMD_PROGRAM_WRITE_REQUEST</a>, 0x00, prog, 0xF7};</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>}</div>
+</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span><span class="comment"></span> </div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="comment">/** `F0 42 3n 58 4E &lt;mode&gt; 00 F7` — cambio de modo (0x00 = Play, 0x02 = Global/LCD Edit). */</span></div>
+<div class="foldopen" id="foldopen00170" data-start="{" data-end="}">
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a5e810fc17f0ab9f9640b65eee4daa0fb">  170</a></span><span class="keyword">inline</span> std::vector&lt;uint8_t&gt; <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a5e810fc17f0ab9f9640b65eee4daa0fb">MS2000HardwareProgram::buildModeChange</a>(<span class="keywordtype">int</span> channel, uint8_t mode)</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>{</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>    <span class="keywordflow">return</span> {</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>        0xF0, 0x42, <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">korgChannelByte</a>(channel), 0x58, <a class="code hl_variable" href="namespaceABDMS2000.html#a5c7447073b8a68f836d05e7b4cf40b1f">CMD_MODE_CHANGE</a>, <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(mode &amp; 0x7F), 0x00, 0xF7};</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>}</div>
+</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span><span class="comment"></span> </div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span><span class="comment"> * `F0 42 3n 58 41 &lt;paramLSB&gt; &lt;paramMSB&gt; &lt;valLSB&gt; &lt;valMSB&gt; F7` (10 B) — cambio de parámetro</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span><span class="comment"> * en tiempo real (especificación MIDI Korg MS2000 y panel ReMS2000).</span></div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00180" data-start="{" data-end="}">
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#a069a04f92fda7badaee239b52cfbe3de">  180</a></span><span class="keyword">inline</span> std::vector&lt;uint8_t&gt; <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a069a04f92fda7badaee239b52cfbe3de">MS2000HardwareProgram::buildParameterChange</a>(<span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> paramId14, <span class="keywordtype">int</span> value14)</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>{</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    <span class="keyword">const</span> uint16_t p = <span class="keyword">static_cast&lt;</span>uint16_t<span class="keyword">&gt;</span>(paramId14 &amp; 0x3FFF);</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>    <span class="keyword">const</span> uint16_t v = <span class="keyword">static_cast&lt;</span>uint16_t<span class="keyword">&gt;</span>(value14 &amp; 0x3FFF);</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>    <span class="keywordflow">return</span> {0xF0,</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>            0x42,</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>            <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">korgChannelByte</a>(channel),</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>            0x58,</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>            <a class="code hl_variable" href="namespaceABDMS2000.html#a6f0e0ab50ea48fb424e6585e17dc45b0">CMD_PARAMETER_CHANGE</a>,</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>            <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(p &amp; 0x7F),</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>            <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>((p &gt;&gt; 7) &amp; 0x7F),</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>            <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(v &amp; 0x7F),</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>            <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>((v &gt;&gt; 7) &amp; 0x7F),</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>            0xF7};</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>}</div>
+</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><span class="comment"></span> </div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span><span class="comment">/** Descodifica los 4 B de payload (`pLSB pMSB vLSB vMSB`) de un comando `0x41`. */</span></div>
+<div class="foldopen" id="foldopen00197" data-start="{" data-end="}">
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno"><a class="line" href="structABDMS2000_1_1MS2000HardwareProgram.html#ad823710387fdefce217010057e62f71f">  197</a></span><span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="structABDMS2000_1_1MS2000HardwareProgram.html#ad823710387fdefce217010057e62f71f">MS2000HardwareProgram::decodeParameterChangePayload</a>(<span class="keyword">const</span> uint8_t *payload, <span class="keywordtype">size_t</span> payloadLen, <span class="keywordtype">int</span> &amp;outParamId, <span class="keywordtype">int</span> &amp;outValue)</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>{</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>    <span class="keywordflow">if</span> (payload == <span class="keyword">nullptr</span> || payloadLen &lt; 4)</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    outParamId = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(payload[0] &amp; 0x7F) | (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(payload[1] &amp; 0x7F) &lt;&lt; 7);</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    <span class="keywordtype">int</span> val = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(payload[2] &amp; 0x7F) | (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(payload[3] &amp; 0x7F) &lt;&lt; 7);</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="keywordflow">if</span> ((val &amp; 0x2000) != 0)</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>        val -= 0x4000;  <span class="comment">// complemento a 2 de 14 bits para valores negativos (-63..0)</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    outValue = val;</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>}</div>
+</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span> </div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>}  <span class="comment">// namespace ABDMS2000</span></div>
+<div class="ttc" id="anamespaceABDMS2000_html"><div class="ttname"><a href="namespaceABDMS2000.html">ABDMS2000</a></div><div class="ttdef"><b>Definition</b> AudioThreadSnapshot.h:13</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_a02bd20d3558419d36109b769f41b1e69"><div class="ttname"><a href="namespaceABDMS2000.html#a02bd20d3558419d36109b769f41b1e69">ABDMS2000::CMD_PROGRAM_WRITE_REQUEST</a></div><div class="ttdeci">static constexpr uint8_t CMD_PROGRAM_WRITE_REQUEST</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:150</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_a5514074d33bd393a136504055c045568"><div class="ttname"><a href="namespaceABDMS2000.html#a5514074d33bd393a136504055c045568">ABDMS2000::CMD_WRITE_ERROR</a></div><div class="ttdeci">static constexpr uint8_t CMD_WRITE_ERROR</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:152</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_a5c7447073b8a68f836d05e7b4cf40b1f"><div class="ttname"><a href="namespaceABDMS2000.html#a5c7447073b8a68f836d05e7b4cf40b1f">ABDMS2000::CMD_MODE_CHANGE</a></div><div class="ttdeci">static constexpr uint8_t CMD_MODE_CHANGE</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:154</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_a6f0e0ab50ea48fb424e6585e17dc45b0"><div class="ttname"><a href="namespaceABDMS2000.html#a6f0e0ab50ea48fb424e6585e17dc45b0">ABDMS2000::CMD_PARAMETER_CHANGE</a></div><div class="ttdeci">static constexpr uint8_t CMD_PARAMETER_CHANGE</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:153</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_a926502805c2ae5a936bc907975194bfd"><div class="ttname"><a href="namespaceABDMS2000.html#a926502805c2ae5a936bc907975194bfd">ABDMS2000::CMD_WRITE_COMPLETED</a></div><div class="ttdeci">static constexpr uint8_t CMD_WRITE_COMPLETED</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:151</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_a946041025226dc96412803a30c8b8679"><div class="ttname"><a href="namespaceABDMS2000.html#a946041025226dc96412803a30c8b8679">ABDMS2000::CMD_ALL_DATA_DUMP</a></div><div class="ttdeci">static constexpr uint8_t CMD_ALL_DATA_DUMP</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:89</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgramLayout_html_a2c4637d54369e5d746e2151614f1fa0b"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b">ABDMS2000::MS2000HardwareProgramLayout::PROGRAM_SIZE</a></div><div class="ttdeci">static constexpr size_t PROGRAM_SIZE</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Layout.h:11</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a069a04f92fda7badaee239b52cfbe3de"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a069a04f92fda7badaee239b52cfbe3de">ABDMS2000::MS2000HardwareProgram::buildParameterChange</a></div><div class="ttdeci">static std::vector&lt; uint8_t &gt; buildParameterChange(int channel, int paramId14, int value14)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:180</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a19b1204b8e311b61fca6e7bbc428a340"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a19b1204b8e311b61fca6e7bbc428a340">ABDMS2000::MS2000HardwareProgram::packedPayloadSize</a></div><div class="ttdeci">static size_t packedPayloadSize()</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:78</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a27e804063e8712aa6d74ef6a5a87607c"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a27e804063e8712aa6d74ef6a5a87607c">ABDMS2000::MS2000HardwareProgram::raw</a></div><div class="ttdeci">std::array&lt; uint8_t, PROGRAM_SIZE &gt; raw</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram.h:60</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a33b59dec84aabef1b91c005bc188e848"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a33b59dec84aabef1b91c005bc188e848">ABDMS2000::MS2000HardwareProgram::loadInitProgram</a></div><div class="ttdeci">void loadInitProgram()</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:6</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a52816ea1b0c8a12c3cc0f05365d0d928"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a52816ea1b0c8a12c3cc0f05365d0d928">ABDMS2000::MS2000HardwareProgram::buildProgramWriteRequest</a></div><div class="ttdeci">static std::vector&lt; uint8_t &gt; buildProgramWriteRequest(int channel, int programIndex)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:163</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a584223fd37d52dbb1b9cb64b58239cfc"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a584223fd37d52dbb1b9cb64b58239cfc">ABDMS2000::MS2000HardwareProgram::buildAllDataDump</a></div><div class="ttdeci">static std::vector&lt; uint8_t &gt; buildAllDataDump(int channel, const std::vector&lt; MS2000HardwareProgram &gt; &amp;programs)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:120</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a5e810fc17f0ab9f9640b65eee4daa0fb"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a5e810fc17f0ab9f9640b65eee4daa0fb">ABDMS2000::MS2000HardwareProgram::buildModeChange</a></div><div class="ttdeci">static std::vector&lt; uint8_t &gt; buildModeChange(int channel, uint8_t mode)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:170</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a5f932ce9f695d990ac3d18dbc8a13432"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a5f932ce9f695d990ac3d18dbc8a13432">ABDMS2000::MS2000HardwareProgram::buildWriteAcknowledgement</a></div><div class="ttdeci">static std::vector&lt; uint8_t &gt; buildWriteAcknowledgement(int channel, bool ok)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:157</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a72d183b9e325c5e1aa6a4737008b238e"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a72d183b9e325c5e1aa6a4737008b238e">ABDMS2000::MS2000HardwareProgram::korgChannelByte</a></div><div class="ttdeci">static uint8_t korgChannelByte(int channel)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:52</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_a7894f4bf5a5ed17155c1490759ccafb6"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#a7894f4bf5a5ed17155c1490759ccafb6">ABDMS2000::MS2000HardwareProgram::allDataDumpPayloadSize</a></div><div class="ttdeci">static size_t allDataDumpPayloadSize(size_t count)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:106</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_aa7667784a708092da76b60cf955c1f9a"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#aa7667784a708092da76b60cf955c1f9a">ABDMS2000::MS2000HardwareProgram::buildProgramDump</a></div><div class="ttdeci">std::vector&lt; uint8_t &gt; buildProgramDump(int channel=1, uint8_t function=0x40) const</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:59</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_ac163ad0f3cd3278d79fdf9808abde4cb"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#ac163ad0f3cd3278d79fdf9808abde4cb">ABDMS2000::MS2000HardwareProgram::packToSysexPayload</a></div><div class="ttdeci">bool packToSysexPayload(std::vector&lt; uint8_t &gt; &amp;outPayload) const</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:40</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_ac567689632ec86563a905ddef6e7246c"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#ac567689632ec86563a905ddef6e7246c">ABDMS2000::MS2000HardwareProgram::unpackFromSysexPayload</a></div><div class="ttdeci">bool unpackFromSysexPayload(const uint8_t *payload, size_t payloadLen)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:28</div></div>
+<div class="ttc" id="astructABDMS2000_1_1MS2000HardwareProgram_html_ad823710387fdefce217010057e62f71f"><div class="ttname"><a href="structABDMS2000_1_1MS2000HardwareProgram.html#ad823710387fdefce217010057e62f71f">ABDMS2000::MS2000HardwareProgram::decodeParameterChangePayload</a></div><div class="ttdeci">static bool decodeParameterChangePayload(const uint8_t *payload, size_t payloadLen, int &amp;outParamId, int &amp;outValue)</div><div class="ttdef"><b>Definition</b> MS2000HardwareProgram_Sysex.h:197</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a href="dir_dc3ca98ec04499128e0990907e6131c0.html">MIDI</a></li><li class="navelem"><a href="MS2000HardwareProgram__Sysex_8h.html">MS2000HardwareProgram_Sysex.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

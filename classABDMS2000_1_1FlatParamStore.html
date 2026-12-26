@@ -1,0 +1,467 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator: Referencia de la clase ABDMS2000::FlatParamStore</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classABDMS2000_1_1FlatParamStore.html','','classABDMS2000_1_1FlatParamStore-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia de la clase ABDMS2000::FlatParamStore</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="FlatParamStore_8h_source.html">FlatParamStore.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Métodos públicos</h2></td></tr>
+<tr class="memitem:a5dfeb9efabacc083ef4f5aace8dc225b" id="r_a5dfeb9efabacc083ef4f5aace8dc225b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5dfeb9efabacc083ef4f5aace8dc225b">FlatParamStore</a> ()</td></tr>
+<tr class="memitem:ac4db974685d4b86b2785424b1b2d8dec" id="r_ac4db974685d4b86b2785424b1b2d8dec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4db974685d4b86b2785424b1b2d8dec">resetToDefaults</a> () noexcept</td></tr>
+<tr class="memitem:a370ef172dd23f6b57d312e2e2db20edb" id="r_a370ef172dd23f6b57d312e2e2db20edb"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a370ef172dd23f6b57d312e2e2db20edb">resolveSlot</a> (std::string_view id) const noexcept</td></tr>
+<tr class="memitem:a75adcca4e44d89d527d14764d2b6e5e5" id="r_a75adcca4e44d89d527d14764d2b6e5e5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75adcca4e44d89d527d14764d2b6e5e5">setRaw</a> (const char *id, float val) noexcept</td></tr>
+<tr class="memitem:a9d07d45435622983afe9ec31210d7783" id="r_a9d07d45435622983afe9ec31210d7783"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d07d45435622983afe9ec31210d7783">setNormalized</a> (const char *id, float norm01) noexcept</td></tr>
+<tr class="memitem:a4513a8b26e0fe230f630a63b580a60d2" id="r_a4513a8b26e0fe230f630a63b580a60d2"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4513a8b26e0fe230f630a63b580a60d2">getRaw</a> (const char *id, float fallback=0.0f) const noexcept</td></tr>
+<tr class="memitem:a47ab665470dfaef4fc58e52ad2f395f7" id="r_a47ab665470dfaef4fc58e52ad2f395f7"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; float &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47ab665470dfaef4fc58e52ad2f395f7">getAtomicPtr</a> (const char *id) noexcept</td></tr>
+<tr class="memitem:a3fa7ab7e02deb1ac72b8b6bf180410a6" id="r_a3fa7ab7e02deb1ac72b8b6bf180410a6"><td class="memItemLeft" align="right" valign="top">abd::synth::ParamReadContext&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fa7ab7e02deb1ac72b8b6bf180410a6">makeReadContext</a> () const noexcept</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Atributos públicos estáticos</h2></td></tr>
+<tr class="memitem:a18b0a08d6761ccbaa0a8f2c58a1de533" id="r_a18b0a08d6761ccbaa0a8f2c58a1de533"><td class="memItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18b0a08d6761ccbaa0a8f2c58a1de533">kMaxSlots</a> = 512</td></tr>
+<tr class="memitem:a6b97f6a24c8d6c64ad4291a52bcf2228" id="r_a6b97f6a24c8d6c64ad4291a52bcf2228"><td class="memItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b97f6a24c8d6c64ad4291a52bcf2228">kNoSlot</a> = static_cast&lt;std::size_t&gt;(-1)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos privados</h2></td></tr>
+<tr class="memitem:ac6732c5ef9d7f1d2811cf89a36c62001" id="r_ac6732c5ef9d7f1d2811cf89a36c62001"><td class="memItemLeft" align="right" valign="top">std::array&lt; std::atomic&lt; float &gt;, <a class="el" href="#a18b0a08d6761ccbaa0a8f2c58a1de533">kMaxSlots</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6732c5ef9d7f1d2811cf89a36c62001">values_</a> {}</td></tr>
+<tr class="memitem:ad3f75948e204f18542c5ba9cc22f2159" id="r_ad3f75948e204f18542c5ba9cc22f2159"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string_view, std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3f75948e204f18542c5ba9cc22f2159">idToSlot_</a></td></tr>
+<tr class="memitem:a4821b95ed5821a5c1ce0c2bcc34d2358" id="r_a4821b95ed5821a5c1ce0c2bcc34d2358"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4821b95ed5821a5c1ce0c2bcc34d2358">count_</a> {0}</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Pure C++20 flat atomic parameter store (0 JUCE, 0 runtime allocations). Mirrors all parameters in <a class="el" href="classABDMS2000_1_1ParameterRegistry.html">ParameterRegistry</a> (Timbre 1, Timbre 2 <span class="tt">t2*</span>, ModSeq, Vocoder) so <a class="el" href="classABDMS2000_1_1SynthEngine.html" title="Motor de sintetizador principal (MS2000/microKORG, arquitectura de dos timbres).">SynthEngine</a> can run identically on Raspberry Pi, WASM, or MCU without APVTS. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentación de constructores y destructores</h2>
+<a id="a5dfeb9efabacc083ef4f5aace8dc225b" name="a5dfeb9efabacc083ef4f5aace8dc225b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dfeb9efabacc083ef4f5aace8dc225b">&#9670;&#160;</a></span>FlatParamStore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ABDMS2000::FlatParamStore::FlatParamStore </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones miembro</h2>
+<a id="a47ab665470dfaef4fc58e52ad2f395f7" name="a47ab665470dfaef4fc58e52ad2f395f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47ab665470dfaef4fc58e52ad2f395f7">&#9670;&#160;</a></span>getAtomicPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt; float &gt; * ABDMS2000::FlatParamStore::getAtomicPtr </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4513a8b26e0fe230f630a63b580a60d2" name="a4513a8b26e0fe230f630a63b580a60d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4513a8b26e0fe230f630a63b580a60d2">&#9670;&#160;</a></span>getRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float ABDMS2000::FlatParamStore::getRaw </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>fallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.0f</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3fa7ab7e02deb1ac72b8b6bf180410a6" name="a3fa7ab7e02deb1ac72b8b6bf180410a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fa7ab7e02deb1ac72b8b6bf180410a6">&#9670;&#160;</a></span>makeReadContext()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">abd::synth::ParamReadContext ABDMS2000::FlatParamStore::makeReadContext </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac4db974685d4b86b2785424b1b2d8dec" name="ac4db974685d4b86b2785424b1b2d8dec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4db974685d4b86b2785424b1b2d8dec">&#9670;&#160;</a></span>resetToDefaults()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ABDMS2000::FlatParamStore::resetToDefaults </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a370ef172dd23f6b57d312e2e2db20edb" name="a370ef172dd23f6b57d312e2e2db20edb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a370ef172dd23f6b57d312e2e2db20edb">&#9670;&#160;</a></span>resolveSlot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t ABDMS2000::FlatParamStore::resolveSlot </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9d07d45435622983afe9ec31210d7783" name="a9d07d45435622983afe9ec31210d7783"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d07d45435622983afe9ec31210d7783">&#9670;&#160;</a></span>setNormalized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ABDMS2000::FlatParamStore::setNormalized </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>norm01</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a75adcca4e44d89d527d14764d2b6e5e5" name="a75adcca4e44d89d527d14764d2b6e5e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75adcca4e44d89d527d14764d2b6e5e5">&#9670;&#160;</a></span>setRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ABDMS2000::FlatParamStore::setRaw </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>val</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentación de datos miembro</h2>
+<a id="a4821b95ed5821a5c1ce0c2bcc34d2358" name="a4821b95ed5821a5c1ce0c2bcc34d2358"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4821b95ed5821a5c1ce0c2bcc34d2358">&#9670;&#160;</a></span>count_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t ABDMS2000::FlatParamStore::count_ {0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad3f75948e204f18542c5ba9cc22f2159" name="ad3f75948e204f18542c5ba9cc22f2159"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3f75948e204f18542c5ba9cc22f2159">&#9670;&#160;</a></span>idToSlot_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_map&lt;std::string_view, std::size_t&gt; ABDMS2000::FlatParamStore::idToSlot_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a18b0a08d6761ccbaa0a8f2c58a1de533" name="a18b0a08d6761ccbaa0a8f2c58a1de533"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18b0a08d6761ccbaa0a8f2c58a1de533">&#9670;&#160;</a></span>kMaxSlots</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t ABDMS2000::FlatParamStore::kMaxSlots = 512</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6b97f6a24c8d6c64ad4291a52bcf2228" name="a6b97f6a24c8d6c64ad4291a52bcf2228"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b97f6a24c8d6c64ad4291a52bcf2228">&#9670;&#160;</a></span>kNoSlot</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t ABDMS2000::FlatParamStore::kNoSlot = static_cast&lt;std::size_t&gt;(-1)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac6732c5ef9d7f1d2811cf89a36c62001" name="ac6732c5ef9d7f1d2811cf89a36c62001"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6732c5ef9d7f1d2811cf89a36c62001">&#9670;&#160;</a></span>values_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;std::atomic&lt;float&gt;, <a class="el" href="#a18b0a08d6761ccbaa0a8f2c58a1de533">kMaxSlots</a>&gt; ABDMS2000::FlatParamStore::values_ {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>La documentación de esta clase está generada del siguiente archivo:<ul>
+<li>Source/Core/<a class="el" href="FlatParamStore_8h_source.html">FlatParamStore.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceABDMS2000.html">ABDMS2000</a></li><li class="navelem"><a href="classABDMS2000_1_1FlatParamStore.html">FlatParamStore</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

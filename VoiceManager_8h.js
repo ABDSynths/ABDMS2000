@@ -2,6 +2,7 @@ var VoiceManager_8h =
 [
     [ "ABDMS2000::VoiceSlotState", "structABDMS2000_1_1VoiceSlotState.html", "structABDMS2000_1_1VoiceSlotState" ],
     [ "ABDMS2000::VoiceManager", "classABDMS2000_1_1VoiceManager.html", "classABDMS2000_1_1VoiceManager" ],
+    [ "ABDMS2000_MAX_VOICES", "VoiceManager_8h.html#aa5b8f96e8c57427a59c056a2021b11b3", null ],
     [ "ABDMS2000::KeyPriority", "namespaceABDMS2000.html#a7993ead6b5450b3b5ab34a20591dd06f", [
       [ "ABDMS2000::KeyPriority::Last", "namespaceABDMS2000.html#a7993ead6b5450b3b5ab34a20591dd06fad55b30607c2a9a2616347d6edb789f6b", null ],
       [ "ABDMS2000::KeyPriority::Low", "namespaceABDMS2000.html#a7993ead6b5450b3b5ab34a20591dd06fa28d0edd045e05cf5af64e35ae0c4c6ef", null ],

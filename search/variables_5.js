@@ -21,8 +21,6 @@ var searchData=
   ['formanthold_5f_18',['formantHold_',['../classABDMS2000_1_1MS2KVocoder16Band.html#a02388f4f898e75dcfd0a312a824e5652',1,'ABDMS2000::MS2KVocoder16Band']]],
   ['formants_5f_19',['formants_',['../classABDMS2000_1_1VoxWaveOscillator.html#a5ab0f1b4a3388a4e781ede01bad97eb5',1,'ABDMS2000::VoxWaveOscillator']]],
   ['formantshift_5f_20',['formantShift_',['../classABDMS2000_1_1VoxWaveOscillator.html#a0037c2cce5757e1e12f2c7e29cf70c65',1,'ABDMS2000::VoxWaveOscillator::formantShift_'],['../classABDMS2000_1_1MS2KVocoder16Band.html#a08208aaa9447fb5a6b95a1d0d4e0caa4',1,'ABDMS2000::MS2KVocoder16Band::formantShift_']]],
-  ['frecuenciaalta_5f_21',['frecuenciaAlta_',['../classABDMS2000_1_1Tests_1_1congelado_1_1Equalizer.html#ab54a10023d6327bf8cb8bdc6e743fad7',1,'ABDMS2000::Tests::congelado::Equalizer']]],
-  ['frecuenciabaja_5f_22',['frecuenciaBaja_',['../classABDMS2000_1_1Tests_1_1congelado_1_1Equalizer.html#a8698e13ac408e63548933b68b51d30e2',1,'ABDMS2000::Tests::congelado::Equalizer']]],
-  ['frequency_5f_23',['frequency_',['../classABDMS2000_1_1DWGSOscillator.html#a054a687f9a20f5b479491a7bac42fa29',1,'ABDMS2000::DWGSOscillator::frequency_'],['../classABDMS2000_1_1VAOscillator.html#a2c72d252c3973855146e6de44c40f771',1,'ABDMS2000::VAOscillator::frequency_'],['../classABDMS2000_1_1VoxWaveOscillator.html#a4662b9f05d1047d5bcf86c2ac0eeb47f',1,'ABDMS2000::VoxWaveOscillator::frequency_']]],
-  ['frozenenvs_5f_24',['frozenEnvs_',['../classABDMS2000_1_1MS2KVocoder16Band.html#abf613ef8d6f556dcecdd4e20ccc6c275',1,'ABDMS2000::MS2KVocoder16Band']]]
+  ['frequency_5f_21',['frequency_',['../classABDMS2000_1_1DWGSOscillator.html#a054a687f9a20f5b479491a7bac42fa29',1,'ABDMS2000::DWGSOscillator::frequency_'],['../classABDMS2000_1_1VAOscillator.html#a2c72d252c3973855146e6de44c40f771',1,'ABDMS2000::VAOscillator::frequency_'],['../classABDMS2000_1_1VoxWaveOscillator.html#a4662b9f05d1047d5bcf86c2ac0eeb47f',1,'ABDMS2000::VoxWaveOscillator::frequency_']]],
+  ['frozenenvs_5f_22',['frozenEnvs_',['../classABDMS2000_1_1MS2KVocoder16Band.html#abf613ef8d6f556dcecdd4e20ccc6c275',1,'ABDMS2000::MS2KVocoder16Band']]]
 ];

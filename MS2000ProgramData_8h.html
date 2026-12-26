@@ -95,21 +95,22 @@ $(function(){initNavTree('MS2000ProgramData_8h.html','',''); });
 <code>#include &lt;array&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;iomanip&gt;</code><br />
+<code>#include &lt;sstream&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 <code>#include &quot;<a class="el" href="ParameterRegistry_8gen_8h_source.html">../State/ParameterRegistry.gen.h</a>&quot;</code><br />
-<code>#include &quot;../../ABDSharedCode/HardwareDrivers/SysExCodec.h&quot;</code><br />
-<code>#include &lt;iomanip&gt;</code><br />
-<code>#include &lt;sstream&gt;</code><br />
+<code>#include &quot;HardwareDrivers/SysExCodec.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="MS2000ProgramData__Impl_8h_source.html">MS2000ProgramData_Impl.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Gráfico de dependencias incluidas en MS2000ProgramData.h:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="MS2000ProgramData_8h__incl.svg" width="100%" height="468"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="MS2000ProgramData_8h__incl.svg" width="100%" height="455"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="MS2000ProgramData_8h__dep__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="MS2000ProgramData_8h__dep__incl.svg" width="100%" height="550"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="MS2000ProgramData_8h_source.html">Ir al código fuente de este archivo.</a></p>
@@ -117,7 +118,7 @@ Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Clases</h2></td></tr>
 <tr class="memitem:ABDMS2000_3A_3AMS2000ProgramData" id="r_ABDMS2000_3A_3AMS2000ProgramData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structABDMS2000_1_1MS2000ProgramData.html">ABDMS2000::MS2000ProgramData</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Programa <b>propio</b> del plugin (el sistema <span class="tt">native</span> que declara el contrato del host, ver <span class="tt"><a class="el" href="HostModelId_8gen_8h.html">Source/Plugin/HostModelId.gen.h</a></span>): bloque de 384 B con codificación dirigida por el <span class="tt"><a class="el" href="classABDMS2000_1_1ParameterRegistry.html">ParameterRegistry</a></span>.  <a href="structABDMS2000_1_1MS2000ProgramData.html#details">Más...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Programa propio del plugin (sistema <span class="tt">native</span> del contrato del host): bloque de 384 B con codificación dirigida por <span class="tt"><a class="el" href="classABDMS2000_1_1ParameterRegistry.html">ParameterRegistry</a></span>.  <a href="structABDMS2000_1_1MS2000ProgramData.html#details">Más...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Espacios de nombres</h2></td></tr>

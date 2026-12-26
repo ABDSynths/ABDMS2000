@@ -91,16 +91,17 @@ $(function(){initNavTree('SynthEngine_8h.html','',''); });
   <div class="headertitle"><div class="title">Referencia del archivo SynthEngine.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;juce_audio_processors/juce_audio_processors.h&gt;</code><br />
-<code>#include &lt;ScopeDataCollector.h&gt;</code><br />
+<div class="textblock"><code>#include &lt;ScopeDataCollector.h&gt;</code><br />
+<code>#include &lt;SynthCore/EngineTypes.h&gt;</code><br />
+<code>#include &lt;SynthCore/LinearSmoother.h&gt;</code><br />
 <code>#include &lt;array&gt;</code><br />
 <code>#include &lt;atomic&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
-<code>#include &quot;<a class="el" href="AppLogger_8h_source.html">AppLogger.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="AudioThreadSnapshot_8h_source.html">AudioThreadSnapshot.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="FlatParamStore_8h_source.html">FlatParamStore.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="DelayFX_8h_source.html">DSP/Effects/DelayFX.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Equalizer_8h_source.html">DSP/Effects/Equalizer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="ModFX_8h_source.html">DSP/Effects/ModFX.h</a>&quot;</code><br />
@@ -114,12 +115,12 @@ $(function(){initNavTree('SynthEngine_8h.html','',''); });
 </div><div class="textblock"><div class="dynheader">
 Gráfico de dependencias incluidas en SynthEngine.h:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="SynthEngine_8h__incl.svg" width="100%" height="594"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="SynthEngine_8h__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="SynthEngine_8h__dep__incl.svg" width="100%" height="525"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="SynthEngine_8h__dep__incl.svg" width="100%" height="468"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="SynthEngine_8h_source.html">Ir al código fuente de este archivo.</a></p>
@@ -127,13 +128,17 @@ Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Clases</h2></td></tr>
 <tr class="memitem:ABDMS2000_3A_3ASynthEngine" id="r_ABDMS2000_3A_3ASynthEngine"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classABDMS2000_1_1SynthEngine.html">ABDMS2000::SynthEngine</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Motor de sintetizador principal (abstracción de hardware MS2000/microKORG).  <a href="classABDMS2000_1_1SynthEngine.html#details">Más...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Motor de sintetizador principal (MS2000/microKORG, arquitectura de dos timbres).  <a href="classABDMS2000_1_1SynthEngine.html#details">Más...</a><br /></td></tr>
 <tr class="memitem:ABDMS2000_3A_3ASynthEngine_3A_3ASeqRowParamPtrs" id="r_ABDMS2000_3A_3ASynthEngine_3A_3ASeqRowParamPtrs"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structABDMS2000_1_1SynthEngine_1_1SeqRowParamPtrs.html">ABDMS2000::SynthEngine::SeqRowParamPtrs</a></td></tr>
 <tr class="memitem:ABDMS2000_3A_3ASynthEngine_3A_3AQueuedUiMidiEvent" id="r_ABDMS2000_3A_3ASynthEngine_3A_3AQueuedUiMidiEvent"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structABDMS2000_1_1SynthEngine_1_1QueuedUiMidiEvent.html">ABDMS2000::SynthEngine::QueuedUiMidiEvent</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Espacios de nombres</h2></td></tr>
 <tr class="memitem:ABDMS2000" id="r_ABDMS2000"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceABDMS2000.html">ABDMS2000</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+typedefs</h2></td></tr>
+<tr class="memitem:af609289cdc89d8889f0e4d85d12134a3" id="r_af609289cdc89d8889f0e4d85d12134a3"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceABDMS2000.html#af609289cdc89d8889f0e4d85d12134a3">ABDMS2000::SynthEngineCore</a> = <a class="el" href="classABDMS2000_1_1SynthEngine.html">SynthEngine</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumeraciones</h2></td></tr>

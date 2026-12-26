@@ -2,7 +2,6 @@ var ParameterRegistry_8gen_8h =
 [
     [ "ABDMS2000::ParameterMeta", "structABDMS2000_1_1ParameterMeta.html", "structABDMS2000_1_1ParameterMeta" ],
     [ "ABDMS2000::ParameterRegistry", "classABDMS2000_1_1ParameterRegistry.html", "classABDMS2000_1_1ParameterRegistry" ],
-    [ "ABD_HAS_JUCE", "ParameterRegistry_8gen_8h.html#a793652ef61cd6b1909836d446253cae9", null ],
     [ "ABDMS2000::ParamType", "namespaceABDMS2000.html#a0dcdf0d091b26a2cc31824179dcb7070", [
       [ "ABDMS2000::ParamType::Continuous", "namespaceABDMS2000.html#a0dcdf0d091b26a2cc31824179dcb7070a535863a82f163709557e59e2eb8139a7", null ],
       [ "ABDMS2000::ParamType::Integer", "namespaceABDMS2000.html#a0dcdf0d091b26a2cc31824179dcb7070aa0faef0851b4294c06f2b94bb1cb2044", null ],

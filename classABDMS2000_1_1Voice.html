@@ -134,9 +134,14 @@ Métodos públicos</h2></td></tr>
 <tr class="memitem:acb6c351c69e74d6883130f13e98d3ffb" id="r_acb6c351c69e74d6883130f13e98d3ffb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb6c351c69e74d6883130f13e98d3ffb">applyBlockParams</a> (const <a class="el" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;params) noexcept</td></tr>
 <tr class="memdesc:acb6c351c69e74d6883130f13e98d3ffb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aplica todos los parámetros estáticos del bloque actual.  <br /></td></tr>
 <tr class="memitem:a83651191455e420a4dfa4e77b8a8a3bc" id="r_a83651191455e420a4dfa4e77b8a8a3bc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83651191455e420a4dfa4e77b8a8a3bc">renderNextSample</a> (float &amp;leftOut, float &amp;rightOut, int diagPoint=0, float diagTone=0.0f, float audioInSample=0.0f) noexcept</td></tr>
-<tr class="memdesc:a83651191455e420a4dfa4e77b8a8a3bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Renderiza una muestra mono- o stereo- por muestra.  <br /></td></tr>
 <tr class="memitem:a5d24cede58001e8bf95a95a8fff6283c" id="r_a5d24cede58001e8bf95a95a8fff6283c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d24cede58001e8bf95a95a8fff6283c">renderDiagnosticSample</a> (float &amp;leftOut, float &amp;rightOut, int diagPoint, float diagTone) noexcept</td></tr>
+<tr class="memdesc:a5d24cede58001e8bf95a95a8fff6283c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Renderiza una muestra mono- o stereo- por muestra.  <br /></td></tr>
 <tr class="memitem:a0f4b555a5984634696ae86cd41219493" id="r_a0f4b555a5984634696ae86cd41219493"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f4b555a5984634696ae86cd41219493">setNoiseSeed</a> (uint32_t seed) noexcept</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Métodos privados</h2></td></tr>
+<tr class="memitem:a9cc00e47d8165425a49509c37fdf32b2" id="r_a9cc00e47d8165425a49509c37fdf32b2"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cc00e47d8165425a49509c37fdf32b2">renderOscMixSample</a> (int diagPoint, float diagTone, float audioInSample, float lfo1Val, const <a class="el" href="structABDMS2000_1_1PatchModulationOutputs.html">PatchModulationOutputs</a> &amp;mod, float basePitch, float &amp;outOsc1Sig) noexcept</td></tr>
+<tr class="memitem:a34bbde8d91c494441672289ffa2bfdb2" id="r_a34bbde8d91c494441672289ffa2bfdb2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34bbde8d91c494441672289ffa2bfdb2">renderFilterAndVcaSample</a> (float mixedAudio, float basePitch, float eg1Raw, float eg2Raw, const <a class="el" href="structABDMS2000_1_1PatchModulationOutputs.html">PatchModulationOutputs</a> &amp;mod, float osc1Sig, float &amp;leftOut, float &amp;rightOut) noexcept</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Atributos privados</h2></td></tr>
@@ -650,6 +655,76 @@ Atributos privados</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Renderiza una muestra mono- o stereo- por muestra. </p>
+<p>Este es el método central del motor: calcula pitch, envolventes, LFOs, realiza el ruteo de modulación, renderiza osciladores y aplica el procesamiento DSP completo. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">leftOut</td><td>Referencia al acumulador de salida izquierda (additivo). </td></tr>
+    <tr><td class="paramname">rightOut</td><td>Referencia al acumulador de salida derecha (additivo). </td></tr>
+    <tr><td class="paramname">diagPoint</td><td>Punto de inyección de tono diagnóstico (0-5) o 0 si no. </td></tr>
+    <tr><td class="paramname">diagTone</td><td>Valor del tono de diagnóstico a inyectar. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a34bbde8d91c494441672289ffa2bfdb2" name="a34bbde8d91c494441672289ffa2bfdb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34bbde8d91c494441672289ffa2bfdb2">&#9670;&#160;</a></span>renderFilterAndVcaSample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ABDMS2000::Voice::renderFilterAndVcaSample </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>mixedAudio</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>basePitch</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>eg1Raw</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>eg2Raw</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structABDMS2000_1_1PatchModulationOutputs.html">PatchModulationOutputs</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mod</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>osc1Sig</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;</td>          <td class="paramname"><span class="paramname"><em>leftOut</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;</td>          <td class="paramname"><span class="paramname"><em>rightOut</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
 </div>
 </div>
 <a id="a83651191455e420a4dfa4e77b8a8a3bc" name="a83651191455e420a4dfa4e77b8a8a3bc"></a>
@@ -694,16 +769,59 @@ Atributos privados</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Renderiza una muestra mono- o stereo- por muestra. </p>
-<p>Este es el método central del motor: calcula pitch, envolventes, LFOs, realiza el ruteo de modulación, renderiza osciladores y aplica el procesamiento DSP completo. </p><dl class="params"><dt>Parámetros</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">leftOut</td><td>Referencia al acumulador de salida izquierda (additivo). </td></tr>
-    <tr><td class="paramname">rightOut</td><td>Referencia al acumulador de salida derecha (additivo). </td></tr>
-    <tr><td class="paramname">diagPoint</td><td>Punto de inyección de tono diagnóstico (0-5) o 0 si no. </td></tr>
-    <tr><td class="paramname">diagTone</td><td>Valor del tono de diagnóstico a inyectar. </td></tr>
-  </table>
-  </dd>
-</dl>
+</div>
+</div>
+<a id="a9cc00e47d8165425a49509c37fdf32b2" name="a9cc00e47d8165425a49509c37fdf32b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cc00e47d8165425a49509c37fdf32b2">&#9670;&#160;</a></span>renderOscMixSample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float ABDMS2000::Voice::renderOscMixSample </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>diagPoint</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>diagTone</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>audioInSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>lfo1Val</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structABDMS2000_1_1PatchModulationOutputs.html">PatchModulationOutputs</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mod</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>basePitch</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;</td>          <td class="paramname"><span class="paramname"><em>outOsc1Sig</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -1481,6 +1599,8 @@ Atributos privados</h2></td></tr>
 <hr/>La documentación de esta clase está generada de los siguientes archivos:<ul>
 <li>Source/Core/<a class="el" href="Voice_8h_source.html">Voice.h</a></li>
 <li>Source/Core/<a class="el" href="Voice_8cpp.html">Voice.cpp</a></li>
+<li>Source/Core/<a class="el" href="Voice__Oscillators_8cpp.html">Voice_Oscillators.cpp</a></li>
+<li>Source/Core/<a class="el" href="Voice__Render_8cpp.html">Voice_Render.cpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -1,0 +1,222 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator: Archivo de código fuente Source/Wasm/WasmEngineInstance.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ABDMS2000 — Korg MS2000 Hybrid Editor &amp; DSP Emulator<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('WasmEngineInstance_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">WasmEngineInstance.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="WasmEngineInstance_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="Voice_8h.html">../Core/Voice.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="VoiceManager_8h.html">../Core/VoiceManager.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="DelayFX_8h.html">../DSP/Effects/DelayFX.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="Equalizer_8h.html">../DSP/Effects/Equalizer.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="ModFX_8h.html">../DSP/Effects/ModFX.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="Arpeggiator_8h.html">../DSP/Sequencer/Arpeggiator.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="ModSequencer_8h.html">../DSP/Sequencer/ModSequencer.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="Vocoder16Band_8h.html">../DSP/Vocoder/Vocoder16Band.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceABDMS2000.html">ABDMS2000</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="};">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html">   16</a></span><span class="keyword">class </span><a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a3882b47ae9075967f49354b037b29e31">WasmEngineInstance</a></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>{</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a3882b47ae9075967f49354b037b29e31">WasmEngineInstance</a>();</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a25063891f2bcca5a9b8ec3ff07b15adb">prepare</a>(<span class="keywordtype">double</span> sampleRate);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#adb22dddf74de8dafbde3f9a7a0095b37">process</a>(<span class="keywordtype">float</span> *outL, <span class="keywordtype">float</span> *outR, <span class="keywordtype">int</span> numSamples);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#ada64bf44cf78200faad5d4719106efa1">setTempoBPM</a>(<span class="keywordtype">float</span> bpm);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a58e236384818d08460a8e58ef6dbdcae">refreshDelayTime</a>() <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a03440e4cce2b81250ace2fa4601ae844">noteOn</a>(<span class="keywordtype">int</span> noteNumber, <span class="keywordtype">float</span> velocity);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a3da5f980d6706420081f66079496d05d">noteOff</a>(<span class="keywordtype">int</span> noteNumber);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a2b1921eec2a665bbb91cbce4d809ae22">allNotesOff</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#aa20b61d3ffaa8226aa2cdad325a5da63">setParam</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *paramId, <span class="keywordtype">float</span> value);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#ac37d9e78221f47a7cd9751fc6bcff3b7">getSnapshot</a>(<span class="keywordtype">float</span> *scopeOut, <span class="keywordtype">float</span> *vuL, <span class="keywordtype">float</span> *vuR, <span class="keywordtype">int</span> *activeVoices);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#ad6bd45c55ef91f8979f41f7965e3f7c1">loadFactoryPreset</a>(<span class="keywordtype">int</span> index);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#abb11e1ff2d7404b86aa0797064db16fd">setEffectAndModParam</a>(<span class="keyword">const</span> std::string &amp;<span class="keywordtype">id</span>, <span class="keywordtype">float</span> value);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classABDMS2000_1_1WasmEngineInstance.html#a9daa4ec55ac000d9cb2a3cf15da47a02">applyModSeq</a>(<a class="code hl_struct" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> &amp;vp);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a3a26f39ca2b150635e90f520aad9bdf8">   35</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a3a26f39ca2b150635e90f520aad9bdf8">sampleRate_</a> {44100.0};</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="comment">// Delay Tempo Sync: se guarda el crudo de delayTime para poder volver al modo libre.</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a69e41b3ca0b1b7d0c93128250a5ce7da">   37</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a69e41b3ca0b1b7d0c93128250a5ce7da">delayTempoSync_</a> {<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#af8d4403c30f7c2c2f3ea19edeab85cb4">   38</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#af8d4403c30f7c2c2f3ea19edeab85cb4">delaySyncNote_</a> {8};</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a469c4d29ac49c52977653685404c3ed9">   39</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a469c4d29ac49c52977653685404c3ed9">delayTimeRaw_</a> {40.0f};</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a160a109d39abb229c34b4ac49a563889">   40</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a160a109d39abb229c34b4ac49a563889">synthMode_</a> {0};</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="comment">// Valor crudo -63..+63 de cada slot de patch, para recalcular la ley de intensidad de la</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="comment">// ROM (getHardwarePatchIntensityNorm) cuando cambia el destino sin perder el knob.</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#ab427764157307e83ff20816de04e7a0f">   43</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#ab427764157307e83ff20816de04e7a0f">patchRawIntensity_</a>[4] {0.0f, 0.0f, 0.0f, 0.0f};</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a8bc95c2a1db0a515672101c8d5a1ff31">   44</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a8bc95c2a1db0a515672101c8d5a1ff31">seqLastStep_</a> {16};</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a7909f603937c3a6cc981fada1124f423">   45</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a7909f603937c3a6cc981fada1124f423">seqKeySync_</a> {0};</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#af933d370f69f9bf260e70040714d53b3">   46</a></span>    <a class="code hl_class" href="classABDMS2000_1_1VoiceManager.html">VoiceManager</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#af933d370f69f9bf260e70040714d53b3">voiceManager_</a>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#aab84a219a530b32895159d955be75630">   47</a></span>    <a class="code hl_struct" href="structABDMS2000_1_1VoiceParameters.html">VoiceParameters</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#aab84a219a530b32895159d955be75630">voiceParams_</a>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#ac8a338bb758ddffa62b1208ae68b29fd">   48</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#ac8a338bb758ddffa62b1208ae68b29fd">masterVolume_</a> {0.8f};</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#ab069925a7949dd39b495424aba4ffde2">   49</a></span>    <a class="code hl_class" href="classABDMS2000_1_1ModFX.html">ModFX</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#ab069925a7949dd39b495424aba4ffde2">modFX_</a>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#ac451a322d8d6b04d018492739365d187">   50</a></span>    <a class="code hl_typedef" href="namespaceABDMS2000.html#ab540a80c411d11fa7b12a328065a2bdb">DelayFX</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#ac451a322d8d6b04d018492739365d187">delayFX_</a>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a330c93eebe1113cab320141f610f3799">   51</a></span>    <a class="code hl_class" href="classABDMS2000_1_1Equalizer.html">Equalizer</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a330c93eebe1113cab320141f610f3799">masterEQ_</a>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a1d3a1796187636e00022bd075cad5683">   52</a></span>    <a class="code hl_typedef" href="namespaceABDMS2000.html#ab4a4dccad186f6feb7c462d9bd59836d">Vocoder16Band</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a1d3a1796187636e00022bd075cad5683">vocoder_</a>;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#aff557c47a58378c8e6f3040f7acab38e">   53</a></span>    <a class="code hl_class" href="classABDMS2000_1_1Arpeggiator.html">Arpeggiator</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#aff557c47a58378c8e6f3040f7acab38e">arpeggiator_</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a18065badbf3437ed3f1c4d88da341f24">   54</a></span>    <a class="code hl_class" href="classABDMS2000_1_1ModSequencer.html">ModSequencer</a> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a18065badbf3437ed3f1c4d88da341f24">modSeq_</a>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a4c25c79c35273896fac0328a5e9466ba">   55</a></span>    std::vector&lt;ArpNoteEvent&gt; <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a4c25c79c35273896fac0328a5e9466ba">arpEvents_</a>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a2ccd01d6739865c873f743e6453ec7e7">   57</a></span>    std::vector&lt;float&gt; <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a2ccd01d6739865c873f743e6453ec7e7">scopeBuffer_</a>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a8df9bd1142ee2ed1002e477d96764734">   58</a></span>    <span class="keywordtype">size_t</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a8df9bd1142ee2ed1002e477d96764734">scopeIndex_</a> {0};</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#ae72aa5bee2336906f3f9da0edd3cbf04">   59</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#ae72aa5bee2336906f3f9da0edd3cbf04">vuLeft_</a> {0.0f};</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="classABDMS2000_1_1WasmEngineInstance.html#a0bf2898f1e3df20b0d1fa6aa9fe7a68b">   60</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classABDMS2000_1_1WasmEngineInstance.html#a0bf2898f1e3df20b0d1fa6aa9fe7a68b">vuRight_</a> {0.0f};</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>};</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>}  <span class="comment">// namespace ABDMS2000</span></div>
+<div class="ttc" id="aArpeggiator_8h_html"><div class="ttname"><a href="Arpeggiator_8h.html">Arpeggiator.h</a></div></div>
+<div class="ttc" id="aDelayFX_8h_html"><div class="ttname"><a href="DelayFX_8h.html">DelayFX.h</a></div></div>
+<div class="ttc" id="aEqualizer_8h_html"><div class="ttname"><a href="Equalizer_8h.html">Equalizer.h</a></div></div>
+<div class="ttc" id="aModFX_8h_html"><div class="ttname"><a href="ModFX_8h.html">ModFX.h</a></div></div>
+<div class="ttc" id="aModSequencer_8h_html"><div class="ttname"><a href="ModSequencer_8h.html">ModSequencer.h</a></div></div>
+<div class="ttc" id="aVocoder16Band_8h_html"><div class="ttname"><a href="Vocoder16Band_8h.html">Vocoder16Band.h</a></div></div>
+<div class="ttc" id="aVoiceManager_8h_html"><div class="ttname"><a href="VoiceManager_8h.html">VoiceManager.h</a></div></div>
+<div class="ttc" id="aVoice_8h_html"><div class="ttname"><a href="Voice_8h.html">Voice.h</a></div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Arpeggiator_html"><div class="ttname"><a href="classABDMS2000_1_1Arpeggiator.html">ABDMS2000::Arpeggiator</a></div><div class="ttdoc">Compatibility adapter for ABDMS2000 delegating to abd::synth::GrooveArpeggiator (ABDShared::SynthCore...</div><div class="ttdef"><b>Definition</b> Arpeggiator.h:32</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1Equalizer_html"><div class="ttname"><a href="classABDMS2000_1_1Equalizer.html">ABDMS2000::Equalizer</a></div><div class="ttdoc">2-Band Cascaded Shelving Equalizer based on reverse-engineered Korg MS2000 DSP specs....</div><div class="ttdef"><b>Definition</b> Equalizer.h:87</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1ModFX_html"><div class="ttname"><a href="classABDMS2000_1_1ModFX.html">ABDMS2000::ModFX</a></div><div class="ttdoc">Modulation FX Block for MS2000 (DSP56362 P:$0F48–$10A7).</div><div class="ttdef"><b>Definition</b> ModFX.h:26</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1ModSequencer_html"><div class="ttname"><a href="classABDMS2000_1_1ModSequencer.html">ABDMS2000::ModSequencer</a></div><div class="ttdoc">Mod sequencer de 6 pistas de 16 pasos.</div><div class="ttdef"><b>Definition</b> ModSequencer.h:112</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1VoiceManager_html"><div class="ttname"><a href="classABDMS2000_1_1VoiceManager.html">ABDMS2000::VoiceManager</a></div><div class="ttdef"><b>Definition</b> VoiceManager.h:80</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a03440e4cce2b81250ace2fa4601ae844"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a03440e4cce2b81250ace2fa4601ae844">ABDMS2000::WasmEngineInstance::noteOn</a></div><div class="ttdeci">void noteOn(int noteNumber, float velocity)</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:154</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a0bf2898f1e3df20b0d1fa6aa9fe7a68b"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a0bf2898f1e3df20b0d1fa6aa9fe7a68b">ABDMS2000::WasmEngineInstance::vuRight_</a></div><div class="ttdeci">float vuRight_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:60</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a160a109d39abb229c34b4ac49a563889"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a160a109d39abb229c34b4ac49a563889">ABDMS2000::WasmEngineInstance::synthMode_</a></div><div class="ttdeci">int synthMode_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:40</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a18065badbf3437ed3f1c4d88da341f24"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a18065badbf3437ed3f1c4d88da341f24">ABDMS2000::WasmEngineInstance::modSeq_</a></div><div class="ttdeci">ModSequencer modSeq_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:54</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a1d3a1796187636e00022bd075cad5683"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a1d3a1796187636e00022bd075cad5683">ABDMS2000::WasmEngineInstance::vocoder_</a></div><div class="ttdeci">Vocoder16Band vocoder_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:52</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a25063891f2bcca5a9b8ec3ff07b15adb"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a25063891f2bcca5a9b8ec3ff07b15adb">ABDMS2000::WasmEngineInstance::prepare</a></div><div class="ttdeci">void prepare(double sampleRate)</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:42</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a2b1921eec2a665bbb91cbce4d809ae22"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a2b1921eec2a665bbb91cbce4d809ae22">ABDMS2000::WasmEngineInstance::allNotesOff</a></div><div class="ttdeci">void allNotesOff()</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:185</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a2ccd01d6739865c873f743e6453ec7e7"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a2ccd01d6739865c873f743e6453ec7e7">ABDMS2000::WasmEngineInstance::scopeBuffer_</a></div><div class="ttdeci">std::vector&lt; float &gt; scopeBuffer_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:57</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a330c93eebe1113cab320141f610f3799"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a330c93eebe1113cab320141f610f3799">ABDMS2000::WasmEngineInstance::masterEQ_</a></div><div class="ttdeci">Equalizer masterEQ_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:51</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a3882b47ae9075967f49354b037b29e31"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a3882b47ae9075967f49354b037b29e31">ABDMS2000::WasmEngineInstance::WasmEngineInstance</a></div><div class="ttdeci">WasmEngineInstance()</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:17</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a3a26f39ca2b150635e90f520aad9bdf8"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a3a26f39ca2b150635e90f520aad9bdf8">ABDMS2000::WasmEngineInstance::sampleRate_</a></div><div class="ttdeci">double sampleRate_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:35</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a3da5f980d6706420081f66079496d05d"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a3da5f980d6706420081f66079496d05d">ABDMS2000::WasmEngineInstance::noteOff</a></div><div class="ttdeci">void noteOff(int noteNumber)</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:177</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a469c4d29ac49c52977653685404c3ed9"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a469c4d29ac49c52977653685404c3ed9">ABDMS2000::WasmEngineInstance::delayTimeRaw_</a></div><div class="ttdeci">float delayTimeRaw_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:39</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a4c25c79c35273896fac0328a5e9466ba"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a4c25c79c35273896fac0328a5e9466ba">ABDMS2000::WasmEngineInstance::arpEvents_</a></div><div class="ttdeci">std::vector&lt; ArpNoteEvent &gt; arpEvents_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:55</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a58e236384818d08460a8e58ef6dbdcae"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a58e236384818d08460a8e58ef6dbdcae">ABDMS2000::WasmEngineInstance::refreshDelayTime</a></div><div class="ttdeci">void refreshDelayTime() noexcept</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:137</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a69e41b3ca0b1b7d0c93128250a5ce7da"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a69e41b3ca0b1b7d0c93128250a5ce7da">ABDMS2000::WasmEngineInstance::delayTempoSync_</a></div><div class="ttdeci">bool delayTempoSync_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:37</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a7909f603937c3a6cc981fada1124f423"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a7909f603937c3a6cc981fada1124f423">ABDMS2000::WasmEngineInstance::seqKeySync_</a></div><div class="ttdeci">int seqKeySync_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:45</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a8bc95c2a1db0a515672101c8d5a1ff31"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a8bc95c2a1db0a515672101c8d5a1ff31">ABDMS2000::WasmEngineInstance::seqLastStep_</a></div><div class="ttdeci">int seqLastStep_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:44</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a8df9bd1142ee2ed1002e477d96764734"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a8df9bd1142ee2ed1002e477d96764734">ABDMS2000::WasmEngineInstance::scopeIndex_</a></div><div class="ttdeci">size_t scopeIndex_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:58</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_a9daa4ec55ac000d9cb2a3cf15da47a02"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#a9daa4ec55ac000d9cb2a3cf15da47a02">ABDMS2000::WasmEngineInstance::applyModSeq</a></div><div class="ttdeci">void applyModSeq(VoiceParameters &amp;vp)</div><div class="ttdef"><b>Definition</b> WasmEngine_ModSeq.cpp:9</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_aa20b61d3ffaa8226aa2cdad325a5da63"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#aa20b61d3ffaa8226aa2cdad325a5da63">ABDMS2000::WasmEngineInstance::setParam</a></div><div class="ttdeci">void setParam(const char *paramId, float value)</div><div class="ttdef"><b>Definition</b> WasmEngine_SetParam.cpp:17</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_aab84a219a530b32895159d955be75630"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#aab84a219a530b32895159d955be75630">ABDMS2000::WasmEngineInstance::voiceParams_</a></div><div class="ttdeci">VoiceParameters voiceParams_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:47</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ab069925a7949dd39b495424aba4ffde2"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ab069925a7949dd39b495424aba4ffde2">ABDMS2000::WasmEngineInstance::modFX_</a></div><div class="ttdeci">ModFX modFX_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:49</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ab427764157307e83ff20816de04e7a0f"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ab427764157307e83ff20816de04e7a0f">ABDMS2000::WasmEngineInstance::patchRawIntensity_</a></div><div class="ttdeci">float patchRawIntensity_[4]</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:43</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_abb11e1ff2d7404b86aa0797064db16fd"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#abb11e1ff2d7404b86aa0797064db16fd">ABDMS2000::WasmEngineInstance::setEffectAndModParam</a></div><div class="ttdeci">void setEffectAndModParam(const std::string &amp;id, float value)</div><div class="ttdef"><b>Definition</b> WasmEngine_ModParam.cpp:17</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ac37d9e78221f47a7cd9751fc6bcff3b7"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ac37d9e78221f47a7cd9751fc6bcff3b7">ABDMS2000::WasmEngineInstance::getSnapshot</a></div><div class="ttdeci">void getSnapshot(float *scopeOut, float *vuL, float *vuR, int *activeVoices)</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:192</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ac451a322d8d6b04d018492739365d187"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ac451a322d8d6b04d018492739365d187">ABDMS2000::WasmEngineInstance::delayFX_</a></div><div class="ttdeci">DelayFX delayFX_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:50</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ac8a338bb758ddffa62b1208ae68b29fd"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ac8a338bb758ddffa62b1208ae68b29fd">ABDMS2000::WasmEngineInstance::masterVolume_</a></div><div class="ttdeci">float masterVolume_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:48</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ad6bd45c55ef91f8979f41f7965e3f7c1"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ad6bd45c55ef91f8979f41f7965e3f7c1">ABDMS2000::WasmEngineInstance::loadFactoryPreset</a></div><div class="ttdeci">void loadFactoryPreset(int index)</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:204</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ada64bf44cf78200faad5d4719106efa1"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ada64bf44cf78200faad5d4719106efa1">ABDMS2000::WasmEngineInstance::setTempoBPM</a></div><div class="ttdeci">void setTempoBPM(float bpm)</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:126</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_adb22dddf74de8dafbde3f9a7a0095b37"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#adb22dddf74de8dafbde3f9a7a0095b37">ABDMS2000::WasmEngineInstance::process</a></div><div class="ttdeci">void process(float *outL, float *outR, int numSamples)</div><div class="ttdef"><b>Definition</b> WasmBridge.cpp:58</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_ae72aa5bee2336906f3f9da0edd3cbf04"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#ae72aa5bee2336906f3f9da0edd3cbf04">ABDMS2000::WasmEngineInstance::vuLeft_</a></div><div class="ttdeci">float vuLeft_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:59</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_af8d4403c30f7c2c2f3ea19edeab85cb4"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#af8d4403c30f7c2c2f3ea19edeab85cb4">ABDMS2000::WasmEngineInstance::delaySyncNote_</a></div><div class="ttdeci">int delaySyncNote_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:38</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_af933d370f69f9bf260e70040714d53b3"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#af933d370f69f9bf260e70040714d53b3">ABDMS2000::WasmEngineInstance::voiceManager_</a></div><div class="ttdeci">VoiceManager voiceManager_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:46</div></div>
+<div class="ttc" id="aclassABDMS2000_1_1WasmEngineInstance_html_aff557c47a58378c8e6f3040f7acab38e"><div class="ttname"><a href="classABDMS2000_1_1WasmEngineInstance.html#aff557c47a58378c8e6f3040f7acab38e">ABDMS2000::WasmEngineInstance::arpeggiator_</a></div><div class="ttdeci">Arpeggiator arpeggiator_</div><div class="ttdef"><b>Definition</b> WasmEngineInstance.h:53</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html"><div class="ttname"><a href="namespaceABDMS2000.html">ABDMS2000</a></div><div class="ttdef"><b>Definition</b> AudioThreadSnapshot.h:13</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_ab4a4dccad186f6feb7c462d9bd59836d"><div class="ttname"><a href="namespaceABDMS2000.html#ab4a4dccad186f6feb7c462d9bd59836d">ABDMS2000::Vocoder16Band</a></div><div class="ttdeci">MS2KVocoder16Band Vocoder16Band</div><div class="ttdoc">Compatibility alias for MS2KVocoder16Band.</div><div class="ttdef"><b>Definition</b> Vocoder16Band.h:10</div></div>
+<div class="ttc" id="anamespaceABDMS2000_html_ab540a80c411d11fa7b12a328065a2bdb"><div class="ttname"><a href="namespaceABDMS2000.html#ab540a80c411d11fa7b12a328065a2bdb">ABDMS2000::DelayFX</a></div><div class="ttdeci">MS2KDelay DelayFX</div><div class="ttdoc">Compatibility alias for MS2KDelay.</div><div class="ttdef"><b>Definition</b> DelayFX.h:10</div></div>
+<div class="ttc" id="astructABDMS2000_1_1VoiceParameters_html"><div class="ttname"><a href="structABDMS2000_1_1VoiceParameters.html">ABDMS2000::VoiceParameters</a></div><div class="ttdoc">Parámetros completos de un timbre del MS2000/microKORG.</div><div class="ttdef"><b>Definition</b> Voice.h:73</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a href="dir_e67e3228b8eaa80fbc78a8271c6cf620.html">Wasm</a></li><li class="navelem"><a href="WasmEngineInstance_8h.html">WasmEngineInstance.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

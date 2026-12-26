@@ -1,18 +1,5 @@
 <map id="Source/Plugin/HostModelId.gen.h" name="Source/Plugin/HostModelId.gen.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="360,5,596,33"/>
-<area shape="rect" id="Node000002" href="$HostModelAnnouncement_8h.html" title=" " alt="" coords="331,81,624,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="479,47,480,82,475,79,476,51"/>
-<area shape="rect" id="Node000003" href="$BridgeActions_8h.html" title=" " alt="" coords="298,157,514,184"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="457,118,420,158,417,154,452,121"/>
-<area shape="rect" id="Node000008" href="$DSPCoreTests_8cpp.html" title=" " alt="" coords="485,232,708,260"/>
-<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="498,118,589,232,583,231,496,123"/>
-<area shape="rect" id="Node000004" href="$BridgeActions_8cpp.html" title=" " alt="" coords="5,232,236,260"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="339,191,172,234,171,229,342,186"/>
-<area shape="rect" id="Node000005" href="$PluginEditor_8h.html" title=" " alt="" coords="259,232,462,260"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="392,196,370,234,367,230,387,199"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="455,188,565,232,560,232,454,193"/>
-<area shape="rect" id="Node000006" href="$PluginEditor_8cpp.html" title=" " alt="" coords="125,308,342,336"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="328,267,257,310,255,305,322,269"/>
-<area shape="rect" id="Node000007" href="$PluginProcessor_8cpp.html" title=" " alt="" coords="366,308,608,336"/>
-<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="397,265,467,308,462,307,395,271"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,241,33"/>
+<area shape="rect" id="Node000002" href="$ABDMS2000PluginAdapter__Events_8cpp.html" title=" " alt="" coords="6,81,240,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,47,125,81,121,79,121,51"/>
 </map>

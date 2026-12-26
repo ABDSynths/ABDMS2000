@@ -3,6 +3,7 @@ var SynthEngine_8h =
     [ "ABDMS2000::SynthEngine", "classABDMS2000_1_1SynthEngine.html", "classABDMS2000_1_1SynthEngine" ],
     [ "ABDMS2000::SynthEngine::SeqRowParamPtrs", "structABDMS2000_1_1SynthEngine_1_1SeqRowParamPtrs.html", "structABDMS2000_1_1SynthEngine_1_1SeqRowParamPtrs" ],
     [ "ABDMS2000::SynthEngine::QueuedUiMidiEvent", "structABDMS2000_1_1SynthEngine_1_1QueuedUiMidiEvent.html", "structABDMS2000_1_1SynthEngine_1_1QueuedUiMidiEvent" ],
+    [ "ABDMS2000::SynthEngineCore", "namespaceABDMS2000.html#af609289cdc89d8889f0e4d85d12134a3", null ],
     [ "ABDMS2000::DiagnosticTonePoint", "namespaceABDMS2000.html#a5554928cf64101079576fce8f1d5b8ce", [
       [ "ABDMS2000::DiagnosticTonePoint::Disabled", "namespaceABDMS2000.html#a5554928cf64101079576fce8f1d5b8ceab9f5c797ebbf55adccdd8539a65a0241", null ],
       [ "ABDMS2000::DiagnosticTonePoint::PostMasterVolume", "namespaceABDMS2000.html#a5554928cf64101079576fce8f1d5b8cea6eeb143918a8dd0b15dff97e2a85cd9c", null ],

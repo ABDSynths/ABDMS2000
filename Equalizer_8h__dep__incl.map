@@ -1,50 +1,37 @@
 <map id="Source/DSP/Effects/Equalizer.h" name="Source/DSP/Effects/Equalizer.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="2137,5,2280,50"/>
-<area shape="rect" id="Node000002" href="$SynthEngine_8h.html" title=" " alt="" coords="740,106,936,134"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2120,37,936,115,936,110,2122,32"/>
-<area shape="rect" id="Node000012" href="$DSPCoreTests__EqualizerParity_8cpp.html" title=" " alt="" coords="2428,283,2623,328"/>
-<area shape="poly" id="edge24_Node000001_Node000012" title=" " alt="" coords="2188,62,2175,104,2175,123,2181,141,2198,160,2225,179,2298,217,2382,252,2461,283,2456,282,2380,257,2295,222,2222,184,2195,164,2177,144,2169,124,2170,103,2184,65"/>
-<area shape="rect" id="Node000022" href="$Equalizer_8cpp.html" title=" " alt="" coords="2191,98,2335,143"/>
-<area shape="poly" id="edge23_Node000001_Node000022" title=" " alt="" coords="2230,61,2253,99,2248,97,2228,66"/>
-<area shape="rect" id="Node000023" href="$WasmBridge_8cpp.html" title=" " alt="" coords="2358,106,2581,134"/>
-<area shape="poly" id="edge25_Node000001_Node000023" title=" " alt="" coords="2286,53,2434,106,2429,106,2285,58"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1278,5,1421,50"/>
+<area shape="rect" id="Node000002" href="$SynthEngine_8h.html" title=" " alt="" coords="754,106,950,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1260,45,925,109,924,103,1265,44"/>
+<area shape="rect" id="Node000012" href="$Equalizer_8cpp.html" title=" " alt="" coords="1278,98,1421,143"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1351,64,1352,99,1348,96,1348,68"/>
+<area shape="rect" id="Node000013" href="$WasmEngineInstance_8h.html" title=" " alt="" coords="1860,106,2124,134"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1437,38,1901,106,1896,106,1436,44"/>
 <area shape="rect" id="Node000003" href="$SynthEngine_8cpp.html" title=" " alt="" coords="5,199,217,227"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="721,134,495,159,230,193,182,201,180,196,229,188,495,154,726,131"/>
-<area shape="rect" id="Node000004" href="$BridgeActions_8cpp.html" title=" " alt="" coords="241,199,472,227"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="750,139,427,201,426,196,755,136"/>
-<area shape="rect" id="Node000005" href="$PluginProcessor_8h.html" title=" " alt="" coords="724,199,951,227"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="839,147,840,200,835,197,836,151"/>
-<area shape="rect" id="Node000009" href="$ScopeFloatingWindow_8h.html" title=" " alt="" coords="495,191,700,235"/>
-<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="791,139,656,193,654,188,786,141"/>
-<area shape="rect" id="Node000010" href="$TestCompat_8h.html" title=" " alt="" coords="1204,199,1399,227"/>
-<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="920,135,1237,198,1231,199,920,140"/>
-<area shape="rect" id="Node000021" href="$ProcessBlockBenchmark_8cpp.html" title=" " alt="" coords="1424,191,1636,235"/>
-<area shape="poly" id="edge22_Node000002_Node000021" title=" " alt="" coords="951,131,1165,155,1411,188,1426,192,1420,192,1411,193,1165,161,952,136"/>
-<area shape="rect" id="Node000006" href="$PluginEditor_8h.html" title=" " alt="" coords="158,292,360,320"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="743,230,713,238,379,286,333,294,331,289,379,281,712,233,749,229"/>
-<area shape="rect" id="Node000008" href="$PluginProcessor_8cpp.html" title=" " alt="" coords="276,376,519,404"/>
-<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="742,230,713,238,647,244,562,249,480,261,448,271,425,285,410,306,402,331,399,377,395,374,397,330,405,304,421,281,445,267,479,256,561,244,647,238,712,233,747,229"/>
-<area shape="rect" id="Node000007" href="$PluginEditor_8cpp.html" title=" " alt="" coords="36,376,253,404"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="231,328,164,378,161,373,226,329"/>
-<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="295,325,378,375,373,375,294,330"/>
-<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="499,241,309,294,308,289,504,239"/>
-<area shape="rect" id="Node000011" href="$DSPCoreTests__CalSpec_8cpp.html" title=" " alt="" coords="435,283,630,328"/>
-<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="1186,224,938,250,643,286,631,288,630,283,643,281,938,244,1191,223"/>
-<area shape="poly" id="edge13_Node000010_Node000012" title=" " alt="" coords="1377,227,1411,233,1564,248,1693,255,1914,257,2134,258,2264,266,2417,281,2430,285,2425,285,2416,286,2264,271,2134,264,1914,262,1693,260,1563,253,1411,238,1376,233"/>
-<area shape="rect" id="Node000013" href="$DSPCoreTests__Panic_8cpp.html" title=" " alt="" coords="655,283,850,328"/>
-<area shape="poly" id="edge14_Node000010_Node000013" title=" " alt="" coords="1201,229,863,286,851,288,850,283,863,281,1195,230"/>
-<area shape="rect" id="Node000014" href="$DSPCoreTests__Pitch_8cpp.html" title=" " alt="" coords="875,283,1070,328"/>
-<area shape="poly" id="edge15_Node000010_Node000014" title=" " alt="" coords="1242,231,1052,285,1051,280,1236,232"/>
-<area shape="rect" id="Node000015" href="$DSPCoreTests__Portamento_8cpp.html" title=" " alt="" coords="1095,283,1290,328"/>
-<area shape="poly" id="edge16_Node000010_Node000015" title=" " alt="" coords="1277,236,1220,285,1217,280,1272,238"/>
-<area shape="rect" id="Node000016" href="$DSPCoreTests__RapidSweep_8cpp.html" title=" " alt="" coords="1315,283,1510,328"/>
-<area shape="poly" id="edge17_Node000010_Node000016" title=" " alt="" coords="1330,234,1388,283,1383,282,1328,239"/>
-<area shape="rect" id="Node000017" href="$DSPCoreTests__Transfer_8cpp.html" title=" " alt="" coords="1535,283,1730,328"/>
-<area shape="poly" id="edge18_Node000010_Node000017" title=" " alt="" coords="1365,229,1556,283,1550,283,1364,234"/>
-<area shape="rect" id="Node000018" href="$DSPCoreTests__VCF_8cpp.html" title=" " alt="" coords="1755,283,1950,328"/>
-<area shape="poly" id="edge19_Node000010_Node000018" title=" " alt="" coords="1383,228,1411,233,1577,257,1742,281,1757,286,1751,285,1741,286,1576,262,1411,238,1382,233"/>
-<area shape="rect" id="Node000019" href="$DSPCoreTests__Voice_8cpp.html" title=" " alt="" coords="1975,283,2170,328"/>
-<area shape="poly" id="edge20_Node000010_Node000019" title=" " alt="" coords="1379,228,1411,233,1566,250,1686,257,1807,264,1962,281,1977,285,1971,285,1961,286,1807,269,1686,262,1565,255,1411,238,1379,233"/>
-<area shape="rect" id="Node000020" href="$TestCompat_8cpp.html" title=" " alt="" coords="2194,292,2404,320"/>
-<area shape="poly" id="edge21_Node000010_Node000020" title=" " alt="" coords="1378,228,1411,233,1528,245,1627,253,1796,257,1966,262,2065,269,2182,281,2236,291,2231,291,2181,286,2064,274,1965,267,1796,263,1627,258,1528,251,1411,238,1378,233"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="736,133,503,159,229,193,181,201,179,196,228,188,503,153,741,131"/>
+<area shape="rect" id="Node000004" href="$SynthEngine__Midi_8cpp.html" title=" " alt="" coords="240,191,424,235"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="751,138,437,193,425,195,424,190,436,188,755,136"/>
+<area shape="rect" id="Node000005" href="$SynthEngine__ModSeq_8cpp.html" title=" " alt="" coords="448,191,632,235"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="795,138,616,193,615,187,790,139"/>
+<area shape="rect" id="Node000006" href="$SynthEngine__ProcessBlock_8cpp.html" title=" " alt="" coords="656,191,840,235"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="828,143,774,192,772,188,824,145"/>
+<area shape="rect" id="Node000007" href="$SynthEngine__TimbreParams_8cpp.html" title=" " alt="" coords="864,191,1048,235"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="879,142,934,191,929,190,878,147"/>
+<area shape="rect" id="Node000008" href="$SynthEngine__UpdateParams_8cpp.html" title=" " alt="" coords="1072,191,1256,235"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="912,136,1092,190,1087,190,912,142"/>
+<area shape="rect" id="Node000009" href="$ABDMS2000PluginAdapter_8h.html" title=" " alt="" coords="1281,191,1514,235"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="947,135,1283,192,1278,193,946,140"/>
+<area shape="rect" id="Node000010" href="$ABDMS2000PluginAdapter_8cpp.html" title=" " alt="" coords="1152,283,1385,328"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1357,243,1300,285,1298,280,1352,245"/>
+<area shape="rect" id="Node000011" href="$ABDMS2000PluginAdapter__Events_8cpp.html" title=" " alt="" coords="1409,283,1642,328"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="1441,242,1498,284,1493,282,1440,247"/>
+<area shape="rect" id="Node000014" href="$WasmBridge_8cpp.html" title=" " alt="" coords="1538,199,1761,227"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1930,138,1700,201,1699,196,1925,139"/>
+<area shape="rect" id="Node000015" href="$WasmBridge__Exports_8cpp.html" title=" " alt="" coords="1785,191,1981,235"/>
+<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="1968,143,1910,193,1908,188,1963,145"/>
+<area shape="rect" id="Node000016" href="$WasmEngine__ModParam_8cpp.html" title=" " alt="" coords="2004,191,2202,235"/>
+<area shape="poly" id="edge15_Node000013_Node000016" title=" " alt="" coords="2021,141,2079,191,2074,189,2019,147"/>
+<area shape="rect" id="Node000017" href="$WasmEngine__ModSeq_8cpp.html" title=" " alt="" coords="2226,191,2423,235"/>
+<area shape="poly" id="edge16_Node000013_Node000017" title=" " alt="" coords="2055,136,2247,190,2242,190,2055,141"/>
+<area shape="rect" id="Node000018" href="$WasmEngine__SetParam_8cpp.html" title=" " alt="" coords="2447,191,2644,235"/>
+<area shape="poly" id="edge17_Node000013_Node000018" title=" " alt="" coords="2098,134,2435,188,2449,193,2444,193,2435,193,2097,140"/>
 </map>

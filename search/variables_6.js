@@ -7,7 +7,7 @@ var searchData=
   ['gatesmoothcoeff_5f_4',['gateSmoothCoeff_',['../classABDMS2000_1_1Voice.html#ae101af14fd876d68b7d151b2f9d95957',1,'ABDMS2000::Voice']]],
   ['glide_5f_5',['glide_',['../classABDMS2000_1_1Voice.html#ae6dabbcc09f941d887e1b865e6a151ca',1,'ABDMS2000::Voice']]],
   ['glidetimesec_5f_6',['glideTimeSec_',['../classABDMS2000_1_1VoiceManager.html#a8388491f75fa9cf214b3726dcc20a414',1,'ABDMS2000::VoiceManager']]],
-  ['global_5fflags_7',['GLOBAL_FLAGS',['../structABDMS2000_1_1MS2000HardwareProgram.html#acfec17ff1b89e046a937627d12c46daa',1,'ABDMS2000::MS2000HardwareProgram']]],
+  ['global_5fflags_7',['GLOBAL_FLAGS',['../structABDMS2000_1_1MS2000HardwareProgramLayout.html#aa937967395215ab53a0634df23f45ab2',1,'ABDMS2000::MS2000HardwareProgramLayout']]],
   ['globaltimecounter_5f_8',['globalTimeCounter_',['../classABDMS2000_1_1VoiceManager.html#a44332aeb85cbe72e475dfb8de6dec7ce',1,'ABDMS2000::VoiceManager']]],
   ['group_9',['group',['../structABDMS2000_1_1ParameterMeta.html#a688024b50dfa65943a5cf0b54528c7e0',1,'ABDMS2000::ParameterMeta::group'],['../structconversion_1_1ParameterMeta.html#a688024b50dfa65943a5cf0b54528c7e0',1,'conversion::ParameterMeta::group']]]
 ];

@@ -1,8 +1,12 @@
 var searchData=
 [
-  ['factorypreset_0',['FactoryPreset',['../structABDMS2000_1_1FactoryPreset.html',1,'ABDMS2000']]],
-  ['fakebridgehost_1',['FakeBridgeHost',['../classABDMS2000_1_1Tests_1_1FakeBridgeHost.html',1,'ABDMS2000::Tests']]],
-  ['field_2',['Field',['../structABDMS2000_1_1MS2000HardwareProgram_1_1Field.html',1,'ABDMS2000::MS2000HardwareProgram']]],
-  ['filterresonancecomp_3',['FilterResonanceComp',['../classABDMS2000_1_1FilterResonanceComp.html',1,'ABDMS2000']]],
-  ['formantbpf_4',['FormantBPF',['../structABDMS2000_1_1VoxWaveOscillator_1_1FormantBPF.html',1,'ABDMS2000::VoxWaveOscillator']]]
+  ['hardwarechorusflanger_0',['HardwareChorusFlanger',['../classABDMS2000_1_1HardwareEffects_1_1HardwareChorusFlanger.html',1,'ABDMS2000::HardwareEffects']]],
+  ['hardwaredelay_1',['HardwareDelay',['../classABDMS2000_1_1HardwareEffects_1_1HardwareDelay.html',1,'ABDMS2000::HardwareEffects']]],
+  ['hardwareensemble_2',['HardwareEnsemble',['../classABDMS2000_1_1HardwareEffects_1_1HardwareEnsemble.html',1,'ABDMS2000::HardwareEffects']]],
+  ['hardwarefiltermodecoeffs_3',['HardwareFilterModeCoeffs',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html',1,'ABDMS2000::FirmwareTables']]],
+  ['hardwarefilterresonancecoeffs_4',['HardwareFilterResonanceCoeffs',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs.html',1,'ABDMS2000::FirmwareTables']]],
+  ['hardwarephaser_5',['HardwarePhaser',['../classABDMS2000_1_1HardwareEffects_1_1HardwarePhaser.html',1,'ABDMS2000::HardwareEffects']]],
+  ['hardwaretwobandeq_6',['HardwareTwoBandEQ',['../classABDMS2000_1_1HardwareEffects_1_1HardwareTwoBandEQ.html',1,'ABDMS2000::HardwareEffects']]],
+  ['hardwarevoicedistortion_7',['HardwareVoiceDistortion',['../classABDMS2000_1_1HardwareEffects_1_1HardwareVoiceDistortion.html',1,'ABDMS2000::HardwareEffects']]],
+  ['hardwarevoiceoutputfiltercoeffs_8',['HardwareVoiceOutputFilterCoeffs',['../structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html',1,'ABDMS2000::FirmwareTables']]]
 ];

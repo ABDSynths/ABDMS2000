@@ -1,7 +1,21 @@
 <map id="Source/DSP/Oscillators/MS2000HardwareDWGSData.h" name="Source/DSP/Oscillators/MS2000HardwareDWGSData.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,230,50"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="38,98,107,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,49,89,86,85,83,103,52"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="132,98,197,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="131,48,152,85,146,84,128,53"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="734,5,959,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,75,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="731,34,446,55,270,74,91,100,90,95,269,69,445,50,736,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="99,98,165,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="731,35,484,58,333,76,180,101,179,95,333,71,483,53,737,34"/>
+<area shape="rect" id="Node000004" href="$MS2000HardwareDWGSData__01_8h.html" title=" " alt="" coords="189,98,432,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="737,46,412,98,411,92,732,46"/>
+<area shape="rect" id="Node000005" href="$MS2000HardwareDWGSData__02_8h.html" title=" " alt="" coords="457,98,700,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="778,50,636,96,635,90,773,51"/>
+<area shape="rect" id="Node000006" href="$MS2000HardwareDWGSData__03_8h.html" title=" " alt="" coords="725,98,968,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="849,49,849,84,845,81,845,52"/>
+<area shape="rect" id="Node000007" href="$MS2000HardwareDWGSData__04_8h.html" title=" " alt="" coords="993,98,1236,126"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="918,48,1060,93,1055,93,917,53"/>
+<area shape="rect" id="Node000008" href="$MS2000HardwareDWGSData__05_8h.html" title=" " alt="" coords="1261,98,1504,126"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="959,43,1284,95,1279,95,959,49"/>
+<area shape="rect" id="Node000009" href="$MS2000HardwareDWGSData__06_8h.html" title=" " alt="" coords="1529,98,1772,126"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="959,38,1516,96,1511,97,959,43"/>
+<area shape="rect" id="Node000010" href="$MS2000HardwareDWGSData__07_8h.html" title=" " alt="" coords="1797,98,2040,126"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="959,34,1784,97,1779,99,959,39"/>
 </map>

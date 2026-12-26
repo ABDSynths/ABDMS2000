@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['joinworker_0',['joinWorker',['../classABDMS2000_1_1MS2000IplUpdater.html#a98734fa00c4eb7dc02c8744b74b2b01f',1,'ABDMS2000::MS2000IplUpdater']]]
+  ['jsonescape_0',['jsonEscape',['../namespaceABDMS2000_1_1Plugin.html#a47c57d34fd733fe04acd558a30ca8529',1,'ABDMS2000::Plugin']]]
 ];

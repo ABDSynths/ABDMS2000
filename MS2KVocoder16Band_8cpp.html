@@ -96,6 +96,7 @@ $(function(){initNavTree('MS2KVocoder16Band_8cpp.html','',''); });
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &quot;<a class="el" href="DSPUtils_8h_source.html">../Common/DSPUtils.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="HardwareConstants_8h_source.html">HardwareConstants.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MS2KVocoder16Band__Internal_8h_source.html">MS2KVocoder16Band_Internal.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Gráfico de dependencias incluidas en MS2KVocoder16Band.cpp:</div>
 <div class="dyncontent">
@@ -105,55 +106,7 @@ Gráfico de dependencias incluidas en MS2KVocoder16Band.cpp:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Espacios de nombres</h2></td></tr>
 <tr class="memitem:ABDMS2000" id="r_ABDMS2000"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceABDMS2000.html">ABDMS2000</a></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
-defines</h2></td></tr>
-<tr class="memitem:ab533367c74236fb512b34c7cb9567a14" id="r_ab533367c74236fb512b34c7cb9567a14"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab533367c74236fb512b34c7cb9567a14">PROCESS_VOCODER_BAND</a>(idx)</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
-Variables</h2></td></tr>
-<tr class="memitem:a9fd219e360f735844cb28038a0e5b4cf" id="r_a9fd219e360f735844cb28038a0e5b4cf"><td class="memItemLeft" align="right" valign="top">static const float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceABDMS2000.html#a9fd219e360f735844cb28038a0e5b4cf">ABDMS2000::kMS2000VocoderFreqs</a> [16]</td></tr>
 </table>
-<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
-<a id="ab533367c74236fb512b34c7cb9567a14" name="ab533367c74236fb512b34c7cb9567a14"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab533367c74236fb512b34c7cb9567a14">&#9670;&#160;</a></span>PROCESS_VOCODER_BAND</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define PROCESS_VOCODER_BAND</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>idx</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Valor:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span>                                                                                                                 \</div>
-<div class="line">    {                                                                                                                  \</div>
-<div class="line">        <span class="keywordtype">float</span> vEnv = 0.0f;                                                                                             \</div>
-<div class="line">        if (holdActive)                                                                                                \</div>
-<div class="line">        {                                                                                                              \</div>
-<div class="line">            vEnv = frozenEnvs_[idx];                                                                                   \</div>
-<div class="line">        }                                                                                                              \</div>
-<div class="line">        <span class="keywordflow">else</span>                                                                                                           \</div>
-<div class="line">        {                                                                                                              \</div>
-<div class="line">            <span class="keywordtype">float</span> fMod = analysisFilters2_[idx].process(analysisFilters_[idx].process(effectiveMod));                  \</div>
-<div class="line">            vEnv = followers_[idx].process(fMod);                                                                      \</div>
-<div class="line">            if (vEnv &lt; gateFloor)                                                                                      \</div>
-<div class="line">                vEnv = 0.0f;                                                                                           \</div>
-<div class="line">            if (vEnv &gt; 0.001f)                                                                                         \</div>
-<div class="line">                frozenEnvs_[idx] = vEnv;                                                                               \</div>
-<div class="line">        }                                                                                                              \</div>
-<div class="line">        <span class="keywordtype">float</span> fCar = synthesisFilters2_[idx].process(synthesisFilters_[idx].process(carrierSample));                   \</div>
-<div class="line">        <span class="keywordtype">float</span> bAudio = fCar * vEnv * bandLevels_[idx] * bandGainMult;                                                  \</div>
-<div class="line">        <span class="keywordtype">float</span> pNorm = bandPans_[idx];                                                                                  \</div>
-<div class="line">        leftAcc += bAudio * (1.0f - pNorm);                                                                            \</div>
-<div class="line">        rightAcc += bAudio * pNorm;                                                                                    \</div>
-<div class="line">    } <span class="keywordflow">while</span> (0)</div>
-</div><!-- fragment -->
-</div>
-</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">

@@ -92,7 +92,7 @@ $(function(){initNavTree('structABDMS2000_1_1MS2000ProgramData.html','','structA
 </div><!--header-->
 <div class="contents">
 
-<p>Programa <b>propio</b> del plugin (el sistema <span class="tt">native</span> que declara el contrato del host, ver <span class="tt"><a class="el" href="HostModelId_8gen_8h.html">Source/Plugin/HostModelId.gen.h</a></span>): bloque de 384 B con codificación dirigida por el <span class="tt"><a class="el" href="classABDMS2000_1_1ParameterRegistry.html">ParameterRegistry</a></span>.  
+<p>Programa propio del plugin (sistema <span class="tt">native</span> del contrato del host): bloque de 384 B con codificación dirigida por <span class="tt"><a class="el" href="classABDMS2000_1_1ParameterRegistry.html">ParameterRegistry</a></span>.  
  <a href="#details">Más...</a></p>
 
 <p><code>#include &lt;<a class="el" href="MS2000ProgramData_8h_source.html">MS2000ProgramData.h</a>&gt;</code></p>
@@ -101,6 +101,12 @@ $(function(){initNavTree('structABDMS2000_1_1MS2000ProgramData.html','','structA
 Métodos públicos</h2></td></tr>
 <tr class="memitem:ad5a40ebb1e32f57b7c35ce29d0ae2091" id="r_ad5a40ebb1e32f57b7c35ce29d0ae2091"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5a40ebb1e32f57b7c35ce29d0ae2091">MS2000ProgramData</a> ()</td></tr>
 <tr class="memitem:a73eee242aa1b7e5db70922c97f2a3ecb" id="r_a73eee242aa1b7e5db70922c97f2a3ecb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73eee242aa1b7e5db70922c97f2a3ecb">reset</a> ()</td></tr>
+<tr class="memitem:a0ceff980804a6fb70e9316748295a698" id="r_a0ceff980804a6fb70e9316748295a698"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ceff980804a6fb70e9316748295a698">setName</a> (const std::string &amp;newName)</td></tr>
+<tr class="memitem:a67b76be93c11e5b0dd0fa67265895579" id="r_a67b76be93c11e5b0dd0fa67265895579"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67b76be93c11e5b0dd0fa67265895579">getName</a> () const</td></tr>
+<tr class="memitem:af0945d9d32dad2c1dfd1110d4a9db1e1" id="r_af0945d9d32dad2c1dfd1110d4a9db1e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0945d9d32dad2c1dfd1110d4a9db1e1">setParam</a> (const char *id, float value)</td></tr>
+<tr class="memitem:af05184b34ebd775c6ba467d638e5866d" id="r_af05184b34ebd775c6ba467d638e5866d"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af05184b34ebd775c6ba467d638e5866d">validate</a> () const</td></tr>
+<tr class="memitem:a3febdd46b4a9ed7b69d160af8d8c5ae8" id="r_a3febdd46b4a9ed7b69d160af8d8c5ae8"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3febdd46b4a9ed7b69d160af8d8c5ae8">getVoiceModeName</a> () const</td></tr>
+<tr class="memitem:a17804d7c6bb0ef707ba298b7a2a8a575" id="r_a17804d7c6bb0ef707ba298b7a2a8a575"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17804d7c6bb0ef707ba298b7a2a8a575">toHexDump</a> (size_t bytesPerLine=16) const</td></tr>
 <tr class="memitem:a8abcb8ca6dc7edbb108fac75a43c58dc" id="r_a8abcb8ca6dc7edbb108fac75a43c58dc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8abcb8ca6dc7edbb108fac75a43c58dc">getTempoBPM</a> () const noexcept</td></tr>
 <tr class="memitem:ad275ef91c9d1d69bca1f0be97b46c36f" id="r_ad275ef91c9d1d69bca1f0be97b46c36f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad275ef91c9d1d69bca1f0be97b46c36f">setTempoBPM</a> (int bpm) noexcept</td></tr>
 <tr class="memitem:a6cad84b9f74c05e6caa65847cee74d56" id="r_a6cad84b9f74c05e6caa65847cee74d56"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cad84b9f74c05e6caa65847cee74d56">getArpTarget</a> () const noexcept</td></tr>
@@ -111,22 +117,16 @@ Métodos públicos</h2></td></tr>
 <tr class="memitem:a8920881a882052dedeaf5fcac268711a" id="r_a8920881a882052dedeaf5fcac268711a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8920881a882052dedeaf5fcac268711a">setDelayTempoSync</a> (bool sync) noexcept</td></tr>
 <tr class="memitem:abb42397c86b063027bfccb756e0fe6f2" id="r_abb42397c86b063027bfccb756e0fe6f2"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb42397c86b063027bfccb756e0fe6f2">getDelaySyncNote</a> () const noexcept</td></tr>
 <tr class="memitem:a5b8caf85f7c96b39606d0e5f1593560a" id="r_a5b8caf85f7c96b39606d0e5f1593560a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b8caf85f7c96b39606d0e5f1593560a">setDelaySyncNote</a> (uint8_t noteIdx) noexcept</td></tr>
-<tr class="memitem:a0ceff980804a6fb70e9316748295a698" id="r_a0ceff980804a6fb70e9316748295a698"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ceff980804a6fb70e9316748295a698">setName</a> (const std::string &amp;newName)</td></tr>
-<tr class="memitem:a67b76be93c11e5b0dd0fa67265895579" id="r_a67b76be93c11e5b0dd0fa67265895579"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67b76be93c11e5b0dd0fa67265895579">getName</a> () const</td></tr>
 <tr class="memitem:a67875b256cc891ca86480bbf0c5f5e81" id="r_a67875b256cc891ca86480bbf0c5f5e81"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67875b256cc891ca86480bbf0c5f5e81">getByte</a> (uint8_t offset) const</td></tr>
 <tr class="memitem:a29e8b277f1e63ba02fbdedb58246eee4" id="r_a29e8b277f1e63ba02fbdedb58246eee4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29e8b277f1e63ba02fbdedb58246eee4">setByte</a> (uint8_t offset, uint8_t value)</td></tr>
-<tr class="memitem:af0945d9d32dad2c1dfd1110d4a9db1e1" id="r_af0945d9d32dad2c1dfd1110d4a9db1e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0945d9d32dad2c1dfd1110d4a9db1e1">setParam</a> (const char *id, float value)</td></tr>
 <tr class="memitem:a3aceac4afb42b2c7b95461b6212416bc" id="r_a3aceac4afb42b2c7b95461b6212416bc"><td class="memTemplParams" colspan="2">template&lt;typename Fn&gt; </td></tr>
 <tr class="memitem:a3aceac4afb42b2c7b95461b6212416bc template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3aceac4afb42b2c7b95461b6212416bc">forEachParameterValue</a> (Fn &amp;&amp;callback) const</td></tr>
 <tr class="memitem:ace72189ad19befc3d5ae438f22378132" id="r_ace72189ad19befc3d5ae438f22378132"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace72189ad19befc3d5ae438f22378132">unpackFromSysexPayload</a> (const uint8_t *payload, size_t payloadLen)</td></tr>
 <tr class="memitem:a5fe5c995757418d0e4eb3a499740d3da" id="r_a5fe5c995757418d0e4eb3a499740d3da"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5fe5c995757418d0e4eb3a499740d3da">packToSysexPayload</a> (std::vector&lt; uint8_t &gt; &amp;outPayload) const</td></tr>
-<tr class="memitem:af05184b34ebd775c6ba467d638e5866d" id="r_af05184b34ebd775c6ba467d638e5866d"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af05184b34ebd775c6ba467d638e5866d">validate</a> () const</td></tr>
-<tr class="memitem:a3febdd46b4a9ed7b69d160af8d8c5ae8" id="r_a3febdd46b4a9ed7b69d160af8d8c5ae8"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3febdd46b4a9ed7b69d160af8d8c5ae8">getVoiceModeName</a> () const</td></tr>
-<tr class="memitem:a17804d7c6bb0ef707ba298b7a2a8a575" id="r_a17804d7c6bb0ef707ba298b7a2a8a575"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17804d7c6bb0ef707ba298b7a2a8a575">toHexDump</a> (size_t bytesPerLine=16) const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Métodos públicos estáticos</h2></td></tr>
-<tr class="memitem:a540fdf9c488984dac63fe507c8984954" id="r_a540fdf9c488984dac63fe507c8984954"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a540fdf9c488984dac63fe507c8984954">getStorageOffsetById</a> (const char *id) noexcept</td></tr>
+<tr class="memitem:a70d66bd06e03745fe37b696bba621feb" id="r_a70d66bd06e03745fe37b696bba621feb"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70d66bd06e03745fe37b696bba621feb">getStorageOffsetById</a> (const char *id) noexcept</td></tr>
 <tr class="memitem:a018782833681ebe1782f9145d6a9735a" id="r_a018782833681ebe1782f9145d6a9735a"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a018782833681ebe1782f9145d6a9735a">isVoiceByteParam</a> (const char *id) noexcept</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -150,11 +150,7 @@ Atributos públicos estáticos</h2></td></tr>
 <tr class="memitem:aa78a7b1c96a1284cb23a83803732177f" id="r_aa78a7b1c96a1284cb23a83803732177f"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa78a7b1c96a1284cb23a83803732177f">DELAY_SYNC_NOTE_OFFSET</a> = 0x175</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
-<div class="textblock"><p>Programa <b>propio</b> del plugin (el sistema <span class="tt">native</span> que declara el contrato del host, ver <span class="tt"><a class="el" href="HostModelId_8gen_8h.html">Source/Plugin/HostModelId.gen.h</a></span>): bloque de 384 B con codificación dirigida por el <span class="tt"><a class="el" href="classABDMS2000_1_1ParameterRegistry.html">ParameterRegistry</a></span>. </p>
-<p>Byte Layout (384 bytes — v2): [0x00..0x0B] Program Name (12 bytes, ASCII) [0x0C] <a class="el" href="classABDMS2000_1_1Voice.html" title="Voz sintetizadora individual en la arquitectura de 4 voces.">Voice</a> Mode byte (packed: voiceMode | unisonDetune | portamentoTime | portamentoOn) [0x0D] Reserved [0x0E..0x10A] Parámetros — byte dirigido por el <span class="tt">sysexOffset</span> del registro (1 byte por parámetro marcado <span class="tt">sysex != false</span>, hoy 253). Cubre Timbre 1 <b>y Timbre 2</b>, velocidades, escala/split y los pasos del mod sequence. [0x10B..0x17F] Reservado</p>
-<p>La v1 (128 B) solo cabía Timbre 1 + voz: los 30 parámetros marcados <span class="tt">sysex: false</span> (vocoder entero, <span class="tt">modSeqOn/Type</span>, <span class="tt">unisonSpread</span>, <span class="tt">masterVolume</span>…) ya se perdían, y Timbre 2 ni existía. La v2 es el mismo layout al principio, así que <b>un bloque v1 se sigue leyendo</b> (<span class="tt"><a class="el" href="#ace72189ad19befc3d5ae438f22378132">unpackFromSysexPayload</a></span> rellena con ceros el resto). El bloque es opaco para el ABD Bank Manager: el tamaño no viaja en el contrato, solo en la carga útil base64.</p>
-<p>Conversion between 8-bit rawData and APVTS is fully automatic: it iterates <a class="el" href="classABDMS2000_1_1ParameterRegistry.html#ac8e7ae1ae111382cc821974b1a0ff3e9">ParameterRegistry::getAllParameters()</a> and reads/writes bytes at the sysexOffset position for each parameter that has a valid offset.</p>
-<p>Special-case signed parameters (bias = 64) are hardcoded in the registry via their min/max ranges and handled by a small lookup set. </p>
+<div class="textblock"><p>Programa propio del plugin (sistema <span class="tt">native</span> del contrato del host): bloque de 384 B con codificación dirigida por <span class="tt"><a class="el" href="classABDMS2000_1_1ParameterRegistry.html">ParameterRegistry</a></span>. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentación de constructores y destructores</h2>
 <a id="ad5a40ebb1e32f57b7c35ce29d0ae2091" name="ad5a40ebb1e32f57b7c35ce29d0ae2091"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad5a40ebb1e32f57b7c35ce29d0ae2091">&#9670;&#160;</a></span>MS2000ProgramData()</h2>
@@ -189,9 +185,6 @@ Atributos públicos estáticos</h2></td></tr>
 <div class="memproto">
 <div class="memtemplate">
 template&lt;typename Fn&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void ABDMS2000::MS2000ProgramData::forEachParameterValue </td>
@@ -200,11 +193,6 @@ template&lt;typename Fn&gt; </div>
           <td> const</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
@@ -281,7 +269,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Read a raw byte at the given sysexOffset position. </p>
 
 </div>
 </div>
@@ -360,8 +347,8 @@ template&lt;typename Fn&gt; </div>
 
 </div>
 </div>
-<a id="a540fdf9c488984dac63fe507c8984954" name="a540fdf9c488984dac63fe507c8984954"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a540fdf9c488984dac63fe507c8984954">&#9670;&#160;</a></span>getStorageOffsetById()</h2>
+<a id="a70d66bd06e03745fe37b696bba621feb" name="a70d66bd06e03745fe37b696bba621feb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70d66bd06e03745fe37b696bba621feb">&#9670;&#160;</a></span>getStorageOffsetById()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -432,7 +419,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Returns the voice mode name from the raw voice byte. </p>
 
 </div>
 </div>
@@ -483,7 +469,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Packs this 128-byte rawData buffer into a 7-bit SysEx payload. </p><dl class="section return"><dt>Devuelve</dt><dd>true on success. </dd></dl>
 
 </div>
 </div>
@@ -509,7 +494,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Resets to the canonical "Init Synth" state. </p>
 
 </div>
 </div>
@@ -589,7 +573,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Write a raw byte at the given sysexOffset position. </p>
 
 </div>
 </div>
@@ -694,7 +677,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Convenient parameter setter by ID </p>
 
 </div>
 </div>
@@ -745,7 +727,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Formats the 128-byte raw data as a 2-column hex + ASCII dump string. </p>
 
 </div>
 </div>
@@ -775,7 +756,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Unpacks a 7-bit encoded SysEx payload into this 128-byte rawData buffer. </p><dl class="section return"><dt>Devuelve</dt><dd>true on success. </dd></dl>
 
 </div>
 </div>
@@ -801,7 +781,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Validates a raw 128-byte buffer as a Korg MS2000 Program Data block. </p><dl class="section return"><dt>Devuelve</dt><dd>empty string on success, error description on failure. </dd></dl>
 
 </div>
 </div>
@@ -1081,7 +1060,6 @@ template&lt;typename Fn&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Bloque de la v1 (solo Timbre 1 + voz). Se sigue leyendo; se escribe en v2. </p>
 
 </div>
 </div>
@@ -1107,8 +1085,9 @@ template&lt;typename Fn&gt; </div>
 
 </div>
 </div>
-<hr/>La documentación de esta estructura está generada del siguiente archivo:<ul>
+<hr/>La documentación de esta estructura está generada de los siguientes archivos:<ul>
 <li>Source/MIDI/<a class="el" href="MS2000ProgramData_8h_source.html">MS2000ProgramData.h</a></li>
+<li>Source/MIDI/<a class="el" href="MS2000ProgramData__Impl_8h_source.html">MS2000ProgramData_Impl.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

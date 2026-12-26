@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['bytes_0',['Bytes',['../namespaceABDMS2000_1_1ms2kipl.html#a061d5b6914885b1b04bdc57497e8b02a',1,'ABDMS2000::ms2kipl']]]
+  ['delayfx_0',['DelayFX',['../namespaceABDMS2000.html#ab540a80c411d11fa7b12a328065a2bdb',1,'ABDMS2000']]]
 ];

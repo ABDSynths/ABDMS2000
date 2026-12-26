@@ -1,21 +1,23 @@
 <map id="Source/DSP/Vocoder/MS2KVocoder16Band.cpp" name="Source/DSP/Vocoder/MS2KVocoder16Band.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="483,5,673,50"/>
-<area shape="rect" id="Node000002" href="$MS2KVocoder16Band_8h.html" title=" " alt="" coords="492,98,664,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="580,48,580,84,576,81,576,53"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="611,5,801,50"/>
+<area shape="rect" id="Node000002" href="$MS2KVocoder16Band_8h.html" title=" " alt="" coords="526,98,697,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="683,49,639,90,637,85,679,52"/>
 <area shape="rect" id="Node000007" title=" " alt="" coords="460,249,544,277"/>
-<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="480,43,421,61,357,87,326,104,298,124,272,148,251,175,243,198,249,216,268,230,296,242,370,255,447,262,441,262,369,260,295,247,265,235,245,219,237,198,246,172,268,144,294,120,323,100,355,82,420,56,485,41"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="608,46,510,70,401,99,308,135,273,154,251,175,241,198,247,215,266,229,294,240,369,254,447,261,442,261,368,259,293,245,263,234,243,218,236,197,246,172,270,150,305,130,400,94,508,65,613,45"/>
 <area shape="rect" id="Node000008" title=" " alt="" coords="623,249,685,277"/>
-<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="621,48,656,70,691,98,723,132,746,173,750,188,746,203,726,227,700,245,698,240,722,223,741,200,744,188,741,175,719,135,687,101,653,74,620,53"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="721,48,738,80,751,119,756,162,753,183,746,203,726,227,700,245,698,240,722,223,741,200,748,181,751,162,746,121,733,82,718,53"/>
 <area shape="rect" id="Node000009" href="$DSPUtils_8h.html" title=" " alt="" coords="806,98,971,126"/>
-<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="661,48,827,93,821,94,660,53"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="755,48,848,91,843,91,754,53"/>
 <area shape="rect" id="Node000011" href="$HardwareConstants_8h.html" title=" " alt="" coords="24,98,185,126"/>
-<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="481,48,196,97,195,92,483,43"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="610,45,201,100,200,95,611,39"/>
+<area shape="rect" id="Node000013" href="$MS2KVocoder16Band__Internal_8h.html" title=" " alt="" coords="994,98,1223,126"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="802,46,1032,94,1027,95,801,51"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="676,174,731,201"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="601,124,671,166,666,166,600,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="629,124,678,164,673,164,627,129"/>
 <area shape="rect" id="Node000004" href="$NoiseGenerator_8h.html" title=" " alt="" coords="260,174,480,201"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="543,125,422,171,420,166,538,127"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="571,126,429,171,427,166,566,127"/>
 <area shape="rect" id="Node000006" href="$EnvelopeFollower_8h.html" title=" " alt="" coords="504,174,652,201"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="580,124,580,160,576,156,576,128"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="608,125,592,162,588,158,603,128"/>
 <area shape="rect" id="Node000005" title=" " alt="" coords="239,249,304,277"/>
 <area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="355,201,302,242,300,238,350,203"/>
 <area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="567,201,527,241,525,236,562,203"/>

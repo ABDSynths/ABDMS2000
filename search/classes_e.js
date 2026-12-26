@@ -1,6 +1,11 @@
 var searchData=
 [
-  ['rapidsweeptests_0',['RapidSweepTests',['../classABDMS2000_1_1Tests_1_1RapidSweepTests.html',1,'ABDMS2000::Tests']]],
-  ['result_1',['Result',['../structABDMS2000_1_1ms2kipl_1_1Result.html',1,'ABDMS2000::ms2kipl']]],
-  ['resultado_2',['Resultado',['../structABDMS2000_1_1Tests_1_1Resultado.html',1,'ABDMS2000::Tests']]]
+  ['vaoscillator_0',['VAOscillator',['../classABDMS2000_1_1VAOscillator.html',1,'ABDMS2000']]],
+  ['virtualpatchmatrix_1',['VirtualPatchMatrix',['../classABDMS2000_1_1VirtualPatchMatrix.html',1,'ABDMS2000']]],
+  ['voice_2',['Voice',['../classABDMS2000_1_1Voice.html',1,'ABDMS2000']]],
+  ['voicemanager_3',['VoiceManager',['../classABDMS2000_1_1VoiceManager.html',1,'ABDMS2000']]],
+  ['voiceparameters_4',['VoiceParameters',['../structABDMS2000_1_1VoiceParameters.html',1,'ABDMS2000']]],
+  ['voiceslotstate_5',['VoiceSlotState',['../structABDMS2000_1_1VoiceSlotState.html',1,'ABDMS2000']]],
+  ['vowelformants_6',['VowelFormants',['../structABDMS2000_1_1VowelFormants.html',1,'ABDMS2000']]],
+  ['voxwaveoscillator_7',['VoxWaveOscillator',['../classABDMS2000_1_1VoxWaveOscillator.html',1,'ABDMS2000']]]
 ];

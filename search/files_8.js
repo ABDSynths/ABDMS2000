@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['korg_5fms2000_5fmenu_5fmap_2emd_0',['korg_ms2000_menu_map.md',['../korg__ms2000__menu__map_8md.html',1,'']]],
-  ['korgchannel_2egen_2eh_1',['KorgChannel.gen.h',['../KorgChannel_8gen_8h.html',1,'']]]
+  ['lcdmenuformatter_2eh_0',['LCDMenuFormatter.h',['../LCDMenuFormatter_8h.html',1,'']]],
+  ['lcdmenuformatter_5fmodfx_2eh_1',['LCDMenuFormatter_ModFx.h',['../LCDMenuFormatter__ModFx_8h.html',1,'']]],
+  ['lcdmenuformatter_5ftone_2eh_2',['LCDMenuFormatter_Tone.h',['../LCDMenuFormatter__Tone_8h.html',1,'']]],
+  ['lfo_2eh_3',['LFO.h',['../LFO_8h.html',1,'']]]
 ];
