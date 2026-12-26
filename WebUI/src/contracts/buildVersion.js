@@ -2,9 +2,9 @@
 
 export const BUILD_INFO = Object.freeze({
   version: "1.0.0",
-  buildNumber: "2026.12.25.2017",
-  buildStamp: "2026.12.25.2017/Brepro",
-  sourceHash: "c26f89eb26a614840a6bf3efc56662234894ed832f8342dc5f6dbe3583722722",
+  buildNumber: "2026.12.26.0158",
+  buildStamp: "2026.12.26.0158/Brepro",
+  sourceHash: "9126ebecfff27760765e1bb4db18cead12c7b12fab66983b45d74e044102e26d",
   productName: "ABDMS2000",
   manufacturer: "ajabadia"
 });

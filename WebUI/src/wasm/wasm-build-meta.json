@@ -3,6 +3,6 @@
   "productId": "abdms2000",
   "wasmFile": "WebUI/src/wasm/ms2000_dsp.wasm",
   "wasmSha256": "c517e5ef3017ae97786d444d0f7c8305ffd05319ede5ca4ba7a183483d674bfa",
-  "dspSourcesSha256": "3026d87f6f3c6d936e5756638696fe620915c8c1af782387c376f6b73cb17439",
-  "sharedCommit": "eec85a43"
+  "dspSourcesSha256": "10e21e79a87ab6eab2f714cef7237db30ddf6ddc96151bc274886f25a9d616b5",
+  "sharedCommit": "9b622e11"
 }
