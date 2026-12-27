@@ -44,7 +44,7 @@
 
 ```text
 ABDMS2000/
-├── CMakeLists.txt                    # Configuración principal de build (JUCE 8 + C++20)
+├── CMakeLists.txt                    # Configuración principal de build (0 % JUCE + C++20, ABDShared::PluginWrapper)
 ├── build.bat                         # Script de compilación Standalone + VST3
 ├── ROADMAP.md                        # Seguimiento y validación de fases 0 a 9
 ├── implementation_plan.md            # Especificación técnica exhaustiva
@@ -79,16 +79,15 @@ ABDMS2000/
 │   │   └── MS2000SysExExporter.h     # Exportador de archivos .syx para hardware físico
 │   │
 │   ├── State/                        # Estado, Parches y Presets
-│   │   ├── ParameterRegistry.gen.h   # Árbol canónico APVTS generado automáticamente
+│   │   ├── ParameterRegistry.gen.h   # Registro canónico CDD generado automáticamente
 │   │   ├── MS2000PatchBuilder.h      # Inicializador "Init Synth" y Randomizador Acotado
 │   │   ├── MS2000FactoryBank.h       # Banco de presets de fábrica grabado en binario
 │   │   └── LCDMenuFormatter.h        # Motor de texto para pantalla LCD 16x2
 │   │
-│   ├── Plugin/                       # Wrappers de Plugin e Interfaz Gráfica
-│   │   ├── PluginProcessor.h / .cpp  # Implementación AudioProcessor y getState/setState
-│   │   ├── PluginEditor.h / .cpp     # Contenedor WebView2 y componentes nativos
-│   │   ├── PluginEditor_ResourceProvider.h / .cpp  # Servidor de recursos embebidos y disco
-│   │   └── BridgeActions.h / .cpp    # Handlers IPC entre JavaScript y C++
+│   ├── Plugin/                       # Wrappers de Plugin (0 % JUCE vía ABDShared::PluginWrapper)
+│   │   ├── ABDMS2000PluginAdapter.h / .cpp         # Adaptador de audio/parámetros para el wrapper
+│   │   ├── ABDMS2000PluginAdapter_Events.cpp       # Enrutado MIDI / SysEx / estado DAW
+│   │   └── HostModelId.gen.h                       # Identificador canónico de modelo/producto
 │   │
 │   └── Tests/                        # Pruebas Unitarias de Rendimiento y Paridad
 │       └── DSPCoreTests.cpp          # Suite de verificación DSP, MIDI y códec SysEx
@@ -130,14 +129,14 @@ ABDMS2000/
 ### 4. Conectividad Externa y Serialización (SysEx / Persistencia)
 * **`SysExCodec::unpack7to8(...)` & `SysExCodec::pack8to7(...)`**:
   Codificación/decodificación sin pérdidas de bloques de 7 bytes de 8 bits a 8 bytes de 7 bits con recolección de MSB.
-* **`ABDMS2000AudioProcessor::getStateInformation(...) / setStateInformation(...)`**:
-  Serializa el árbol de parámetros `APVTS` y metadatos persistentes (`currentProgramIndex`, `currentProgramName` de 12 caracteres) en flujo XML binario comprimido para guardado/restauración de sesiones en el DAW con protección anti-clics vía `LinearSmoothedValue`.
+* **`ABDMS2000PluginAdapter` + `FlatParamStore`**:
+  Serialización de estado CDD v2.0 y parches en memoria sin dependencias JUCE, con guardado/restauración de sesiones en el DAW (`currentProgramIndex`, `currentProgramName` de 12 caracteres) y suavizado por bloque.
 
 ---
 
-### 5. Generador Estocástico Inteligente
-* **`MS2000PatchBuilder::buildMusicalRandomPatch(juce::AudioProcessorValueTreeState& apvts)`**:
-  Algoritmo estocástico acotado por zonas de síntesis que previene sonidos nulos, asegurando presencia en osciladores ($80 - 127$), filtro en zona dulce ($40 - 127$), y acoplamiento dinámico de envolventes contra silencios.
+### 5. Generador de Presets y Parches en Memoria
+* **`MS2000FactoryBank` / `MS2000ProgramData`**:
+  Gestión binaria y parametrización de programas sin dependencias JUCE, manteniendo presencia en osciladores, filtro en zona dulce y acoplamiento dinámico de envolventes.
 
 ---
 
@@ -145,7 +144,7 @@ ABDMS2000/
 
 1. **Protección Real-Time en Audio Thread**: Prohibida la asignación dinámica de memoria (`new`/`malloc`), redimensionamiento de contenedores o llamadas bloqueantes en `processBlock` y métodos de audio DSP.
 2. **Compilación en Release para Profiling**: Para medir el rendimiento real de los LFOs sincronizados y las cadenas del vocoder, compilar en modo **Release** (`-O3` / `/O2`) aprovechando vectorización SIMD / AVX.
-3. **Desacoplo de Componentes Gráficos**: Todo componente al que se le asigne un `LookAndFeel` debe llamar estrictamente a `setLookAndFeel(nullptr)` en el destructor de su contenedor para evitar fugas de memoria o punteros colgantes (*Dangling Pointers*).
+3. **Desacoplo de Interfaz WebUI**: Interfaz desacoplada en HTML5/CSS3/ES Modules servida sobre WebView2/WKWebView con telemetría lock-free vía `ABDShared::PluginWrapper`.
 
 ---
 
