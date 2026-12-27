@@ -1,8 +1,8 @@
 # ABDMS2000 — Virtual Korg MS2000 & microKORG (con Modo Avanzado)
 
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-blue.svg)](https://isocpp.org/)
-[![JUCE 8](https://img.shields.io/badge/JUCE-8.0-orange.svg)](https://juce.com/)
-[![WebUI](https://img.shields.io/badge/UI-WebView2%20%2F%20HTML%2FCSS%2FJS-brightgreen.svg)]()
+[![Zero-JUCE](https://img.shields.io/badge/Wrapper-0%25%20JUCE-green.svg)](https://abdsynths.dev/)
+[![WebUI](https://img.shields.io/badge/UI-CHOC%20WebView%20%2F%20HTML%2FCSS%2FJS-brightgreen.svg)]()
 [![WASM](https://img.shields.io/badge/WASM-AudioWorklet-purple.svg)]()
 [![License](https://img.shields.io/badge/License-Proprietary-red.svg)]()
 
@@ -33,8 +33,8 @@
    - Ruedas físicas de Pitch Bend y Mod Wheel.
    - Indicadores LED de transposición de octavas (Apagado / Parpadeo / Fijo).
    - Barra de luces LED con animaciones de cambio de patch (*Sweep Wave*), cambio de banco (*Ripple Pulse*) y pánico (*Flash Cut*).
-6. **Multiplataforma:**
-   - Standalone y VST3 para Windows (WebView2) y macOS (WKWebView).
+6. **Multiplataforma (`0 % JUCE`, `ABDShared::PluginWrapper`):**
+   - Standalone, `CLAP`, `VST3`, `AUv2` y `VST2` para Windows, macOS y Linux vía `CHOC WebView` (ver estado actualizado en `STATUS.md`).
    - Versión Web PWA compilada a WebAssembly (AudioWorklet) con IndexedDB.
    - Modo Headless / Servidor RPC para Raspberry Pi.
 

@@ -32,7 +32,7 @@ else()
     FetchContent_Declare(
       ABDShared
       GIT_REPOSITORY https://github.com/ajabadia/ABDShared.git
-      GIT_TAG        main
+      GIT_TAG        6a021be1641b0bc35fb8fa4c4b78aa4265bfd414
     )
     set(ABDSHAREDCODE_BUILD_SYNTHCORE_TESTS OFF CACHE BOOL "" FORCE)
     set(ABDSHAREDCODE_BUILD_AUTOUPDATER OFF CACHE BOOL "" FORCE)
