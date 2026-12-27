@@ -28,6 +28,9 @@ struct BiquadBPF
  * - Detector de sibilantes a 8 kHz (HPF Butterworth + seguidor ultrarrápido).
  * - Inyección de ruido blanco modulado por consonantes para garantizar inteligibilidad vocal.
  * - Paneo estéreo y control de ganancia individual por banda.
+ * - Núcleo específico del hardware (cascada 24 dB/oct, modo 8-bandas, bus HPF 8 kHz
+ *   de sibilantes + ruido blanco, modulación de formantes, fallback vocal); delega el
+ *   seguidor de envolvente en `ABDShared::DspCore` y ModFX/Delay/EQ en `ABDShared::DspEffects`.
  */
 class MS2KVocoder16Band
 {
