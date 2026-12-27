@@ -10,7 +10,7 @@
 | :--- | :--- | :---: | :--- |
 | **MS2K.1** | **Aislamiento UDF por PID en WebView2** | ✅ Completado | Incorporado Process ID (::GetCurrentProcessId()) y soporte de WEBVIEW2_USER_DATA_FOLDER en getAndPrepareWebView2UserDataFolder(). Permite instancias múltiples simultáneas sin interferencia en DAWs multipista. |
 | **MS2K.2** | **Sanitización en Frontera Nativa IPC** | ✅ Completado | Blindado BridgeActions::handleJsEvent con validaciones std::isfinite y acotación segura en setParam, setTempoBPM y notas MIDI entrantes. Protege al APVTS y motor DSP contra inyecciones maliciosas de NaN/Infinity. |
-| **MS2K.3** | **Reducción de Vocoder a 8 Bandas (microKORG)** | ✅ Completado | Añadido set8BandMode() a MS2KVocoder16Band con asignación alternada de bandas e incremento de ganancia compensatoria (+6 dB). Cableado dinámicamente según synthMode == 1 tanto en C++ nativo (SynthEngine.cpp) como en WebAssembly (WasmBridge.cpp). Verificado en DSPCoreTests (591/591 tests pasando). |
+| **MS2K.3** | **Reducción de Vocoder a 8 Bandas (microKORG)** | ✅ Completado | Añadido set8BandMode() a MS2KVocoder16Band con asignación alternada de bandas e incremento de ganancia compensatoria (+6 dB). Cableado dinámicamente según synthMode == 1 tanto en C++ nativo (SynthEngine.cpp) como en WebAssembly (WasmBridge.cpp). *(Registro histórico pre-migración DRY; estado actual en `STATUS.md`.)* |
 | **MS2K.4** | **Canal de Telemetría Optimizado (Scope Taps)** | ✅ Conforme ADR-003 P8 | Auditado según ADR-003 §2.5: el pipeline opera 100% lock-free en el hilo de audio vía ScopeTap SPSC y colecta tramas solo con panel activo; la migración a binario crudo queda sujeta a métricas de profiling para evitar sobre-ingeniería especulativa. |
 
 ---
@@ -93,7 +93,7 @@
   - **Métricas verificadas (`2026-12-02`):**
     - `ABDMS2000_CorePureSmokeTest`: `max_voices=32`, `sizeof(PhaseReal)=8`, `scope=1`, `sizeof(SynthEngineCore)=109 704 B`, `rms=0.094585`.
     - `ABDMS2000_CoreEmbeddedTest`: `max_voices=4`, `sizeof(PhaseReal)=4`, `scope=0`, `sizeof(SynthEngineCore)=32 152 B`, `rms=0.094585`.
-    - `ABDMS2000_Tests` (`559/559`), `ABDMS2000_Benchmarks --ci` (`0` allocs en `processBlock`), `ABDMS2000_Standalone` (`ABDMS2000.exe`) y Vitest (`23/23` suites, `263/263` tests) en verde.
+    - Registro histórico pre-migración DRY/Zero-JUCE (`ABDMS2000_Tests` / Vitest de esa etapa); las cifras vigentes reproducibles se generan en `STATUS.md`.
 - [ ] **`T8.3` — Prueba de humo M-VAVE FM-1 (`pi32v2-llvm` + `felucca-bsp`):** Compilar el perfil embebido de 4 voces (`float32`, estático, sin Scope) con `-fno-exceptions -fno-rtti -Os` y medir huella real de Flash XIP (especial atención a `MS2000HardwareDWGSData.h` y tablas) y SRAM en `AC7911B`.
 - [ ] **`T8.4` — Host Linux headless ARM64 para Raspberry Pi (Pi 5 / Pi 4 / Pi 400 / Pi Zero 2 W):** Host mínimo ALSA/`miniaudio`/JACK + RawMIDI + carga de programas SysEx sobre `abdms2000_core_pure` (sin JUCE GUI ni WebView2).
 - [ ] **`T8.5` — Migración de `ABDMS2000/wasm/` a `abdms2000_core_pure`:** Enlazar Emscripten directamente a `abdms2000_core_pure` unificando `WasmBridge` sobre `SynthEngineCore::processBlock(AudioBlockView, ...)` y eliminando el subconjunto separado `MS2000_DSP_SOURCES_WASM`.
