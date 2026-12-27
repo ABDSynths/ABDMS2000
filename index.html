@@ -92,7 +92,7 @@ $(function(){initNavTree('index.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_README"></a></p>
-<p><a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-20-blue.svg" alt="C++20" style="pointer-events: none;" class="inline"/></a> <a href="https://juce.com/"><img src="https://img.shields.io/badge/JUCE-8.0-orange.svg" alt="JUCE 8" style="pointer-events: none;" class="inline"/></a> [<img src="https://img.shields.io/badge/UI-WebView2%20%2F%20HTML%2FCSS%2FJS-brightgreen.svg" alt="WebUI" style="pointer-events: none;" class="inline"/>]() [<img src="https://img.shields.io/badge/WASM-AudioWorklet-purple.svg" alt="WASM" style="pointer-events: none;" class="inline"/>]() [<img src="https://img.shields.io/badge/License-Proprietary-red.svg" alt="License" style="pointer-events: none;" class="inline"/>]()</p>
+<p><a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-20-blue.svg" alt="C++20" style="pointer-events: none;" class="inline"/></a> <a href="https://abdsynths.dev/"><img src="https://img.shields.io/badge/Wrapper-0%25%20JUCE-green.svg" alt="Zero-JUCE" style="pointer-events: none;" class="inline"/></a> [<img src="https://img.shields.io/badge/UI-CHOC%20WebView%20%2F%20HTML%2FCSS%2FJS-brightgreen.svg" alt="WebUI" style="pointer-events: none;" class="inline"/>]() [<img src="https://img.shields.io/badge/WASM-AudioWorklet-purple.svg" alt="WASM" style="pointer-events: none;" class="inline"/>]() [<img src="https://img.shields.io/badge/License-Proprietary-red.svg" alt="License" style="pointer-events: none;" class="inline"/>]()</p>
 <p><b><a class="el" href="namespaceABDMS2000.html">ABDMS2000</a></b> es un sintetizador virtual analógico híbrido y editor/gestor integral basado en la arquitectura de síntesis del <b>Korg MS2000</b> y <b>microKORG</b>, incorporando además un <b>Modo Avanzado (ABD Ultra Engine)</b>.</p>
 <hr  />
 <h1 class="doxsection"><a class="anchor" id="autotoc_md274"></a>
@@ -129,8 +129,8 @@ $(function(){initNavTree('index.html','',''); });
 <li>Barra de luces LED con animaciones de cambio de patch (<em>Sweep Wave</em>), cambio de banco (<em>Ripple Pulse</em>) y pánico (<em>Flash Cut</em>).</li>
 </ul>
 </li>
-<li><b>Multiplataforma:</b><ul>
-<li>Standalone y VST3 para Windows (WebView2) y macOS (WKWebView).</li>
+<li><b>Multiplataforma (<span class="tt">0 % JUCE</span>, <span class="tt">ABDShared::PluginWrapper</span>):</b><ul>
+<li>Standalone, <span class="tt">CLAP</span>, <span class="tt">VST3</span>, <span class="tt">AUv2</span> y <span class="tt">VST2</span> para Windows, macOS y Linux vía <span class="tt">CHOC WebView</span> (ver estado actualizado en <span class="tt">STATUS.md</span>).</li>
 <li>Versión Web PWA compilada a WebAssembly (AudioWorklet) con IndexedDB.</li>
 <li>Modo Headless / Servidor RPC para Raspberry Pi.</li>
 </ul>
