@@ -20,11 +20,12 @@ var searchData=
   ['y_20modos_20especiales_17',['13. VOCODER (Filtros y Modos Especiales)',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md20',1,'']]],
   ['y_20offsets_20hexadecimales_18',['Korg MS2000 — Especificación de Mensajes SysEx y Offsets Hexadecimales',['../md_DOCS_2MS2000__SysEx__Spec.html',1,'']]],
   ['y_20orden_20de_20procesamiento_19',['17. Flujo de Señal Completo y Orden de Procesamiento',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md127',1,'']]],
-  ['y_20serialización_20sysex_20persistencia_20',['4. Conectividad Externa y Serialización (SysEx / Persistencia)',['../index.html#autotoc_md285',1,'']]],
-  ['y_20sintetizador_21',['PARTE 1: VOZ Y SINTETIZADOR',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md2',1,'']]],
-  ['y_20tamaños_22',['2.1 Empaquetado 7→8 (Korg) y tamaños',['../md_DOCS_2MS2000__SysEx__Spec.html#autotoc_md134',1,'']]],
-  ['y_20tracking_23',['7.4 Modulación del Filtro (Intensity y Tracking)',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md73',1,'']]],
-  ['y_20valores_20del_20korg_20ms2000_20árbol_20completo_24',['Mapa de Menús, Parámetros y Valores del Korg MS2000 (Árbol Completo)',['../md_DOCS_2korg__ms2000__menu__map.html',1,'']]],
-  ['y_20viabilidad_25',['1. Visión General y Viabilidad',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md34',1,'']]],
-  ['y_20vocoder_26',['PARTE 3: EFECTOS (FX), ECUALIZADOR (EQ) Y VOCODER',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md16',1,'']]]
+  ['y_20parches_20en_20memoria_20',['5. Generador de Presets y Parches en Memoria',['../index.html#autotoc_md287',1,'']]],
+  ['y_20serialización_20sysex_20persistencia_21',['4. Conectividad Externa y Serialización (SysEx / Persistencia)',['../index.html#autotoc_md285',1,'']]],
+  ['y_20sintetizador_22',['PARTE 1: VOZ Y SINTETIZADOR',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md2',1,'']]],
+  ['y_20tamaños_23',['2.1 Empaquetado 7→8 (Korg) y tamaños',['../md_DOCS_2MS2000__SysEx__Spec.html#autotoc_md134',1,'']]],
+  ['y_20tracking_24',['7.4 Modulación del Filtro (Intensity y Tracking)',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md73',1,'']]],
+  ['y_20valores_20del_20korg_20ms2000_20árbol_20completo_25',['Mapa de Menús, Parámetros y Valores del Korg MS2000 (Árbol Completo)',['../md_DOCS_2korg__ms2000__menu__map.html',1,'']]],
+  ['y_20viabilidad_26',['1. Visión General y Viabilidad',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md34',1,'']]],
+  ['y_20vocoder_27',['PARTE 3: EFECTOS (FX), ECUALIZADOR (EQ) Y VOCODER',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md16',1,'']]]
 ];

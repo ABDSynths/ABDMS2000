@@ -7,7 +7,7 @@ var index =
       [ "2. Motor DSP del Vocoder Polifónico Multimodo", "index.html#autotoc_md281", null ],
       [ "3. Matriz de Modulación Virtual (<em>Virtual Patch</em>)", "index.html#autotoc_md283", null ],
       [ "4. Conectividad Externa y Serialización (SysEx / Persistencia)", "index.html#autotoc_md285", null ],
-      [ "5. Generador Estocástico Inteligente", "index.html#autotoc_md287", null ]
+      [ "5. Generador de Presets y Parches en Memoria", "index.html#autotoc_md287", null ]
     ] ],
     [ "🚦 Protocolo de Integración Continua y Buenas Prácticas", "index.html#autotoc_md289", null ],
     [ "🛠️ Compilación", "index.html#autotoc_md291", [

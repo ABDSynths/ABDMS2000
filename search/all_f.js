@@ -5,7 +5,7 @@ var searchData=
   ['gateenv_5f_2',['gateEnv_',['../classABDMS2000_1_1Voice.html#a91691b450f85478b7fccf3c2907d293f',1,'ABDMS2000::Voice']]],
   ['gatesense_5f_3',['gateSense_',['../classABDMS2000_1_1MS2KVocoder16Band.html#a2cb0f4fe236b94a9be22e96ed9a1d6b2',1,'ABDMS2000::MS2KVocoder16Band']]],
   ['gatesmoothcoeff_5f_4',['gateSmoothCoeff_',['../classABDMS2000_1_1Voice.html#ae101af14fd876d68b7d151b2f9d95957',1,'ABDMS2000::Voice']]],
-  ['generador_20estocástico_20inteligente_5',['5. Generador Estocástico Inteligente',['../index.html#autotoc_md287',1,'']]],
+  ['generador_20de_20presets_20y_20parches_20en_20memoria_5',['5. Generador de Presets y Parches en Memoria',['../index.html#autotoc_md287',1,'']]],
   ['generadores_20de_20envolvente_6',['8. EG1 &amp;amp; EG2 (Generadores de Envolvente)',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md12',1,'']]],
   ['general_20del_20repositorio_7',['📁 Arquitectura General del Repositorio',['../index.html#autotoc_md276',1,'']]],
   ['general_20y_20viabilidad_8',['1. Visión General y Viabilidad',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md34',1,'']]],

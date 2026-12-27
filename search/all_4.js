@@ -5,7 +5,7 @@ var searchData=
   ['5_203_20algoritmos_20de_20modulación_20de_20osc2_2',['5.3 Algoritmos de Modulación de OSC2',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md60',1,'']]],
   ['5_204_20mixer_3',['5.4 Mixer',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md61',1,'']]],
   ['5_20bloque_20nativo_20del_20plugin_20sistema_20native_4',['5. Bloque nativo del plugin (sistema &lt;span class=&quot;tt&quot;&gt;native&lt;/span&gt;)',['../md_DOCS_2MS2000__SysEx__Spec.html#autotoc_md139',1,'']]],
-  ['5_20generador_20estocástico_20inteligente_5',['5. Generador Estocástico Inteligente',['../index.html#autotoc_md287',1,'']]],
+  ['5_20generador_20de_20presets_20y_20parches_20en_20memoria_5',['5. Generador de Presets y Parches en Memoria',['../index.html#autotoc_md287',1,'']]],
   ['5_20mixer_20mezclador_20de_20señal_6',['5. MIXER (Mezclador de Señal)',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md7',1,'']]],
   ['5_20origen_20de_20los_20datos_20documentado_20vs_20deducido_7',['8.5 Origen de los datos (Documentado vs Deducido)',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md80',1,'']]],
   ['5_20osciladores_2071_20formas_20de_20onda_8',['5. Osciladores (71 formas de onda)',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md57',1,'']]],

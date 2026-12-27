@@ -140,7 +140,7 @@ $(function(){initNavTree('index.html','',''); });
 <h1 class="doxsection"><a class="anchor" id="autotoc_md276"></a>
 📁 Arquitectura General del Repositorio</h1>
 <div class="fragment"><div class="line">ABDMS2000/</div>
-<div class="line">├── CMakeLists.txt                    # Configuración principal de build (JUCE 8 + C++20)</div>
+<div class="line">├── CMakeLists.txt                    # Configuración principal de build (0 % JUCE + C++20, ABDShared::PluginWrapper)</div>
 <div class="line">├── build.bat                         # Script de compilación Standalone + VST3</div>
 <div class="line">├── ROADMAP.md                        # Seguimiento y validación de fases 0 a 9</div>
 <div class="line">├── implementation_plan.md            # Especificación técnica exhaustiva</div>
@@ -175,16 +175,15 @@ $(function(){initNavTree('index.html','',''); });
 <div class="line">│   │   └── MS2000SysExExporter.h     # Exportador de archivos .syx para hardware físico</div>
 <div class="line">│   │</div>
 <div class="line">│   ├── State/                        # Estado, Parches y Presets</div>
-<div class="line">│   │   ├── ParameterRegistry.gen.h   # Árbol canónico APVTS generado automáticamente</div>
+<div class="line">│   │   ├── ParameterRegistry.gen.h   # Registro canónico CDD generado automáticamente</div>
 <div class="line">│   │   ├── MS2000PatchBuilder.h      # Inicializador &quot;Init Synth&quot; y Randomizador Acotado</div>
 <div class="line">│   │   ├── MS2000FactoryBank.h       # Banco de presets de fábrica grabado en binario</div>
 <div class="line">│   │   └── LCDMenuFormatter.h        # Motor de texto para pantalla LCD 16x2</div>
 <div class="line">│   │</div>
-<div class="line">│   ├── Plugin/                       # Wrappers de Plugin e Interfaz Gráfica</div>
-<div class="line">│   │   ├── PluginProcessor.h / .cpp  # Implementación AudioProcessor y getState/setState</div>
-<div class="line">│   │   ├── PluginEditor.h / .cpp     # Contenedor WebView2 y componentes nativos</div>
-<div class="line">│   │   ├── PluginEditor_ResourceProvider.h / .cpp  # Servidor de recursos embebidos y disco</div>
-<div class="line">│   │   └── BridgeActions.h / .cpp    # Handlers IPC entre JavaScript y C++</div>
+<div class="line">│   ├── Plugin/                       # Wrappers de Plugin (0 % JUCE vía ABDShared::PluginWrapper)</div>
+<div class="line">│   │   ├── ABDMS2000PluginAdapter.h / .cpp         # Adaptador de audio/parámetros para el wrapper</div>
+<div class="line">│   │   ├── ABDMS2000PluginAdapter_Events.cpp       # Enrutado MIDI / SysEx / estado DAW</div>
+<div class="line">│   │   └── HostModelId.gen.h                       # Identificador canónico de modelo/producto</div>
 <div class="line">│   │</div>
 <div class="line">│   └── Tests/                        # Pruebas Unitarias de Rendimiento y Paridad</div>
 <div class="line">│       └── DSPCoreTests.cpp          # Suite de verificación DSP, MIDI y códec SysEx</div>
@@ -225,13 +224,13 @@ $(function(){initNavTree('index.html','',''); });
 4. Conectividad Externa y Serialización (SysEx / Persistencia)</h2>
 <ul>
 <li><b><span class="tt">SysExCodec::unpack7to8(...)</span> &amp; <span class="tt">SysExCodec::pack8to7(...)</span></b>: Codificación/decodificación sin pérdidas de bloques de 7 bytes de 8 bits a 8 bytes de 7 bits con recolección de MSB.</li>
-<li><b><span class="tt">ABDMS2000AudioProcessor::getStateInformation(...) / setStateInformation(...)</span></b>: Serializa el árbol de parámetros <span class="tt">APVTS</span> y metadatos persistentes (<span class="tt">currentProgramIndex</span>, <span class="tt">currentProgramName</span> de 12 caracteres) en flujo XML binario comprimido para guardado/restauración de sesiones en el DAW con protección anti-clics vía <span class="tt">LinearSmoothedValue</span>.</li>
+<li><b><span class="tt">ABDMS2000PluginAdapter</span> + <span class="tt">FlatParamStore</span></b>: Serialización de estado CDD v2.0 y parches en memoria sin dependencias JUCE, con guardado/restauración de sesiones en el DAW (<span class="tt">currentProgramIndex</span>, <span class="tt">currentProgramName</span> de 12 caracteres) y suavizado por bloque.</li>
 </ul>
 <hr  />
 <h2 class="doxsection"><a class="anchor" id="autotoc_md287"></a>
-5. Generador Estocástico Inteligente</h2>
+5. Generador de Presets y Parches en Memoria</h2>
 <ul>
-<li><b><span class="tt">MS2000PatchBuilder::buildMusicalRandomPatch(juce::AudioProcessorValueTreeState&amp; apvts)</span></b>: Algoritmo estocástico acotado por zonas de síntesis que previene sonidos nulos, asegurando presencia en osciladores ($80 - 127$), filtro en zona dulce ($40 - 127$), y acoplamiento dinámico de envolventes contra silencios.</li>
+<li><b><span class="tt">MS2000FactoryBank</span> / <span class="tt">MS2000ProgramData</span></b>: Gestión binaria y parametrización de programas sin dependencias JUCE, manteniendo presencia en osciladores, filtro en zona dulce y acoplamiento dinámico de envolventes.</li>
 </ul>
 <hr  />
 <h1 class="doxsection"><a class="anchor" id="autotoc_md289"></a>
@@ -239,7 +238,7 @@ $(function(){initNavTree('index.html','',''); });
 <ol type="1">
 <li><b>Protección Real-Time en Audio Thread</b>: Prohibida la asignación dinámica de memoria (<span class="tt">new</span>/<span class="tt">malloc</span>), redimensionamiento de contenedores o llamadas bloqueantes en <span class="tt">processBlock</span> y métodos de audio DSP.</li>
 <li><b>Compilación en Release para Profiling</b>: Para medir el rendimiento real de los LFOs sincronizados y las cadenas del vocoder, compilar en modo <b>Release</b> (<span class="tt">-O3</span> / <span class="tt">/O2</span>) aprovechando vectorización SIMD / AVX.</li>
-<li><b>Desacoplo de Componentes Gráficos</b>: Todo componente al que se le asigne un <span class="tt">LookAndFeel</span> debe llamar estrictamente a <span class="tt">setLookAndFeel(nullptr)</span> en el destructor de su contenedor para evitar fugas de memoria o punteros colgantes (<em>Dangling Pointers</em>).</li>
+<li><b>Desacoplo de Interfaz WebUI</b>: Interfaz desacoplada en HTML5/CSS3/ES Modules servida sobre WebView2/WKWebView con telemetría lock-free vía <span class="tt">ABDShared::PluginWrapper</span>.</li>
 </ol>
 <hr  />
 <h1 class="doxsection"><a class="anchor" id="autotoc_md291"></a>

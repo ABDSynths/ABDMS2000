@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['generador_20estocástico_20inteligente_0',['5. Generador Estocástico Inteligente',['../index.html#autotoc_md287',1,'']]],
+  ['generador_20de_20presets_20y_20parches_20en_20memoria_0',['5. Generador de Presets y Parches en Memoria',['../index.html#autotoc_md287',1,'']]],
   ['generadores_20de_20envolvente_1',['8. EG1 &amp;amp; EG2 (Generadores de Envolvente)',['../md_DOCS_2korg__ms2000__menu__map.html#autotoc_md12',1,'']]],
   ['general_20del_20repositorio_2',['📁 Arquitectura General del Repositorio',['../index.html#autotoc_md276',1,'']]],
   ['general_20y_20viabilidad_3',['1. Visión General y Viabilidad',['../md_DOCS_2MS2000__Research__Notes.html#autotoc_md34',1,'']]],
