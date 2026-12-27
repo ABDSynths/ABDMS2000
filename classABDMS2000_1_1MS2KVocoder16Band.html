@@ -194,7 +194,8 @@ Atributos privados</h2></td></tr>
 <li>Desplazamiento de formantes discreto (-2 .. +2 bandas).</li>
 <li>Detector de sibilantes a 8 kHz (HPF Butterworth + seguidor ultrarrápido).</li>
 <li>Inyección de ruido blanco modulado por consonantes para garantizar inteligibilidad vocal.</li>
-<li>Paneo estéreo y control de ganancia individual por banda. </li>
+<li>Paneo estéreo y control de ganancia individual por banda.</li>
+<li>Núcleo específico del hardware (cascada 24 dB/oct, modo 8-bandas, bus HPF 8 kHz de sibilantes + ruido blanco, modulación de formantes, fallback vocal); delega el seguidor de envolvente en <span class="tt">ABDShared::DspCore</span> y ModFX/Delay/EQ en <span class="tt">ABDShared::DspEffects</span>. </li>
 </ul>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentación de constructores y destructores</h2>
 <a id="a684636f5ad99ca95a19f3dbbca4a6fa2" name="a684636f5ad99ca95a19f3dbbca4a6fa2"></a>

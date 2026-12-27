@@ -15,14 +15,8 @@ var hierarchy =
     [ "ABDMS2000::FilterResonanceComp", "classABDMS2000_1_1FilterResonanceComp.html", null ],
     [ "ABDMS2000::FlatParamStore", "classABDMS2000_1_1FlatParamStore.html", null ],
     [ "ABDMS2000::VoxWaveOscillator::FormantBPF", "structABDMS2000_1_1VoxWaveOscillator_1_1FormantBPF.html", null ],
-    [ "ABDMS2000::HardwareEffects::HardwareChorusFlanger", "classABDMS2000_1_1HardwareEffects_1_1HardwareChorusFlanger.html", null ],
-    [ "ABDMS2000::HardwareEffects::HardwareDelay", "classABDMS2000_1_1HardwareEffects_1_1HardwareDelay.html", null ],
-    [ "ABDMS2000::HardwareEffects::HardwareEnsemble", "classABDMS2000_1_1HardwareEffects_1_1HardwareEnsemble.html", null ],
     [ "ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs", "structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html", null ],
     [ "ABDMS2000::FirmwareTables::HardwareFilterResonanceCoeffs", "structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs.html", null ],
-    [ "ABDMS2000::HardwareEffects::HardwarePhaser", "classABDMS2000_1_1HardwareEffects_1_1HardwarePhaser.html", null ],
-    [ "ABDMS2000::HardwareEffects::HardwareTwoBandEQ", "classABDMS2000_1_1HardwareEffects_1_1HardwareTwoBandEQ.html", null ],
-    [ "ABDMS2000::HardwareEffects::HardwareVoiceDistortion", "classABDMS2000_1_1HardwareEffects_1_1HardwareVoiceDistortion.html", null ],
     [ "ABDMS2000::FirmwareTables::HardwareVoiceOutputFilterCoeffs", "structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html", null ],
     [ "abd::plugin::IPluginEngine", null, [
       [ "ABDMS2000::Plugin::ABDMS2000PluginAdapter", "classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html", null ]

@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['osc1type_0',['OSC1Type',['../namespaceABDMS2000.html#af87646d58e636e72aab721a072557c3e',1,'ABDMS2000']]],
-  ['osc2modulationmode_1',['OSC2ModulationMode',['../namespaceABDMS2000.html#adbbc3364c941c8dc96e41f8200ca6f9d',1,'ABDMS2000']]]
+  ['paramtype_0',['ParamType',['../namespaceABDMS2000.html#a0dcdf0d091b26a2cc31824179dcb7070',1,'ABDMS2000']]],
+  ['patchdestination_1',['PatchDestination',['../namespaceABDMS2000.html#aa530c131cc34285864e95f03cf969614',1,'ABDMS2000']]],
+  ['patchsource_2',['PatchSource',['../namespaceABDMS2000.html#a7895228f7783119e55c6fd4abdc08e4c',1,'ABDMS2000']]]
 ];

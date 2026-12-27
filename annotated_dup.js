@@ -6,14 +6,6 @@ var annotated_dup =
         [ "HardwareVoiceOutputFilterCoeffs", "structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs.html", "structABDMS2000_1_1FirmwareTables_1_1HardwareVoiceOutputFilterCoeffs" ],
         [ "HardwareFilterResonanceCoeffs", "structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs.html", "structABDMS2000_1_1FirmwareTables_1_1HardwareFilterResonanceCoeffs" ]
       ] ],
-      [ "HardwareEffects", "namespaceABDMS2000_1_1HardwareEffects.html", [
-        [ "HardwareVoiceDistortion", "classABDMS2000_1_1HardwareEffects_1_1HardwareVoiceDistortion.html", "classABDMS2000_1_1HardwareEffects_1_1HardwareVoiceDistortion" ],
-        [ "HardwareTwoBandEQ", "classABDMS2000_1_1HardwareEffects_1_1HardwareTwoBandEQ.html", "classABDMS2000_1_1HardwareEffects_1_1HardwareTwoBandEQ" ],
-        [ "HardwareChorusFlanger", "classABDMS2000_1_1HardwareEffects_1_1HardwareChorusFlanger.html", "classABDMS2000_1_1HardwareEffects_1_1HardwareChorusFlanger" ],
-        [ "HardwareEnsemble", "classABDMS2000_1_1HardwareEffects_1_1HardwareEnsemble.html", "classABDMS2000_1_1HardwareEffects_1_1HardwareEnsemble" ],
-        [ "HardwarePhaser", "classABDMS2000_1_1HardwareEffects_1_1HardwarePhaser.html", "classABDMS2000_1_1HardwareEffects_1_1HardwarePhaser" ],
-        [ "HardwareDelay", "classABDMS2000_1_1HardwareEffects_1_1HardwareDelay.html", "classABDMS2000_1_1HardwareEffects_1_1HardwareDelay" ]
-      ] ],
       [ "Plugin", "namespaceABDMS2000_1_1Plugin.html", [
         [ "ABDMS2000PluginAdapter", "classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html", "classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter" ]
       ] ],

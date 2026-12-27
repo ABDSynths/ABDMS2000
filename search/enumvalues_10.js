@@ -24,8 +24,7 @@ var searchData=
   ['step_21',['Step',['../namespaceABDMS2000.html#abc4cdc119202c5543784333a46122675a48c7c41b72e1d678923ce3571aa65b2d',1,'ABDMS2000']]],
   ['steplength_22',['StepLength',['../namespaceABDMS2000.html#a495c6af1070566573e5fb9f7628c8d46a226a7ba268ce489fa732961d1e3b01f4',1,'ABDMS2000']]],
   ['stereo_23',['Stereo',['../namespaceABDMS2000.html#a89c40c628fb3a8499e3afcb11056dbfdabbc45d9b35436f5f0ed9e33499efcea9',1,'ABDMS2000']]],
-  ['stereodelay_24',['StereoDelay',['../namespaceABDMS2000_1_1HardwareEffects.html#a1843a62086c9a3a935da86b0686364f4a7661f30a4684522cd17b8249007ca199',1,'ABDMS2000::HardwareEffects']]],
-  ['strings_25',['Strings',['../namespaceABDMS2000.html#ace60b19366c10d097c16040807dbb0a5a89be9433646f5939040a78971a5d103a',1,'ABDMS2000']]],
-  ['sync_26',['Sync',['../namespaceABDMS2000.html#adbbc3364c941c8dc96e41f8200ca6f9dad8e87c0927539672f54462c837be0b7f',1,'ABDMS2000']]],
-  ['synthwave_27',['SynthWave',['../namespaceABDMS2000.html#ace60b19366c10d097c16040807dbb0a5abb6e4b492fa3dfd9248533bceaa193da',1,'ABDMS2000']]]
+  ['strings_24',['Strings',['../namespaceABDMS2000.html#ace60b19366c10d097c16040807dbb0a5a89be9433646f5939040a78971a5d103a',1,'ABDMS2000']]],
+  ['sync_25',['Sync',['../namespaceABDMS2000.html#adbbc3364c941c8dc96e41f8200ca6f9dad8e87c0927539672f54462c837be0b7f',1,'ABDMS2000']]],
+  ['synthwave_26',['SynthWave',['../namespaceABDMS2000.html#ace60b19366c10d097c16040807dbb0a5abb6e4b492fa3dfd9248533bceaa193da',1,'ABDMS2000']]]
 ];

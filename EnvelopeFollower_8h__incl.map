@@ -1,7 +1,7 @@
 <map id="Source/DSP/Vocoder/EnvelopeFollower.h" name="Source/DSP/Vocoder/EnvelopeFollower.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="20,5,171,50"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,90,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,49,65,86,61,83,81,52"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="114,98,176,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="110,48,132,85,126,84,107,53"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="136,5,287,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,237,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,49,148,89,145,85,185,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="260,98,344,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="236,48,279,87,274,87,235,53"/>
 </map>

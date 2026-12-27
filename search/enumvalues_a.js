@@ -15,6 +15,5 @@ var searchData=
   ['lfo2freq_12',['LFO2Freq',['../namespaceABDMS2000.html#aa530c131cc34285864e95f03cf969614aeb3ec0ff9f259a30fe80ab0f29b2466c',1,'ABDMS2000::LFO2Freq'],['../namespaceABDMS2000.html#a495c6af1070566573e5fb9f7628c8d46aeb3ec0ff9f259a30fe80ab0f29b2466c',1,'ABDMS2000::LFO2Freq']]],
   ['low_13',['Low',['../namespaceABDMS2000.html#a7993ead6b5450b3b5ab34a20591dd06fa28d0edd045e05cf5af64e35ae0c4c6ef',1,'ABDMS2000']]],
   ['lpf12_14',['LPF12',['../namespaceABDMS2000.html#aa2b1e8d220a1e4a73e04a079ac7bf1f0a4a46bff5a8645768bbf206205e4ac292',1,'ABDMS2000']]],
-  ['lpf24_15',['LPF24',['../namespaceABDMS2000.html#aa2b1e8d220a1e4a73e04a079ac7bf1f0a0e725626182f118d07d120cee81e283b',1,'ABDMS2000']]],
-  ['lrdelay_16',['LRDelay',['../namespaceABDMS2000_1_1HardwareEffects.html#a1843a62086c9a3a935da86b0686364f4a8cab03087f77b48c098db1a6e90dd00a',1,'ABDMS2000::HardwareEffects']]]
+  ['lpf24_15',['LPF24',['../namespaceABDMS2000.html#aa2b1e8d220a1e4a73e04a079ac7bf1f0a0e725626182f118d07d120cee81e283b',1,'ABDMS2000']]]
 ];

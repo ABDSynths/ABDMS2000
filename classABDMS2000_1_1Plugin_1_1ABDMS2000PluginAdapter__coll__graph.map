@@ -29,7 +29,7 @@
 <area shape="poly" id="edge14_Node000004_Node000014" title=" " alt="" coords="976,464,1057,453,1139,432,1200,402,1247,374,1251,372,1203,407,1141,437,1058,458,977,469"/>
 <area shape="rect" id="Node000015" href="$classABDMS2000_1_1MS2KVocoder16Band.html" title="MS2KVocoder16Band &#45; Motor de vocoder de 16 bandas del Korg MS2000." alt="" coords="753,513,1000,540"/>
 <area shape="poly" id="edge15_Node000004_Node000015" title=" " alt="" coords="1015,522,1079,510,1139,488,1178,462,1211,429,1257,374,1261,371,1215,433,1181,466,1142,493,1080,515,1016,527"/>
-<area shape="rect" id="Node000016" href="$classABDMS2000_1_1EnvelopeFollower.html" title="High&#45;precision Envelope Follower with configurable release time (Gate Sense)." alt="" coords="343,457,568,484"/>
+<area shape="rect" id="Node000016" href="$classABDMS2000_1_1EnvelopeFollower.html" title="Envelope follower shim over abd::dsp::EnvelopeFollower (ABDShared::DspCore)." alt="" coords="343,457,568,484"/>
 <area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="582,479,729,497,804,512,799,512,729,502,582,485"/>
 <area shape="rect" id="Node000017" href="$classABDMS2000_1_1NoiseGenerator.html" title="Real&#45;Time Safe White and Pink Noise Generator (LCG algorithm)." alt="" coords="350,513,561,540"/>
 <area shape="poly" id="edge17_Node000015_Node000017" title=" " alt="" coords="576,524,755,526,750,527,577,529"/>

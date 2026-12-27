@@ -11,8 +11,7 @@ var searchData=
   ['abdms2000_3a_3afirmwaretables_8',['FirmwareTables',['../namespaceABDMS2000_1_1FirmwareTables.html',1,'ABDMS2000']]],
   ['abdms2000_3a_3afirmwaretables_3a_3adetail_9',['detail',['../namespaceABDMS2000_1_1FirmwareTables_1_1detail.html',1,'ABDMS2000::FirmwareTables']]],
   ['abdms2000_3a_3ahardwaredwgs_10',['HardwareDWGS',['../namespaceABDMS2000_1_1HardwareDWGS.html',1,'ABDMS2000']]],
-  ['abdms2000_3a_3ahardwareeffects_11',['HardwareEffects',['../namespaceABDMS2000_1_1HardwareEffects.html',1,'ABDMS2000']]],
-  ['abdms2000_3a_3aparamids_12',['ParamIDs',['../namespaceABDMS2000_1_1ParamIDs.html',1,'ABDMS2000']]],
-  ['abdms2000_3a_3aplugin_13',['Plugin',['../namespaceABDMS2000_1_1Plugin.html',1,'ABDMS2000']]],
-  ['abdms2000_3a_3awavetableloader_14',['WavetableLoader',['../namespaceABDMS2000_1_1WavetableLoader.html',1,'ABDMS2000']]]
+  ['abdms2000_3a_3aparamids_11',['ParamIDs',['../namespaceABDMS2000_1_1ParamIDs.html',1,'ABDMS2000']]],
+  ['abdms2000_3a_3aplugin_12',['Plugin',['../namespaceABDMS2000_1_1Plugin.html',1,'ABDMS2000']]],
+  ['abdms2000_3a_3awavetableloader_13',['WavetableLoader',['../namespaceABDMS2000_1_1WavetableLoader.html',1,'ABDMS2000']]]
 ];

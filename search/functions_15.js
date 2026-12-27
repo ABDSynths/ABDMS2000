@@ -1,11 +1,6 @@
 var searchData=
 [
-  ['validate_0',['validate',['../structABDMS2000_1_1MS2000ProgramData.html#af05184b34ebd775c6ba467d638e5866d',1,'ABDMS2000::MS2000ProgramData']]],
-  ['validatesamplerate_1',['validateSampleRate',['../namespaceABDMS2000_1_1DSPUtils.html#a811ef7806eb2bb6d1dd6c1625b8f1d18',1,'ABDMS2000::DSPUtils']]],
-  ['vaoscillator_2',['VAOscillator',['../classABDMS2000_1_1VAOscillator.html#a5fac7c7313a7eea3eeb3c32af149bb23',1,'ABDMS2000::VAOscillator']]],
-  ['virtualpatchmatrix_3',['VirtualPatchMatrix',['../classABDMS2000_1_1VirtualPatchMatrix.html#af54d98e303c87488516e88b5b4c61b34',1,'ABDMS2000::VirtualPatchMatrix']]],
-  ['vocoderfields_4',['vocoderFields',['../structABDMS2000_1_1MS2000HardwareProgram.html#a890a6059406e98c7060ed92dc45fe5c3',1,'ABDMS2000::MS2000HardwareProgram']]],
-  ['voice_5',['Voice',['../classABDMS2000_1_1Voice.html#abc8962f85959463fdd33deb4ebe38c56',1,'ABDMS2000::Voice::Voice()=default'],['../classABDMS2000_1_1Voice.html#a94d581d160fdfe0ea5f5213399c52930',1,'ABDMS2000::Voice::Voice(Voice &amp;&amp;) noexcept=default']]],
-  ['voicemanager_6',['VoiceManager',['../classABDMS2000_1_1VoiceManager.html#ae41becd6b622e57c6159232b88708fe3',1,'ABDMS2000::VoiceManager']]],
-  ['voxwaveoscillator_7',['VoxWaveOscillator',['../classABDMS2000_1_1VoxWaveOscillator.html#a594324642a7fd397311397f1e7b397d2',1,'ABDMS2000::VoxWaveOscillator']]]
+  ['wasmengineinstance_0',['WasmEngineInstance',['../classABDMS2000_1_1WasmEngineInstance.html#a3882b47ae9075967f49354b037b29e31',1,'ABDMS2000::WasmEngineInstance']]],
+  ['wiretodomain_1',['wireToDomain',['../namespaceconversion.html#a0118a3df6764cfe14eb51612bd93c88b',1,'conversion::wireToDomain(const ParameterMeta &amp;entry, uint16_t raw) noexcept'],['../namespaceconversion.html#a8776c1134555993e186240173c66fdbf',1,'conversion::wireToDomain(const char *id, uint16_t raw) noexcept']]],
+  ['writefield_2',['writeField',['../structABDMS2000_1_1MS2000HardwareProgram.html#a505a7bd1b4660917af43a4caafe7b02f',1,'ABDMS2000::MS2000HardwareProgram']]]
 ];

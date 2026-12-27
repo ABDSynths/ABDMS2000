@@ -6,8 +6,7 @@ var searchData=
   ['continuous_3',['Continuous',['../namespaceABDMS2000.html#a0dcdf0d091b26a2cc31824179dcb7070a535863a82f163709557e59e2eb8139a7',1,'ABDMS2000']]],
   ['count_4',['Count',['../namespaceABDMS2000.html#ace60b19366c10d097c16040807dbb0a5ae93f994f01c537c4e2f7d8528c3eb5e9',1,'ABDMS2000']]],
   ['cross_5',['Cross',['../namespaceABDMS2000.html#a89c40c628fb3a8499e3afcb11056dbfdae76b449b9fc8536af7557ffa6321d269',1,'ABDMS2000']]],
-  ['crossdelay_6',['CrossDelay',['../namespaceABDMS2000_1_1HardwareEffects.html#a1843a62086c9a3a935da86b0686364f4ac6afcf92fccf01e78f30cc4acb0ea778',1,'ABDMS2000::HardwareEffects']]],
-  ['crossmod_7',['CrossMod',['../namespaceABDMS2000.html#adbbc3364c941c8dc96e41f8200ca6f9da21661b835b9187154829283a468c2e09',1,'ABDMS2000']]],
-  ['cutoff_8',['CUTOFF',['../structABDMS2000_1_1MS2000HardwareProgramLayout_1_1ti.html#a13765a98d44b26707fb5cb42974d42fca1e4849c5af1d40ca8dbc779cd16d0583',1,'ABDMS2000::MS2000HardwareProgramLayout::ti']]],
-  ['cutoff_9',['Cutoff',['../namespaceABDMS2000.html#aa530c131cc34285864e95f03cf969614abc5449e9092ea92f5393be6516916084',1,'ABDMS2000::Cutoff'],['../namespaceABDMS2000.html#a495c6af1070566573e5fb9f7628c8d46abc5449e9092ea92f5393be6516916084',1,'ABDMS2000::Cutoff']]]
+  ['crossmod_6',['CrossMod',['../namespaceABDMS2000.html#adbbc3364c941c8dc96e41f8200ca6f9da21661b835b9187154829283a468c2e09',1,'ABDMS2000']]],
+  ['cutoff_7',['CUTOFF',['../structABDMS2000_1_1MS2000HardwareProgramLayout_1_1ti.html#a13765a98d44b26707fb5cb42974d42fca1e4849c5af1d40ca8dbc779cd16d0583',1,'ABDMS2000::MS2000HardwareProgramLayout::ti']]],
+  ['cutoff_8',['Cutoff',['../namespaceABDMS2000.html#aa530c131cc34285864e95f03cf969614abc5449e9092ea92f5393be6516916084',1,'ABDMS2000::Cutoff'],['../namespaceABDMS2000.html#a495c6af1070566573e5fb9f7628c8d46abc5449e9092ea92f5393be6516916084',1,'ABDMS2000::Cutoff']]]
 ];

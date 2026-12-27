@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['wasmengineinstance_0',['WasmEngineInstance',['../classABDMS2000_1_1WasmEngineInstance.html#a3882b47ae9075967f49354b037b29e31',1,'ABDMS2000::WasmEngineInstance']]],
-  ['wiretodomain_1',['wireToDomain',['../namespaceconversion.html#a0118a3df6764cfe14eb51612bd93c88b',1,'conversion::wireToDomain(const ParameterMeta &amp;entry, uint16_t raw) noexcept'],['../namespaceconversion.html#a8776c1134555993e186240173c66fdbf',1,'conversion::wireToDomain(const char *id, uint16_t raw) noexcept']]],
-  ['writefield_2',['writeField',['../structABDMS2000_1_1MS2000HardwareProgram.html#a505a7bd1b4660917af43a4caafe7b02f',1,'ABDMS2000::MS2000HardwareProgram']]]
+  ['_7eabdms2000pluginadapter_0',['~ABDMS2000PluginAdapter',['../classABDMS2000_1_1Plugin_1_1ABDMS2000PluginAdapter.html#af3d42a141dfc3004b0aaa7e729fbf550',1,'ABDMS2000::Plugin::ABDMS2000PluginAdapter']]],
+  ['_7ems2000factorybank_1',['~MS2000FactoryBank',['../classABDMS2000_1_1MS2000FactoryBank.html#a4cba352d898adae5d7cfbf56b15b7022',1,'ABDMS2000::MS2000FactoryBank']]],
+  ['_7esynthengine_2',['~SynthEngine',['../classABDMS2000_1_1SynthEngine.html#a23d87d2393cc1e99fecd05040e878316',1,'ABDMS2000::SynthEngine']]]
 ];

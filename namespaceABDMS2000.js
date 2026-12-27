@@ -64,7 +64,6 @@ var namespaceABDMS2000 =
       [ "kResonanceMinFeedback", "namespaceABDMS2000_1_1DSPUtils.html#abee170bffc52e2140c4ba09273e61f10", null ],
       [ "kSpeedLogScaleMax", "namespaceABDMS2000_1_1DSPUtils.html#a552d74debe391b3ee31b66a24de3cfbd", null ]
     ] ],
-    [ "HardwareEffects", "namespaceABDMS2000_1_1HardwareEffects.html", "namespaceABDMS2000_1_1HardwareEffects" ],
     [ "EnvelopeCurves", "namespaceABDMS2000_1_1EnvelopeCurves.html", null ],
     [ "HardwareDWGS", "namespaceABDMS2000_1_1HardwareDWGS.html", [
       [ "kAuthenticLCDNames", "namespaceABDMS2000_1_1HardwareDWGS.html#ad76cfa6bd54218ec450e4b796b7dbc98", null ],

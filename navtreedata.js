@@ -265,20 +265,19 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "ABDMS2000PluginAdapter_8cpp.html",
-"classABDMS2000_1_1Arpeggiator.html#a537ee9ee843df10576dd15b8f8fc4c71",
-"classABDMS2000_1_1HardwareEffects_1_1HardwareDelay.html#a5700abf8094d5c83ad2d15651ba7019e",
-"classABDMS2000_1_1MS2KDelay.html#a7fde1550f3173233517630f2f2eb7558",
-"classABDMS2000_1_1ModSequencer.html#ac9fab3c0f527aea954cf682acb91b0ca",
-"classABDMS2000_1_1SynthEngine.html#a3d64ee1cb850629a253a77af2f0cdbed",
-"classABDMS2000_1_1Voice.html#a2ece6b36436340b3e711e58cb0bf0830",
-"classABDMS2000_1_1WasmEngineInstance.html#a8bc95c2a1db0a515672101c8d5a1ff31",
-"md_DOCS_2ReMS2000__Lua__Analysis.html#autotoc_md148",
-"namespaceABDMS2000.html#ae684545985d7be9cd7d291bcd814f5c4abe5dd267794f8f209543995a5461710f",
-"namespaceABDMS2000_1_1ParamIDs.html#a4a46abbed117f51aecaa53e6241c391f",
-"namespaceDWGSBinary.html",
-"structABDMS2000_1_1MS2000HardwareProgram.html#a5ac7b94731565b68f7d4a42256b9d3ca",
-"structABDMS2000_1_1MS2000ProgramData.html#ade06654d9f6fb4628fd2c6adca181bbb",
-"structABDMS2000_1_1VoiceParameters.html#a9d23815e7437f30abc427b5168c1b379"
+"classABDMS2000_1_1Arpeggiator.html#a77550bb665427c10f52ef0da4b4cd6a8",
+"classABDMS2000_1_1MS2KChorusFlanger.html#ab7260dd5baac57bdf3197cdb7df454f0",
+"classABDMS2000_1_1ModSequencer.html#a49b597a738e3c4b4e490aef413aa98df",
+"classABDMS2000_1_1SynthEngine.html#a3631fa7e8f4c3e2d0a3a2fb748c3a9ca",
+"classABDMS2000_1_1VirtualPatchMatrix.html#aa4a6d3b0af5527f6b0b958255b4c0476",
+"classABDMS2000_1_1WasmEngineInstance.html#a2b1921eec2a665bbb91cbce4d809ae22",
+"md_DOCS_2MS2000__Research__Notes.html#autotoc_md91",
+"namespaceABDMS2000.html#ace60b19366c10d097c16040807dbb0a5a972e73b7a882d0802a4e3a16946a2f94",
+"namespaceABDMS2000_1_1ParamIDs.html#a3fbd2b8b4af6aa8f95b5daed1c28528a",
+"namespaceABDMS2000_1_1Plugin.html#a47c57d34fd733fe04acd558a30ca8529",
+"structABDMS2000_1_1MS2000HardwareProgram.html#a49572f1aa19ab3811aa4eb5c85b6760d",
+"structABDMS2000_1_1MS2000ProgramData.html#aab4fb15e23c851d03779eb7e779c5f5b",
+"structABDMS2000_1_1VoiceParameters.html#a8c3e2aa2fbfd07a37e863a55cadbb2f2"
 ];
 
 var SYNCONMSG = 'pulsar para deshabilitar sincronización';

@@ -43,10 +43,7 @@ var searchData=
   ['postgainscaleq23_40',['postGainScaleQ23',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a95b0f8532819b0d408c1a3f5676bcaae',1,'ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs']]],
   ['postsaturationenabled_41',['postSaturationEnabled',['../structABDMS2000_1_1FirmwareTables_1_1HardwareFilterModeCoeffs.html#a775ea3fc1426378f62600bf786a6108c',1,'ABDMS2000::FirmwareTables::HardwareFilterModeCoeffs']]],
   ['presets_5f_42',['presets_',['../classABDMS2000_1_1MS2000FactoryBank.html#ac23b767da54a32b895c2e1dcc0345db8',1,'ABDMS2000::MS2000FactoryBank']]],
-  ['prestate_5f_43',['preState_',['../classABDMS2000_1_1HardwareEffects_1_1HardwareVoiceDistortion.html#a435b010716aeca16cd2aef1d6b4bc099',1,'ABDMS2000::HardwareEffects::HardwareVoiceDistortion']]],
-  ['prevmasterphase_5f_44',['prevMasterPhase_',['../classABDMS2000_1_1Voice.html#a3529d0bbbe63dac2af07d9bd105e0239',1,'ABDMS2000::Voice']]],
-  ['prevwetl_5f_45',['prevWetL_',['../classABDMS2000_1_1HardwareEffects_1_1HardwareChorusFlanger.html#a5a918e58031e637f70deeafb0916ee2d',1,'ABDMS2000::HardwareEffects::HardwareChorusFlanger']]],
-  ['prevwetr_5f_46',['prevWetR_',['../classABDMS2000_1_1HardwareEffects_1_1HardwareChorusFlanger.html#a4092b393bc5830148460e008804f691c',1,'ABDMS2000::HardwareEffects::HardwareChorusFlanger']]],
-  ['program_5fsize_47',['PROGRAM_SIZE',['../structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b',1,'ABDMS2000::MS2000HardwareProgramLayout']]],
-  ['programdata_48',['programData',['../structABDMS2000_1_1FactoryPreset.html#abe6de38111feb47c7ccd7331e5f89b53',1,'ABDMS2000::FactoryPreset']]]
+  ['prevmasterphase_5f_43',['prevMasterPhase_',['../classABDMS2000_1_1Voice.html#a3529d0bbbe63dac2af07d9bd105e0239',1,'ABDMS2000::Voice']]],
+  ['program_5fsize_44',['PROGRAM_SIZE',['../structABDMS2000_1_1MS2000HardwareProgramLayout.html#a2c4637d54369e5d746e2151614f1fa0b',1,'ABDMS2000::MS2000HardwareProgramLayout']]],
+  ['programdata_45',['programData',['../structABDMS2000_1_1FactoryPreset.html#abe6de38111feb47c7ccd7331e5f89b53',1,'ABDMS2000::FactoryPreset']]]
 ];
