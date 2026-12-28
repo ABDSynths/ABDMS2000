@@ -19,6 +19,7 @@ import { readBridgeCoreSources } from '../helpers/readBridgeCoreSources.js';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const workspaceRoot = path.resolve(here, '../../../..');
 const helperCandidates = [
+  path.join(workspaceRoot, 'ABDShared/Packages/WebView2Bridge/testing/webviewBridgeDirection.js'),
   path.join(workspaceRoot, 'ABDShared/Code/WebView2Bridge/testing/webviewBridgeDirection.js'),
   path.join(workspaceRoot, 'ABDSharedCode/WebView2Bridge/testing/webviewBridgeDirection.js'),
 ];

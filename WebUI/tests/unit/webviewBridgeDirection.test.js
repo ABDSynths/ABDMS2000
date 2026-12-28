@@ -25,6 +25,7 @@ const workspaceRoot = path.resolve(here, '../../../..');
 const sourceRoot = path.resolve(here, '../../../Source');
 
 const helperCandidates = [
+  path.join(workspaceRoot, 'ABDShared/Packages/WebView2Bridge/testing/webviewBridgeDirection.js'),
   path.join(workspaceRoot, 'ABDShared/Code/WebView2Bridge/testing/webviewBridgeDirection.js'),
   path.join(workspaceRoot, 'ABDSharedCode/WebView2Bridge/testing/webviewBridgeDirection.js'),
 ];
