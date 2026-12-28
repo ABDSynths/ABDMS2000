@@ -1,4 +1,7 @@
 #pragma once
+// Regla c (O1): Divergencia intencionada respecto a los filtros TPT genericos de DspCore.
+// Usa tablas de firmware DSP56362 (MS2000FirmwareTables.h) y FilterResonanceComp.h,
+// verificada por Tests/fixtures/audio_baseline.json.
 #include "../Common/DSPUtils.h"
 #include "FilterResonanceComp.h"
 
