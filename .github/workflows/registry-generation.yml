@@ -112,7 +112,7 @@ jobs:
       - name: Checkout ABDShared (hermano, SHA fijo — spec del registro)
         uses: actions/checkout@v7
         with:
-          repository: ajabadia/ABDShared
+          repository: ABDSynths/ABDShared
           ref: ${{ env.SHA_SHARED_JS }}
           path: ABDShared
           fetch-depth: 1

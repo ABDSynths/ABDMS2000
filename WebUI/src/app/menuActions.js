@@ -81,7 +81,7 @@ export function handleMenuAction(ctx, action) {
       break;
     }
     case 'open-manual':
-      window.open('https://github.com/ajabadia/ABDMS2000#readme', '_blank');
+      window.open('https://github.com/ABDSynths/ABDMS2000#readme', '_blank');
       break;
     case 'midi-cc-chart':
       ctx.openMidiConfigModal(ctx, 'cc-chart');

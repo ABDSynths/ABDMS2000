@@ -10,8 +10,8 @@ export function setupAboutModal(ctx) {
     description: 'Tri-Mode PolyBLEP VA + DWGS 64 Waves + 16-Band Vocoder.',
     version: ctx.BUILD_INFO.version,
     buildNumber: ctx.BUILD_INFO.buildNumber,
-    repo: 'ajabadia/ABDMS2000',
-    manualUrl: 'https://github.com/ajabadia/ABDMS2000#readme',
+    repo: 'ABDSynths/ABDMS2000',
+    manualUrl: 'https://github.com/ABDSynths/ABDMS2000#readme',
     getJuceBackend: () => (ctx.bridge.isWebView ? {
       openBrowserUrl: (url) => ctx.bridge.send('openBrowserUrl', { url }),
       checkForUpdates: () => ctx.bridge.send('checkForUpdates', {}),

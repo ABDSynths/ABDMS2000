@@ -358,7 +358,7 @@ jobs:
     - name: Checkout ABDBankManager (hermano, SHA fijo)
       uses: actions/checkout@v7
       with:
-        repository: ajabadia/ABDBankManager
+        repository: ABDSynths/ABDBankManager
         ref: ${{ env.SHA_BANK }}
         path: ABDBankManager
         fetch-depth: 1
@@ -557,7 +557,7 @@ jobs:
 
     - uses: actions/checkout@v7
       with:
-        repository: ajabadia/ABDBankManager
+        repository: ABDSynths/ABDBankManager
         ref: ${{ env.SHA_BANK }}
         path: ABDBankManager
         fetch-depth: 1
@@ -571,7 +571,7 @@ jobs:
 
     - uses: actions/checkout@v7
       with:
-        repository: ajabadia/ABDShared
+        repository: ABDSynths/ABDShared
         ref: ${{ env.SHA_SHARED_JS }}
         path: ABDShared
         fetch-depth: 1
@@ -728,7 +728,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Clonar ABDShared (guard compartido)
-        run: git clone --depth 1 https://github.com/ajabadia/ABDShared.git "$RUNNER_TEMP/ABDShared"
+        run: git clone --depth 1 https://github.com/ABDSynths/ABDShared.git "$RUNNER_TEMP/ABDShared"
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
