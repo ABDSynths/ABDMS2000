@@ -730,7 +730,7 @@ jobs:
       - name: Clonar ABDShared (guard compartido)
         run: git clone --depth 1 https://github.com/ABDSynths/ABDShared.git "$RUNNER_TEMP/ABDShared"
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Guard de direccion (nativo -> JS)
