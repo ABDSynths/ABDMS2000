@@ -726,7 +726,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Clonar ABDShared (guard compartido)
         run: git clone --depth 1 https://github.com/ABDSynths/ABDShared.git "$RUNNER_TEMP/ABDShared"
       - name: Setup Node
